@@ -1,0 +1,25 @@
+# Yerel sırlar ve geliştirme ortamları
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+.venv/
+venv/
+# Veritabanları, yedekler ve günlükleri
+*.db*
+*.sqlite*
+*.sqlitedb*
+# Geçici dosyalar
+__pycache__/
+*.py[cod]
+~$*
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/

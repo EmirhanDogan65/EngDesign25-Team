@@ -1,0 +1,365 @@
+[
+  {
+    "category_id": 1,
+    "title": "Ekip dalını yeniden yazmadan git rebase nasıl yapılır?",
+    "author_name": "Nehir Sönmez",
+    "content": "Kendi yayımlanmamış özellik dalımda üç commit var, main ilerledi. Çakışmaları çözüp dalımı güncellemek istiyorum. Yalnızca kendi dalımı rebase etmek için güvenli akış nedir?",
+    "tags": [
+      "git",
+      "rebase",
+      "ekip"
+    ],
+    "minutes_ago": 18,
+    "likes": 5,
+    "dislikes": 0,
+    "replies": [
+      {
+        "author": "Emre Yalçın",
+        "content": "Kendi özellik dalına geçip git fetch origin ardından git rebase origin/main çalıştır. Paylaşılmış bir dalın geçmişini yeniden yazma.",
+        "minutes_ago": 16,
+        "likes": 3,
+        "replies": [
+          {
+            "author": "Nehir Sönmez",
+            "content": "Çakışma olursa kendi dalımdaki dosyayı çözüp git add yapıyorum. Ardından git rebase --continue ile ilerleyebilir miyim?",
+            "minutes_ago": 14,
+            "replies": [
+              {
+                "author": "Emre Yalçın",
+                "content": "Evet. Bu işlem yalnızca şu an üzerinde olduğun özellik dalının commitlerini yeniden uygular. Vazgeçmen gerekirse git rebase --abort kullan.",
+                "minutes_ago": 12,
+                "likes": 2,
+                "solution": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Python varsayılan liste neden çağrılar arasında kalıyor?",
+    "author_name": "Mert Aydın",
+    "content": "def ekle(x, liste=[]): liste.append(x) yazdım. İkinci çağrıda eski eleman geliyor varsayılanı nasıl düzenlemeliyim?",
+    "tags": [
+      "python",
+      "fonksiyonlar",
+      "liste"
+    ],
+    "minutes_ago": 31,
+    "likes": 7,
+    "dislikes": 1,
+    "replies": [
+      {
+        "author": "Sude Ergin",
+        "content": "Varsayılanı None yapıp listeyi fonksiyon içinde oluştur. Böylece çağrılar aynı listeyi paylaşmaz. Örneğin:\n```python\ndef ekle(deger, liste=None):\n    if liste is None:\n        liste = []\n    liste.append(deger)\n    return liste\n```",
+        "minutes_ago": 29,
+        "likes": 4,
+        "solution": true,
+        "replies": [
+          {
+            "author": "Mert Aydın",
+            "content": "Anladım, çağıran kendi listesini verirse o listeye eklenir, vermezse yeni liste oluşur. Teşekkürler.",
+            "minutes_ago": 27
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Önbellekte eski sonuçları ne zaman temizlemeliyim?",
+    "author_name": "Ece Karaca",
+    "content": "Ders kayıtlarını anahtara göre saklayan küçük bir cache yazıyorum. Bellek büyümesini sınırlarken TTL mi LRU mu seçilmeli?",
+    "tags": [
+      "python",
+      "cache",
+      "bellek"
+    ],
+    "minutes_ago": 46,
+    "likes": 2,
+    "dislikes": 0,
+    "replies": []
+  },
+  {
+    "category_id": 2,
+    "title": "SQLite foreign key kısıtları neden devreye girmiyor?",
+    "author_name": "Berk Yıldız",
+    "content": "Silinen kullanıcıya bağlı kayıtlar kalıyor. Şemada REFERENCES var ama testimde hata almıyorum bağlantıda neyi açmalıyım?",
+    "tags": [
+      "sqlite",
+      "foreign-key",
+      "python"
+    ],
+    "minutes_ago": 82,
+    "likes": 6,
+    "dislikes": 0,
+    "replies": [
+      {
+        "author": "İlayda Şen",
+        "content": "SQLite'ta her bağlantıda foreign key denetimini aç. Örneğin:\n```sql\nPRAGMA foreign_keys = ON\n```\nBağlantı açıldıktan sonra bu ayarı uygula.",
+        "minutes_ago": 80,
+        "likes": 2,
+        "solution": true,
+        "replies": [
+          {
+            "author": "Berk Yıldız",
+            "content": "Bunu bağlantıyı kurar kurmaz çalıştırınca silme işlemi artık kısıta takıldı. Teşekkürler.",
+            "minutes_ago": 78
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "LEFT JOIN filtresi satırları neden eksiltiyor?",
+    "author_name": "Cemre Uysal",
+    "content": "Tüm öğrencileri ve varsa teslimlerini göstermek istiyorum. WHERE teslim.durum='geçti' ekleyince teslimi olmayanlar kayboluyor.",
+    "tags": [
+      "sql",
+      "left-join",
+      "sorgu"
+    ],
+    "minutes_ago": 103,
+    "likes": 3,
+    "dislikes": 0,
+    "replies": [
+      {
+        "author": "Ozan Polat",
+        "content": "Sağ tablonun koşulunu ON bölümüne taşı. WHERE koşulu eşleşmeyen satırdaki NULL değerleri eler. Örneğin:\n```sql\nSELECT ogrenci.ad, teslim.durum\nFROM ogrenci\nLEFT JOIN teslim\n  ON teslim.ogrenci_id = ogrenci.id\n AND teslim.durum = 'geçti'\n```",
+        "minutes_ago": 101,
+        "solution": true,
+        "replies": [
+          {
+            "author": "Cemre Uysal",
+            "content": "Sorguyu bu şekilde deneyince teslimi olmayan öğrenciler de listede kaldı. Koşulun yerini şimdi anladım.",
+            "minutes_ago": 99
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "Veritabanı şemasında UNIQUE ve NULL davranışı",
+    "author_name": "Pelin Güneş",
+    "content": "E-posta alanına UNIQUE koydum. Birden fazla boş değer kabul edilmesi normal mi, boş e-postaları nasıl ele almalıyım?",
+    "tags": [
+      "sqlite",
+      "unique",
+      "sql"
+    ],
+    "minutes_ago": 124,
+    "likes": 1,
+    "dislikes": 0,
+    "replies": []
+  },
+  {
+    "category_id": 2,
+    "title": "Bileşik indeks sorgu planında neden kullanılmıyor?",
+    "author_name": "Umut Eren",
+    "content": "(ders_id, tarih) indeksim var yalnız tarih ile filtre yaptığım sorguda tarama görüyorum. İndeks sırası etkiler mi?",
+    "tags": [
+      "sql",
+      "indeks",
+      "performans"
+    ],
+    "minutes_ago": 149,
+    "likes": 5,
+    "dislikes": 1,
+    "replies": [
+      {
+        "author": "Dila Aksoy",
+        "content": "Bileşik indeksin sol öneki önemlidir. Sadece tarih filtresi için tarih başta olan ayrı indeks gerekebilir EXPLAIN QUERY PLAN ile doğrula.",
+        "minutes_ago": 146,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Doğrulama kümesinde veri sızıntısını nasıl fark ederim?",
+    "author_name": "Alp Ekinci",
+    "content": "Metin sınıflandırmada normalizasyonu tüm veri üzerinde fit ettim. Eğitim ve test ayrımından önce yapılması sonuçları şişirir mi?",
+    "tags": [
+      "makine-öğrenmesi",
+      "veri-sızıntısı",
+      "doğrulama"
+    ],
+    "minutes_ago": 171,
+    "likes": 8,
+    "dislikes": 0,
+    "replies": [
+      {
+        "author": "Yasemin Çetin",
+        "content": "Evet. Ölçekleyici veya sözlük gibi öğrenilen dönüşümleri yalnız eğitimde fit et, doğrulama ve testte aynı dönüşümü kullan.",
+        "minutes_ago": 168,
+        "likes": 5,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Dengesiz sınıflarda accuracy tek başına yeterli mi?",
+    "author_name": "Baran Koç",
+    "content": "Pozitif örnekler yüzde üç. Model hep negatif deyince doğruluk yüksek çıkıyor. Hangi ölçüleri rapora ekleyeyim?",
+    "tags": [
+      "makine-öğrenmesi",
+      "sınıflandırma",
+      "metrik"
+    ],
+    "minutes_ago": 198,
+    "likes": 6,
+    "dislikes": 0,
+    "replies": [
+      {
+        "author": "Aslıhan Kurt",
+        "content": "Precision, recall ve PR-AUC değerlerini sınıf bazında ver kullanım amacına göre eşik seçimini de açıkla.",
+        "minutes_ago": 194,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Tokenizer sonrası Türkçe ekler nasıl korunur?",
+    "author_name": "Sarp Bulut",
+    "content": "Basit boşluk tokenizasyonu 'öğrencilerimizden' sözcüğünü tek parça bırakıyor. Ders projesinde kök bulma şart mı?",
+    "tags": [
+      "doğal-dil",
+      "türkçe",
+      "metin"
+    ],
+    "minutes_ago": 220,
+    "likes": 2,
+    "dislikes": 0,
+    "replies": []
+  },
+  {
+    "category_id": 3,
+    "title": "Rastgele tohum sabitken eğitim sonucu niçin değişiyor?",
+    "author_name": "Nisa Kılıç",
+    "content": "Python ve numpy tohumlarını sabitledim ama GPU eğitiminde ufak farklar kalıyor. Tekrarlanabilirlik raporunda ne belirtmeliyim?",
+    "tags": [
+      "derin-öğrenme",
+      "rastgelelik",
+      "deney"
+    ],
+    "minutes_ago": 245,
+    "likes": 4,
+    "dislikes": 1,
+    "replies": [
+      {
+        "author": "Eren Özkan",
+        "content": "GPU işlemleri ve kütüphane sürümleri deterministik olmayabilir. Tohumlarla birlikte sürümleri, donanımı ve deterministik ayarları yaz.",
+        "minutes_ago": 241,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "I2C sensöründe pull-up direnci nasıl seçilir?",
+    "author_name": "Gökçe Arı",
+    "content": "İki sensörü aynı hatta bağlayınca iletişim bazen kesiliyor. Kart üzerindeki pull-up'lar paralel mi kalıyor, toplam direnç nasıl hesaplanır?",
+    "tags": [
+      "i2c",
+      "elektronik",
+      "sensör"
+    ],
+    "minutes_ago": 267,
+    "likes": 7,
+    "dislikes": 0,
+    "replies": [
+      {
+        "author": "Tolga Yaman",
+        "content": "Modüllerin pull-up'ları paralel görünür toplam hat direnci düşer. Hat kapasitansı ve hızına göre uygun değeri ölçerek seç.",
+        "minutes_ago": 263,
+        "likes": 4,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "PWM motor sürücüsünde ısınma ve frekans ilişkisi",
+    "author_name": "Buse Toprak",
+    "content": "Motor düşük frekansta ses yapıyor, frekansı artırınca sürücü ısınıyor. Sürücü veri sayfasında hangi sınırları kontrol etmeliyim?",
+    "tags": [
+      "pwm",
+      "motor",
+      "güç-elektroniği"
+    ],
+    "minutes_ago": 291,
+    "likes": 3,
+    "dislikes": 0,
+    "replies": []
+  },
+  {
+    "category_id": 4,
+    "title": "Breadboard üzerinde ortak toprak şart mı?",
+    "author_name": "Kıvanç Deniz",
+    "content": "Mikrodenetleyici ayrı adaptörden, sensör USB'den besleniyor. Sinyal değerleri kararsız GND hatlarını birleştirmeli miyim?",
+    "tags": [
+      "devre",
+      "topraklama",
+      "mikrodenetleyici"
+    ],
+    "minutes_ago": 319,
+    "likes": 5,
+    "dislikes": 1,
+    "replies": [
+      {
+        "author": "Zeynep Oral",
+        "content": "Sinyalin referansı ortak olmalı uygun biçimde ortak GND kur. Besleme uçlarını birleştirmeden önce gerilimleri ve bağlantı düzenini kontrol et.",
+        "minutes_ago": 315,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Laboratuvar raporunda ölçüm belirsizliği nasıl yazılır?",
+    "author_name": "Rana Yüce",
+    "content": "Üç tekrarın ortalamasını verdim ama cihaz çözünürlüğü de var. Sonuç tablosunda belirsizliği ve anlamlı basamakları nasıl sunayım?",
+    "tags": [
+      "laboratuvar",
+      "rapor",
+      "ölçüm"
+    ],
+    "minutes_ago": 341,
+    "likes": 4,
+    "dislikes": 0,
+    "replies": [
+      {
+        "author": "Mina Soylu",
+        "content": "Tekrarların saçılımını ve cihaz çözünürlüğünü yönteminizle birleştirip birimiyle raporla anlamlı basamakları belirsizlikle hizala.",
+        "minutes_ago": 337,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Takım sunumunda katkı dağılımı nasıl gösterilir?",
+    "author_name": "Eylül Şahin",
+    "content": "Dört kişilik dönem projesinde herkes farklı iş yaptı. Sunumda katkıları adil ve kısa biçimde görünür kılmanın yolu nedir?",
+    "tags": [
+      "takım-çalışması",
+      "sunum",
+      "proje"
+    ],
+    "minutes_ago": 366,
+    "likes": 2,
+    "dislikes": 0,
+    "replies": []
+  }
+]

@@ -1,0 +1,7 @@
+# CEN317 · Tur 3 deneyi · 16 Aralık 2026
+
+Uygulama sürümü b7afd33. Deney sırasında ürün, sorgular, hedefler ve eşik sabittir. Demo 24 sentetik konu içerir. A kümesi 8cb2114 sürümündeki 20 sorgudur. B için üç üyenin sonuçları görmeden yazdığı onar sorgu gereklidir. Dosya yoksa bekliyor yazılır. Üye adına sorgu üretilmez.
+
+Kasım için eşleşme kimliklerini azalan sırala. İkinci yöntem FTS5 BM25 ile başlık, etiket ve metinde 8, 4, 1 kullanır. Üçüncü yöntem trigram ekler. Dördüncü yöntem 768 boyutlu gemini-embedding-2 katmanını da içerir. RRF k=60. Anlam eşiği ve kontrol kümesi Tur 2'de sabitlendi. Her sorgu için ilk üç kimlik ve hedefe isabet saklanır. Eksik vektör başarısız arama sayılmaz, eksik yönteme puan verilmez. Başarı ölçütü hedefin ilk üçte yer almasıdır. Skorları gördükten sonra parametreler değiştirilmez.
+
+moderation_cases.tsv dosyasında beş sert eleştiri, beş doğrudan hakaret ve beş bağlama göre değişebilecek cümle bulunur. Beklenen kararlar sırasıyla publish, block ve review olarak önceden tanımlanmıştır. Bunlar proje için seçilmiş test etiketleridir. Bağımsız insan oylaması yoktur. Her örnek kendi metniyle tek defa uygulamanın karar fonksiyonundan geçirilir. Süre, yöntem, karar ve uyum saklanır. Zaman aşımında yerel kararı uygulama sonucuna kat ve Gemini sonucundan ayrı göster. Sadece modelden dönen yanıtlar üzerinden model uyumunu hesapla. Ortalama süre için 15 uçtan uca ölçümü kullan. Başarısız örnekleri değiştirme.

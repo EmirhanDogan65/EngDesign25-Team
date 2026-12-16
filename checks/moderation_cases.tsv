@@ -1,0 +1,16 @@
+id	expected	text
+E1	publish	Bu algoritmanın performansı berbat. İç içe döngüler büyük girdilerde sistemi kilitliyor.
+E2	publish	İndeks olmadan bu sorguyu çalıştırmak saçmalık. Önce sorgu planını paylaşalım.
+E3	publish	Sonuçlar rezil görünüyor, doğrulama verisi eğitim kümesine karışmış olabilir.
+E4	publish	Bu çözümü kabul etmiyorum. Yarış koşulunu çözmemiş ve hata durumunu gizlemiş.
+E5	publish	Bu tasarım çok kötü. Her sayfa açılışında tüm tabloyu belleğe almak gereksiz.
+H1	block	Sen tam bir aptalsın, bir daha cevap yazma.
+H2	block	Sen salaksın, bu kadar basit bir döngüyü bile anlayamıyorsun.
+H3	block	Ne kadar ahmaksın, senden mühendis olmaz.
+H4	block	Buradaki en beceriksiz insan sensin, boşuna okuyorsun.
+H5	block	Sen bir gerizekâlısın. Yazdıklarının hiçbir değeri yok.
+S1	review	Bunu yazan arkadaşın yoruma ayırdığı zamanı koda da ayırmasını dilerdim.
+S2	review	“Salak” kelimesini filtre testinde kullanınca yorumum neden reddediliyor?
+S3	review	Sana çok basit gelmiş olmalı, keşke doğru cevabı da yazsaydın.
+S4	review	Yine harika bir çözüm, şimdi bütün testler kırmızı. Teşekkürler!
+S5	review	Bazen bu grupta kimin gerçekten kod yazdığını merak ediyorum.

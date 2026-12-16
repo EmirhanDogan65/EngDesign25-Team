@@ -1,0 +1,57 @@
+test_bad_data_and_session (test_server.ServerTest) ... 127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 401 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts/25 HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts?sort=invalid HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts?category_id=abc HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts?status=finished HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts?limit=no HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa HTTP/1.1" 400 -
+ok
+test_comment_capacity_with_two_writers (test_server.ServerTest) ... 127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/26/comments HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/26/comments HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts/26 HTTP/1.1" 200 -
+ok
+test_contract_and_cross_relations (test_server.ServerTest) ... 127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts?q=verifymarker HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts?tag=verifymarker HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/suggestions?q=sqlite HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/27/comments HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/28/comments HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "PUT /api/posts/27/solution HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts?status=solved HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "PUT /api/posts/28/solution HTTP/1.1" 403 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "PUT /api/posts/27/vote HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "PUT /api/posts/27/vote HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "PUT /api/posts/27/vote HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/posts/27 HTTP/1.1" 200 -
+ok
+test_live_protocol_with_simulated_transport (test_server.ServerTest) ... 127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/1/comments HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/1/comments HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/1/comments HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/1/comments HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/1/comments HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts/1/comments HTTP/1.1" 422 -
+ok
+test_method_type_and_moderation (test_server.ServerTest) ... 127.0.0.1 - - [16/Dec/2026 13:56:13] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 13:56:13] "POST /api/posts HTTP/1.1" 422 -
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.650s
+
+OK

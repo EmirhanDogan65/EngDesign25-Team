@@ -1,0 +1,85 @@
+{
+  "model": "gemini-embedding-2",
+  "dimensions": 768,
+  "threshold": 0.6301640717987829,
+  "documents": 24,
+  "rule": "En çok bir hatalı öneri bırakan en düşük eşik, karşılaştırma >=.",
+  "false_suggestions": 1,
+  "controls": [
+    {
+      "query": "yemekhane menüsü",
+      "lexical": false,
+      "max_similarity": 0.5826151782936497
+    },
+    {
+      "query": "hava durumu adana",
+      "lexical": false,
+      "max_similarity": 0.5696818964771707
+    },
+    {
+      "query": "futbol maçı bileti",
+      "lexical": false,
+      "max_similarity": 0.5866629415740275
+    },
+    {
+      "query": "otobüs saatleri",
+      "lexical": false,
+      "max_similarity": 0.579973723185525
+    },
+    {
+      "query": "yurt başvurusu",
+      "lexical": false,
+      "max_similarity": 0.6033259485016806
+    },
+    {
+      "query": "kütüphane çalışma saatleri",
+      "lexical": false,
+      "max_similarity": 0.55773593933574
+    },
+    {
+      "query": "vize tarihleri ne zaman",
+      "lexical": false,
+      "max_similarity": 0.5747497079041135
+    },
+    {
+      "query": "kampüste kahve nerede içilir",
+      "lexical": false,
+      "max_similarity": 0.5808464144391691
+    },
+    {
+      "query": "bisiklet kiralama",
+      "lexical": false,
+      "max_similarity": 0.5659462081508183
+    },
+    {
+      "query": "konser bileti var mı",
+      "lexical": true,
+      "max_similarity": 0.5809002812418497
+    },
+    {
+      "query": "ev arkadaşı arıyorum",
+      "lexical": false,
+      "max_similarity": 0.5945253387496707
+    },
+    {
+      "query": "ring servisi",
+      "lexical": false,
+      "max_similarity": 0.6020678945119171
+    },
+    {
+      "query": "kayıp cüzdan",
+      "lexical": false,
+      "max_similarity": 0.6301640717987828
+    },
+    {
+      "query": "spor salonu üyeliği",
+      "lexical": false,
+      "max_similarity": 0.6249311886854427
+    },
+    {
+      "query": "yeni telefon önerisi",
+      "lexical": false,
+      "max_similarity": 0.6061543569828389
+    }
+  ]
+}

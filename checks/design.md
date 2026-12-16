@@ -1,0 +1,3 @@
+Ölçümden önce sabitlenen sıra demo.json içinde 1’den başlayan konu numarasıdır. queries.tsv her satırda tek hedef (sekme ile ayrılmış) içerir. Örneğin robo için alan etiketi olan araç seçildi. FTS sorusu da kelimeyi içeriyor. Son iki sorgu farklı ifadeleri sınar. Tek hedef başka faydalı sonuçları ödüllendirmez. Sorgu ve veri aynı ekipçe yazıldı, kullanıcı örneklemi değildir.
+
+Yeni dosyaya yükle, hiçbir kayıt eklemeden her sorgunun tüm eşleşmelerini al. Kasım kodundaki OR önek ve id DESC ile yeni varsayılanı aynı aday kümesinde karşılaştır. Hedef ilk üçteyse 1, yoksa 0. Sonucu 20'ye böl. Eşitlikte büyük id önce. Başarısız sorguları sakla, puana bakarak ağırlık veya hedef değiştirme.

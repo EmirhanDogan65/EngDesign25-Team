@@ -1,0 +1,7 @@
+OK • V1 backup preserved on restart
+OK • demo order, salts, session digest and expiry
+OK • moderation outside write transaction, local decision and bounded log
+OK • FK on, invalid vote, cross-topic solution / parent, wrong depth and self-parent rejected
+OK • title, body, shared tag rename, link move & removal, post deletion and rollback
+OK • forced duplicate tag link rolled back post, link and FTS record
+OK • trigram normalization, shared tags and rollback

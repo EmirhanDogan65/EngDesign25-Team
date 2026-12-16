@@ -1,0 +1,38 @@
+test_browser_boundaries (checks.test_architecture.Architecture) ... ok
+test_python_boundaries (checks.test_architecture.Architecture) ... ok
+test_code_block_is_rendered_as_text_in_browser (checks.test_final.FinalChecks) ... ok
+test_comment_words_do_not_enter_search_index (checks.test_final.FinalChecks) ... ok
+test_quota_429_uses_local_moderation_fallback (checks.test_final.FinalChecks) ... ok
+test_sse_disconnect_and_reconnect_receives_other_writer (checks.test_final.FinalChecks) ... ok
+test_tied_likes_sort_is_stable_and_solution_can_change_or_clear (checks.test_final.FinalChecks) ... ok
+test_two_simultaneous_writers_keep_both_records (checks.test_final.FinalChecks) ... ok
+test_cache_and_stale_vectors (checks.test_layers.Layers) ... ok
+test_closed_payload_and_rollback (checks.test_layers.Layers) ... ok
+test_control_queries_and_lab_consistency (checks.test_layers.Layers) ... ok
+test_filter_and_offline (checks.test_layers.Layers) ... ok
+test_no_network_for_results (checks.test_layers.Layers) ... ok
+test_bad_model_responses (checks.test_moderation.Moderation) ... ok
+test_local_only (checks.test_moderation.Moderation) ... ok
+test_model_contract (checks.test_moderation.Moderation) ... ok
+test_block_appeal_and_self_moderation (checks.test_tur2.Tur2) ... ok
+test_helped_and_lab (checks.test_tur2.Tur2) ... ok
+test_pending_and_edits (checks.test_tur2.Tur2) ... ok
+test_report_dedup_and_remove (checks.test_tur2.Tur2) ... ok
+test_reviewed_nested_reply (checks.test_tur2.Tur2) ... ok
+test_stream_audiences_and_commit (checks.test_tur2.Tur2) ... ok
+test_account (test_server.Tur1) ... ok
+test_authorization_edit_and_moderation (test_server.Tur1) ... ok
+test_credentials_and_sessions (test_server.Tur1) ... ok
+test_demo_and_ranking (test_server.Tur1) ... ok
+test_depth_50_and_active_order (test_server.Tur1) ... ok
+test_invalid_changes (test_server.Tur1) ... ok
+test_membership_and_profile (test_server.Tur1) ... ok
+test_reply_limit (test_server.Tur1) ... ok
+test_transport (test_server.Tur1) ... ok
+test_validation (test_server.Tur1) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 13.999s
+
+OK
+Hit@3 • Kasım 14/20, kelime 18/20, harf parçası ile 19/20

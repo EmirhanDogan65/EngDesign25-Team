@@ -1,0 +1,254 @@
+{
+  "hits": {
+    "old": 14,
+    "new": 18
+  },
+  "rows": [
+    {
+      "query": "SQLite etiket arama",
+      "target": 1,
+      "old": [
+        23,
+        20,
+        19
+      ],
+      "new": [
+        1,
+        13,
+        16
+      ]
+    },
+    {
+      "query": "robo",
+      "target": 5,
+      "old": [
+        5,
+        1
+      ],
+      "new": [
+        5,
+        1
+      ]
+    },
+    {
+      "query": "mutex",
+      "target": 2,
+      "old": [
+        2
+      ],
+      "new": [
+        2
+      ]
+    },
+    {
+      "query": "ikili arama",
+      "target": 4,
+      "old": [
+        23,
+        16,
+        4
+      ],
+      "new": [
+        4,
+        23,
+        1
+      ]
+    },
+    {
+      "query": "çizgi izleyen araç",
+      "target": 5,
+      "old": [
+        22,
+        9,
+        5
+      ],
+      "new": [
+        5,
+        22,
+        9
+      ]
+    },
+    {
+      "query": "eğitim kaybı",
+      "target": 6,
+      "old": [
+        24,
+        13,
+        6
+      ],
+      "new": [
+        6,
+        24,
+        13
+      ]
+    },
+    {
+      "query": "SQLite kilitli",
+      "target": 7,
+      "old": [
+        20,
+        19,
+        16
+      ],
+      "new": [
+        7,
+        16,
+        1
+      ]
+    },
+    {
+      "query": "git son commit",
+      "target": 8,
+      "old": [
+        23,
+        14,
+        8
+      ],
+      "new": [
+        8,
+        14,
+        23
+      ]
+    },
+    {
+      "query": "staj günlüğü",
+      "target": 9,
+      "old": [
+        21,
+        9
+      ],
+      "new": [
+        9,
+        21
+      ]
+    },
+    {
+      "query": "arduino mesafe ölçümü",
+      "target": 10,
+      "old": [
+        22,
+        17,
+        10
+      ],
+      "new": [
+        10,
+        17,
+        22
+      ]
+    },
+    {
+      "query": "python sözlük",
+      "target": 11,
+      "old": [
+        21,
+        20,
+        19
+      ],
+      "new": [
+        11,
+        19,
+        17
+      ]
+    },
+    {
+      "query": "sql eksik satırlar",
+      "target": 12,
+      "old": [
+        20,
+        19,
+        16
+      ],
+      "new": [
+        12,
+        20,
+        16
+      ]
+    },
+    {
+      "query": "etiket dağılımı",
+      "target": 13,
+      "old": [
+        13,
+        1
+      ],
+      "new": [
+        13,
+        1
+      ]
+    },
+    {
+      "query": "git çakışma",
+      "target": 14,
+      "old": [
+        14,
+        8
+      ],
+      "new": [
+        14,
+        8
+      ]
+    },
+    {
+      "query": "proje demo",
+      "target": 15,
+      "old": [
+        21,
+        15,
+        14
+      ],
+      "new": [
+        15,
+        14,
+        9
+      ]
+    },
+    {
+      "query": "sqlite sorgu planı",
+      "target": 16,
+      "old": [
+        20,
+        19,
+        16
+      ],
+      "new": [
+        16,
+        7,
+        1
+      ]
+    },
+    {
+      "query": "seri port",
+      "target": 17,
+      "old": [
+        17
+      ],
+      "new": [
+        17
+      ]
+    },
+    {
+      "query": "sınıf başarısı",
+      "target": 18,
+      "old": [
+        18,
+        13
+      ],
+      "new": [
+        18,
+        13
+      ]
+    },
+    {
+      "query": "veritabanı kilitlenmesi",
+      "target": 7,
+      "old": [],
+      "new": []
+    },
+    {
+      "query": "kelime başlangıcı",
+      "target": 1,
+      "old": [],
+      "new": []
+    }
+  ]
+}

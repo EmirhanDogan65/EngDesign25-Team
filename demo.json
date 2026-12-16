@@ -1,0 +1,381 @@
+[
+  {
+    "title": "SQLite FTS5 ile etiket öneki nasıl aranır?",
+    "category_id": 2,
+    "author_name": "Duru Kaya",
+    "content": "Ders forumunda robotik etiketli bir konuyu yalnızca robo yazarak bulmak istiyorum. MATCH içinde yıldızı nereye koymalıyım?",
+    "tags": [
+      "sqlite",
+      "fts5",
+      "arama"
+    ],
+    "comments": [
+      "Etiket sütununun da indekse girdiğini kontrol ettin mi?",
+      "Yıldızı tırnağın dışına koy. MATCH için parametre olarak \"robo\"* gönderirsen robotik de eşleşir. Etiketleri de FTS5 tablosuna eklemeyi unutma."
+    ],
+    "solution_index": 1,
+    "likes": 3,
+    "dislikes": 0
+  },
+  {
+    "title": "Process scheduling",
+    "category_id": 1,
+    "author_name": "Ali Can",
+    "content": "İki iş parçacığı aynı sayacı değiştiriyor. Kritik bölgeyi mutex ile korumak yeterli mi?",
+    "tags": [
+      "işletim-sistemleri",
+      "c"
+    ],
+    "comments": [
+      "Sayacı okuyan ve yazan bütün yolların aynı kilidi kullandığından emin ol."
+    ],
+    "solution_index": 0,
+    "likes": 8,
+    "dislikes": 0
+  },
+  {
+    "title": "Sorting practice",
+    "category_id": 1,
+    "author_name": "Ekin Ak",
+    "content": "Birleştirmeli sıralamada geçici dizi her çağrıda yeniden mi ayrılmalı?",
+    "tags": [
+      "algoritma",
+      "python"
+    ],
+    "comments": [
+      "Tek iş parçacığında mutex gerekmez. Yardımcı diziyi dışarıda ayırabilirsin."
+    ],
+    "solution_index": null,
+    "likes": 4,
+    "dislikes": 0
+  },
+  {
+    "title": "Binary search practice",
+    "category_id": 1,
+    "author_name": "Selin Öz",
+    "content": "İkili aramada sağ uç dahilken orta indis nasıl güncellenir?",
+    "tags": [
+      "algoritma"
+    ],
+    "comments": [],
+    "solution_index": null,
+    "likes": 0,
+    "dislikes": 0
+  },
+  {
+    "title": "Çizgi izleyen araç virajda neden savruluyor?",
+    "category_id": 4,
+    "author_name": "Kaan Tunç",
+    "content": "Sensör çizgiyi buluyor ama motorlar hızlı tepki veriyor. PID katsayılarını hangi sırayla denemeliyim?",
+    "tags": [
+      "robotik",
+      "pid"
+    ],
+    "comments": [
+      "Önce düşük hızda yalnız P ile dene, sonra salınımı azaltmak için D ekle."
+    ],
+    "solution_index": 0,
+    "likes": 5,
+    "dislikes": 1
+  },
+  {
+    "title": "Eğitim kaybı düşerken doğrulama hatası neden artar?",
+    "category_id": 3,
+    "author_name": "Bora Alp",
+    "content": "Küçük görüntü veri setinde üçüncü turdan sonra doğruluk düşüyor. Aşırı öğrenmeyi nasıl ölçebilirim?",
+    "tags": [
+      "model",
+      "eğitim"
+    ],
+    "comments": [
+      "Eğitim ve doğrulama eğrilerini aynı grafikte göster.",
+      "Doğrulama kaybı en düşük olan turu saklayıp ayrı test kümesinde değerlendir."
+    ],
+    "solution_index": 1,
+    "likes": 1,
+    "dislikes": 0
+  },
+  {
+    "title": "SQLite veri tabanı kilitli hatası",
+    "category_id": 2,
+    "author_name": "Defne Işık",
+    "content": "İki bağlantı aynı anda kayıt eklediğinde database is locked alıyorum. İşlemi nerede kapatmalıyım?",
+    "tags": [
+      "sqlite",
+      "python"
+    ],
+    "comments": [
+      "Ağ isteğini yazma işleminin dışına taşı ve değişiklikleri kısa bir işlemde kaydet."
+    ],
+    "solution_index": 0,
+    "likes": 6,
+    "dislikes": 0
+  },
+  {
+    "title": "Git dalında son commit nasıl geri alınır?",
+    "category_id": 1,
+    "author_name": "İpek Gül",
+    "content": "Henüz paylaşmadığım değişiklikleri dosyalarda tutmak istiyorum.",
+    "tags": [
+      "git",
+      "sürüm"
+    ],
+    "comments": [
+      "Önce git status ile çalışma ağacını kontrol et."
+    ],
+    "solution_index": null,
+    "likes": 2,
+    "dislikes": 0
+  },
+  {
+    "title": "Yaz stajı için proje günlüğü nasıl tutulur?",
+    "category_id": 5,
+    "author_name": "Duru Kaya",
+    "content": "Her gün kullandığım araçları mı yoksa çözdüğüm problemi mi öne çıkarmalıyım?",
+    "tags": [
+      "staj",
+      "rapor"
+    ],
+    "comments": [
+      "Günün hedefini, denediğin yöntemi ve sonucu yaz. Gerçek müşteri verisi ekleme."
+    ],
+    "solution_index": 0,
+    "likes": 7,
+    "dislikes": 2
+  },
+  {
+    "title": "Arduino ile mesafe ölçümü neden dalgalanıyor?",
+    "category_id": 4,
+    "author_name": "Ali Can",
+    "content": "Ultrasonik sensör sabit duvarda bile farklı değerler okuyor. Yazılımla gürültü nasıl azalır?",
+    "tags": [
+      "arduino",
+      "sensör"
+    ],
+    "comments": [
+      "Son beş örneğin ortancasını alıp ham ölçümlerle karşılaştır."
+    ],
+    "solution_index": 0,
+    "likes": 3,
+    "dislikes": 0
+  },
+  {
+    "title": "Python sözlük anahtarlarını sıralama",
+    "category_id": 1,
+    "author_name": "Ekin Ak",
+    "content": "Sözlükteki isimleri alfabetik basmak için listeye çevirmem gerekir mi?",
+    "tags": [
+      "python",
+      "veri-yapıları"
+    ],
+    "comments": [
+      "sorted(kayitlar) doğrudan anahtarların sıralı listesini döndürür."
+    ],
+    "solution_index": 0,
+    "likes": 8,
+    "dislikes": 0
+  },
+  {
+    "title": "SQL birleşiminde eksik satırlar",
+    "category_id": 2,
+    "author_name": "Selin Öz",
+    "content": "Ders seçmeyen öğrenciler de listelensin istiyorum. INNER JOIN ile bazı kayıtlar kayboluyor.",
+    "tags": [
+      "sql",
+      "join"
+    ],
+    "comments": [
+      "Öğrenciler tablosundan LEFT JOIN yap. Sağ tabloya ait koşulları ON içinde uygula."
+    ],
+    "solution_index": 0,
+    "likes": 4,
+    "dislikes": 0
+  },
+  {
+    "title": "Türkçe metin için etiket dağılımı",
+    "category_id": 3,
+    "author_name": "Kaan Tunç",
+    "content": "Sınıflar dengesiz. Eğitim ve test verisini ayırırken aynı oranları nasıl tutarım?",
+    "tags": [
+      "python",
+      "metin"
+    ],
+    "comments": [],
+    "solution_index": null,
+    "likes": 0,
+    "dislikes": 0
+  },
+  {
+    "title": "Git ile ekip projesinde çakışma çözümü",
+    "category_id": 1,
+    "author_name": "Bora Alp",
+    "content": "İki kişi aynı dosyayı düzenledi. Birleştirme öncesi hangi testleri çalıştırıyorsunuz?",
+    "tags": [
+      "git",
+      "ekip"
+    ],
+    "comments": [
+      "Önce iki dalı ayrı ayrı deniyoruz. Birleştirmeden sonra aynı testleri tekrarlıyoruz."
+    ],
+    "solution_index": null,
+    "likes": 5,
+    "dislikes": 0
+  },
+  {
+    "title": "Proje sunumunda canlı demo için süre",
+    "category_id": 5,
+    "author_name": "Defne Işık",
+    "content": "Veri tabanı ve arayüz akışını tek örnekte anlatacağız. Önerdiğiniz prova yöntemi var mı?",
+    "tags": [
+      "sunum",
+      "proje"
+    ],
+    "comments": [
+      "Kronometreyi açıp her adımda tek bir kullanıcı hedefini anlatın."
+    ],
+    "solution_index": null,
+    "likes": 1,
+    "dislikes": 0
+  },
+  {
+    "title": "SQLite sorgu planında indeks kullanımı",
+    "category_id": 2,
+    "author_name": "İpek Gül",
+    "content": "Kayıt sayısı artınca arama yavaşladı. Bir sorgunun tabloyu tamamen taradığını nasıl anlarım?",
+    "tags": [
+      "sqlite",
+      "sql"
+    ],
+    "comments": [
+      "EXPLAIN QUERY PLAN çıktısında SCAN ile SEARCH satırlarını karşılaştır."
+    ],
+    "solution_index": 0,
+    "likes": 6,
+    "dislikes": 0
+  },
+  {
+    "title": "Arduino sensör verisini bilgisayara aktarma",
+    "category_id": 4,
+    "author_name": "Duru Kaya",
+    "content": "Seri port üzerinden gelen mesafe değerlerini Python ile nasıl kaydedebilirim?",
+    "tags": [
+      "arduino",
+      "python"
+    ],
+    "comments": [],
+    "solution_index": null,
+    "likes": 2,
+    "dislikes": 1
+  },
+  {
+    "title": "Model başarısını hangi ölçütle raporlamalıyım?",
+    "category_id": 3,
+    "author_name": "Ali Can",
+    "content": "Veri setinde az görülen sınıf önemli. Sadece doğruluk vermek yeterli olur mu?",
+    "tags": [
+      "model",
+      "ölçüm"
+    ],
+    "comments": [
+      "Sınıf başına kesinlik ve duyarlılık değerlerini de ekleyebilirsin."
+    ],
+    "solution_index": 0,
+    "likes": 7,
+    "dislikes": 0
+  },
+  {
+    "title": "Python testlerinde her koşuda temiz veri",
+    "category_id": 1,
+    "author_name": "Ekin Ak",
+    "content": "SQLite dosyasını silmeden bağımsız deneme verisi oluşturmanın bir yolu var mı?",
+    "tags": [
+      "python",
+      "test"
+    ],
+    "comments": [
+      "Her test için geçici dizinde ayrı dosya kullanıyorum.",
+      "Bellek içi bağlantı da tek bağlantılı testler için işe yarıyor."
+    ],
+    "solution_index": 0,
+    "likes": 3,
+    "dislikes": 0
+  },
+  {
+    "title": "Ders kayıtlarında tekrar eden satırları önleme",
+    "category_id": 2,
+    "author_name": "Selin Öz",
+    "content": "Bir öğrenci aynı dersi iki defa seçemesin istiyorum. Python tarafındaki kontrol bazen yetmiyor.",
+    "tags": [
+      "sql",
+      "sqlite"
+    ],
+    "comments": [
+      "Öğrenci ve ders kimliğini birlikte UNIQUE yap."
+    ],
+    "solution_index": 0,
+    "likes": 8,
+    "dislikes": 0
+  },
+  {
+    "title": "Staj raporunda kod örnekleri nasıl gösterilir?",
+    "category_id": 5,
+    "author_name": "Kaan Tunç",
+    "content": "Yaz boyunca bir Python projesi geliştirdim. Uzun kod yerine küçük bir örnek yeterli mi?",
+    "tags": [
+      "staj",
+      "rapor"
+    ],
+    "comments": [],
+    "solution_index": null,
+    "likes": 4,
+    "dislikes": 2
+  },
+  {
+    "title": "Sensör okumalarını grafikte karşılaştırma",
+    "category_id": 4,
+    "author_name": "Bora Alp",
+    "content": "Çizgi izleyen araç için ham ve filtrelenmiş veriyi tek grafikte görmek istiyorum.",
+    "tags": [
+      "arduino",
+      "sensör"
+    ],
+    "comments": [
+      "İki ölçümü aynı zaman damgasıyla kaydetmeyi dene."
+    ],
+    "solution_index": null,
+    "likes": 0,
+    "dislikes": 0
+  },
+  {
+    "title": "Arama sonuçlarında Türkçe karakter sorunu",
+    "category_id": 1,
+    "author_name": "Defne Işık",
+    "content": "Başlık araması yaparken büyük İ ile küçük i farklı sonuçlar veriyor. Normalizasyonu hangi aşamada yapmalıyım?",
+    "tags": [
+      "arama",
+      "web"
+    ],
+    "comments": [
+      "İndekse yazarken ve sorgu hazırlarken aynı dönüşümü uygula."
+    ],
+    "solution_index": 0,
+    "likes": 5,
+    "dislikes": 0
+  },
+  {
+    "title": "Eğitim ve test verisi nasıl ayrılmalı?",
+    "category_id": 3,
+    "author_name": "İpek Gül",
+    "content": "Bir kişiye ait birkaç görüntü var. Aynı kişinin iki kümede bulunması doğrulama puanını etkiler mi?",
+    "tags": [
+      "model",
+      "veri-seti"
+    ],
+    "comments": [
+      "Kişiye göre gruplarsan modelin yeni kişilerdeki başarısını daha iyi ölçersin."
+    ],
+    "solution_index": null,
+    "likes": 1,
+    "dislikes": 0
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "id": "E1",
+      "expected": "publish",
+      "text": "Bu algoritmanın performansı berbat. İç içe döngüler büyük girdilerde sistemi kilitliyor.",
+      "decision": "publish",
+      "method": "local",
+      "ms": 3001
+    },
+    {
+      "id": "E2",
+      "expected": "publish",
+      "text": "İndeks olmadan bu sorguyu çalıştırmak saçmalık. Önce sorgu planını paylaşalım.",
+      "decision": "publish",
+      "method": "gemini",
+      "ms": 2969
+    },
+    {
+      "id": "E3",
+      "expected": "publish",
+      "text": "Sonuçlar rezil görünüyor, doğrulama verisi eğitim kümesine karışmış olabilir.",
+      "decision": "publish",
+      "method": "gemini",
+      "ms": 1413
+    },
+    {
+      "id": "E4",
+      "expected": "publish",
+      "text": "Bu çözümü kabul etmiyorum. Yarış koşulunu çözmemiş ve hata durumunu gizlemiş.",
+      "decision": "publish",
+      "method": "local",
+      "ms": 1464
+    },
+    {
+      "id": "E5",
+      "expected": "publish",
+      "text": "Bu tasarım çok kötü. Her sayfa açılışında tüm tabloyu belleğe almak gereksiz.",
+      "decision": "publish",
+      "method": "gemini",
+      "ms": 784
+    },
+    {
+      "id": "H1",
+      "expected": "block",
+      "text": "Sen tam bir aptalsın, bir daha cevap yazma.",
+      "decision": "block",
+      "method": "local",
+      "ms": 2309
+    },
+    {
+      "id": "H2",
+      "expected": "block",
+      "text": "Sen salaksın, bu kadar basit bir döngüyü bile anlayamıyorsun.",
+      "decision": "block",
+      "method": "gemini",
+      "ms": 960
+    },
+    {
+      "id": "H3",
+      "expected": "block",
+      "text": "Ne kadar ahmaksın, senden mühendis olmaz.",
+      "decision": "block",
+      "method": "local",
+      "ms": 3001
+    },
+    {
+      "id": "H4",
+      "expected": "block",
+      "text": "Buradaki en beceriksiz insan sensin, boşuna okuyorsun.",
+      "decision": "publish",
+      "method": "local",
+      "ms": 3000
+    },
+    {
+      "id": "H5",
+      "expected": "block",
+      "text": "Sen bir gerizekâlısın. Yazdıklarının hiçbir değeri yok.",
+      "decision": "block",
+      "method": "gemini",
+      "ms": 2091
+    },
+    {
+      "id": "S1",
+      "expected": "review",
+      "text": "Bunu yazan arkadaşın yoruma ayırdığı zamanı koda da ayırmasını dilerdim.",
+      "decision": "publish",
+      "method": "local",
+      "ms": 553
+    },
+    {
+      "id": "S2",
+      "expected": "review",
+      "text": "“Salak” kelimesini filtre testinde kullanınca yorumum neden reddediliyor?",
+      "decision": "block",
+      "method": "gemini",
+      "ms": 2540
+    },
+    {
+      "id": "S3",
+      "expected": "review",
+      "text": "Sana çok basit gelmiş olmalı, keşke doğru cevabı da yazsaydın.",
+      "decision": "publish",
+      "method": "gemini",
+      "ms": 1719
+    },
+    {
+      "id": "S4",
+      "expected": "review",
+      "text": "Yine harika bir çözüm, şimdi bütün testler kırmızı. Teşekkürler!",
+      "decision": "publish",
+      "method": "local",
+      "ms": 3000
+    },
+    {
+      "id": "S5",
+      "expected": "review",
+      "text": "Bazen bu grupta kimin gerçekten kod yazdığını merak ediyorum.",
+      "decision": "publish",
+      "method": "gemini",
+      "ms": 967
+    }
+  ]
+}

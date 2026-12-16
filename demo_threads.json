@@ -1,0 +1,226 @@
+{
+ "aciklama": "demo.json değişmez. Anahtar, demo.json içindeki 1’den başlayan sıra. Burada geçen konularda eski yorumların yerine bu tartışma kurulur; diğerlerinde demo.json yorumları kalır.",
+ "topics": {
+  "5": {
+   "minutes_ago": 95,
+   "replies": [
+    {
+     "author": "Selin Öz",
+     "minutes_ago": 88,
+     "content": "Önce düşük hızda yalnız P ile dene, sonra salınımı azaltmak için D ekle.",
+     "likes": 9,
+     "solution": true,
+     "replies": [
+      {
+       "author": "Kaan Tunç",
+       "minutes_ago": 80,
+       "content": "P değerini ne kadar artırayım?",
+       "likes": 1,
+       "replies": [
+        {
+         "author": "Selin Öz",
+         "minutes_ago": 74,
+         "content": "Araç çizginin iki yanına eşit salınana kadar. Sonra o değerin yarısına in.",
+         "likes": 6,
+         "replies": []
+        }
+       ]
+      },
+      {
+       "author": "Ece Demir",
+       "minutes_ago": 61,
+       "content": "I terimi gerekiyor mu?",
+       "likes": 0,
+       "replies": [
+        {
+         "author": "Bora Alp",
+         "minutes_ago": 55,
+         "content": "Düz yolda sürekli bir yana kayıyorsa evet. Virajdaki savrulmayı çözmez.",
+         "likes": 3,
+         "replies": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "6": {
+   "minutes_ago": 1620,
+   "replies": [
+    {
+     "author": "Ali Can",
+     "minutes_ago": 1590,
+     "content": "Eğitim ve doğrulama eğrilerini aynı grafikte göster.",
+     "likes": 3,
+     "replies": []
+    },
+    {
+     "author": "Selin Öz",
+     "minutes_ago": 1540,
+     "content": "Doğrulama kaybı en düşük olan turu saklayıp ayrı test kümesinde değerlendir.",
+     "likes": 8,
+     "solution": true,
+     "replies": [
+      {
+       "author": "İpek Gül",
+       "minutes_ago": 1490,
+       "content": "Erken durdurma bunu kendisi yapıyor. Doğrulama kaybı birkaç tur iyileşmezse eğitim duruyor.",
+       "likes": 4,
+       "replies": []
+      }
+     ]
+    }
+   ]
+  },
+  "7": {
+   "minutes_ago": 26,
+   "replies": [
+    {
+     "author": "Bora Alp",
+     "minutes_ago": 24,
+     "content": "Bekleme süresini artırmayı denedin mi? `sqlite3.connect(yol, timeout=15)` kısa kilitlenmeleri atlatıyor.",
+     "likes": 4,
+     "replies": [
+      {
+       "author": "Defne Işık",
+       "minutes_ago": 22,
+       "content": "Denedim. Daha seyrek oluyor ama tamamen geçmedi.",
+       "likes": 1,
+       "replies": [
+        {
+         "author": "Selin Öz",
+         "minutes_ago": 20,
+         "content": "O zaman yazma işlemi uzun süre açık kalıyor. `INSERT` ile `commit` arasında ne yapıyorsun?",
+         "likes": 6,
+         "replies": [
+          {
+           "author": "Defne Işık",
+           "minutes_ago": 18,
+           "content": "Bir servise soruyorum, cevabı iki saniye sürüyor.\n\n```python\nconn.execute(\"INSERT INTO kayit VALUES (?)\", (ad,))\nsonuc = servise_sor(ad)  # 2 saniye\nconn.commit()\n```",
+           "likes": 2,
+           "replies": [
+            {
+             "author": "Selin Öz",
+             "minutes_ago": 15,
+             "content": "Sebep o. `INSERT` yazma kilidini alıyor, sen `commit` edene kadar diğer bağlantı bekliyor. Önce servise sor, sonra yaz:\n\n```python\nsonuc = servise_sor(ad)  # kilit yok\nwith conn:               # hata olursa geri alır\n    conn.execute(\"INSERT INTO kayit VALUES (?)\", (ad,))\n```",
+             "likes": 14,
+             "solution": true,
+             "replies": [
+              {
+               "author": "Defne Işık",
+               "minutes_ago": 12,
+               "content": "Çalıştı. İki bağlantıyla yüz kayıt denedim, hata gelmedi.",
+               "likes": 5,
+               "replies": [
+                {
+                 "author": "Kaan Tunç",
+                 "minutes_ago": 9,
+                 "content": "Bende de aynı hata vardı, bu çözdü.",
+                 "likes": 3,
+                 "replies": []
+                }
+               ]
+              },
+              {
+               "author": "Ece Demir",
+               "minutes_ago": 11,
+               "content": "`with conn` bağlantıyı da kapatıyor mu?",
+               "likes": 1,
+               "replies": [
+                {
+                 "author": "Selin Öz",
+                 "minutes_ago": 8,
+                 "content": "Hayır, yalnızca işlemi bitiriyor. Bağlantıyı kapatmak için `conn.close()` gerekiyor.",
+                 "likes": 7,
+                 "replies": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "author": "Ali Can",
+     "minutes_ago": 14,
+     "content": "WAL modu da okuyanla yazanın birbirini beklemesini azaltır: `PRAGMA journal_mode=WAL`",
+     "likes": 5,
+     "replies": [
+      {
+       "author": "Bora Alp",
+       "minutes_ago": 10,
+       "content": "İki yazma yine sıraya girer, onu unutma.",
+       "likes": 4,
+       "replies": []
+      }
+     ]
+    }
+   ]
+  },
+  "14": {
+   "minutes_ago": 190,
+   "replies": [
+    {
+     "author": "Kaan Tunç",
+     "minutes_ago": 170,
+     "content": "Önce iki dalı ayrı ayrı deniyoruz. Birleştirmeden sonra aynı testleri tekrarlıyoruz.",
+     "likes": 4,
+     "replies": [
+      {
+       "author": "Bora Alp",
+       "minutes_ago": 150,
+       "content": "Testler geçip davranış yine bozulursa?",
+       "likes": 1,
+       "replies": [
+        {
+         "author": "Ece Demir",
+         "minutes_ago": 130,
+         "content": "O zaman o davranış için test yokmuş demektir. Önce testi yazıyoruz.",
+         "likes": 5,
+         "replies": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "author": "İpek Gül",
+     "minutes_ago": 121,
+     "content": "Küçük ve sık commit atınca çakışma da küçülüyor.",
+     "likes": 6,
+     "replies": []
+    }
+   ]
+  },
+  "16": {
+   "minutes_ago": 1500,
+   "replies": [
+    {
+     "author": "Bora Alp",
+     "minutes_ago": 1460,
+     "content": "EXPLAIN QUERY PLAN çıktısında SCAN ile SEARCH satırlarını karşılaştır.\n\n```sql\nEXPLAIN QUERY PLAN SELECT * FROM kayit WHERE ad = 'Defne';\n-- SCAN kayit: tablo baştan sona okunuyor\nCREATE INDEX kayit_ad ON kayit(ad);\n-- SEARCH kayit USING INDEX kayit_ad (ad=?)\n```",
+     "likes": 8,
+     "solution": true,
+     "replies": []
+    }
+   ]
+  }
+ },
+ "created_minutes_ago": {
+  "1": 5800,
+  "2": 7400,
+  "10": 2900,
+  "11": 4300,
+  "12": 4500,
+  "13": 41,
+  "18": 3100,
+  "21": 1380
+ }
+}
