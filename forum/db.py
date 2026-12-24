@@ -47,7 +47,7 @@ def init_db():
             DB_PATH.rename(backup)
     c = connect()
     try:
-        c.executescript((Path(__file__).with_name("schema.sql")).read_text())
+        c.executescript((Path(__file__).with_name("schema.sql")).read_text(encoding="utf-8"))
         c.execute(
             "INSERT OR IGNORE INTO categories(id,name) VALUES(1,'Yazılım'),(2,'Veri tabanı'),(3,'Yapay zekâ'),(4,'Donanım'),(5,'Kampüs')"
         )
