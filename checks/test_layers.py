@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from forum import db, gemini, live, moderation, search, topics
+from forum import accounts, db, gemini, live, moderation, search, topics
 
 
 class Layers(unittest.TestCase):
@@ -22,6 +22,24 @@ class Layers(unittest.TestCase):
         self.addCleanup(self.c.close)
         self.addCleanup(live.reset)
         live.reset()
+
+    def test_legacy_moderator_login_and_profile(self):
+        old = {"username": "moderator", "password": accounts.DEMO_PASSWORD}
+        login = accounts.login(self.c, old)["user"]
+        self.assertEqual((login["username"], login["role"]), ("muhittin", "moderator"))
+        self.assertEqual(accounts.profile(self.c, "moderator")["username"], "muhittin")
+        # A real legacy account always takes priority, with its own permissions.
+        self.c.execute("UPDATE users SET username='moderator' WHERE username='defne'")
+        login = accounts.login(self.c, old)["user"]
+        self.assertEqual((login["username"], login["role"]), ("moderator", "member"))
+
+    def test_stable_similarity_at_calibration_boundary(self):
+        self.assertEqual(search.similarity([1., 1e-17, -1.], [1., 1., 1.]), 1e-17)
+        with patch.dict(os.environ, GEMINI_API_KEY="mock"), patch.object(
+            gemini, "embed", side_effect=AssertionError("unexpected API request")
+        ):
+            search.initialize_embeddings()
+            self.assertFalse(search.rank(self.c, "kayıp cüzdan", suggest=True))
 
     @patch.dict(os.environ, GEMINI_API_KEY="")
     def test_filter_and_offline(self):

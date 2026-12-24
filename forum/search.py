@@ -118,6 +118,12 @@ def _post_text(c, pid):
     return (row[0], row[1], row[2]) if row else None
 
 
+def similarity(query, document):
+    # Calibration uses the next float above a control score. Keep summation
+    # identical across Python versions, including the 3.12 change to sum().
+    return math.fsum(a * b for a, b in zip(query, document, strict=True))
+
+
 def _semantic_scores(c, qv):
     scores = {}
     for row in c.execute("SELECT post_id,model,content_hash,vector FROM embeddings"):
@@ -132,7 +138,7 @@ def _semantic_scores(c, qv):
             vec = struct.unpack("<768f", raw)
             if not _valid_vector(vec, 768):
                 continue
-            scores[row["post_id"]] = sum(a * b for a, b in zip(qv, vec))
+            scores[row["post_id"]] = similarity(qv, vec)
         except (ValueError, TypeError, OverflowError):
             continue
     return scores

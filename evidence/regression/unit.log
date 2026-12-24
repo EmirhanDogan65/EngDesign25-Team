@@ -1,0 +1,82 @@
+test_browser_boundaries (checks.test_architecture.Architecture.test_browser_boundaries) ... ok
+test_python_boundaries (checks.test_architecture.Architecture.test_python_boundaries) ... ok
+test_text_files_name_their_encoding (checks.test_architecture.FileEncoding.test_text_files_name_their_encoding) ... ok
+test_200_reply_limit (checks.test_contract.Contract.test_200_reply_limit) ... ok
+test_accepted_answer_rules (checks.test_contract.Contract.test_accepted_answer_rules) ... ok
+test_appeal_of_someone_elses_post_is_403 (checks.test_contract.Contract.test_appeal_of_someone_elses_post_is_403) ... ok
+test_appeal_of_unknown_item_is_404 (checks.test_contract.Contract.test_appeal_of_unknown_item_is_404) ... ok
+test_double_appeal_is_409 (checks.test_contract.Contract.test_double_appeal_is_409) ... ok
+test_log_records_why_gemini_was_not_used (checks.test_contract.Contract.test_log_records_why_gemini_was_not_used) ... ok
+test_reply_depth_limit (checks.test_contract.Contract.test_reply_depth_limit) ... ok
+test_three_outcomes_over_http (checks.test_contract.Contract.test_three_outcomes_over_http) ... ok
+test_matrix_precision_recall_and_unanswered (checks.test_eval.Arithmetic.test_matrix_precision_recall_and_unanswered) ... ok
+test_search_score (checks.test_eval.Arithmetic.test_search_score) ... ok
+test_skipped_without_gemini (checks.test_eval.Arithmetic.test_skipped_without_gemini) ... ok
+test_search_judgments_cover_every_query (checks.test_eval.Labels.test_search_judgments_cover_every_query) ... ok
+test_test_set_is_balanced_and_separate_from_dev (checks.test_eval.Labels.test_test_set_is_balanced_and_separate_from_dev) ... ok
+test_moderation_summary_matches_rows (checks.test_eval.StoredOutputs.test_moderation_summary_matches_rows) ... ok
+test_search_summary_matches_rows (checks.test_eval.StoredOutputs.test_search_summary_matches_rows) ... ok
+test_code_block_is_rendered_as_text_in_browser (checks.test_final.FinalChecks.test_code_block_is_rendered_as_text_in_browser) ... ok
+test_comment_words_do_not_enter_search_index (checks.test_final.FinalChecks.test_comment_words_do_not_enter_search_index) ... ok
+test_quota_429_uses_local_moderation_fallback (checks.test_final.FinalChecks.test_quota_429_uses_local_moderation_fallback) ... gemini_unavailable cause=http_error:429 attempts=2 ms=1
+gemini_unavailable cause=http_error:429 attempts=2 ms=0
+ok
+test_sse_disconnect_and_reconnect_receives_other_writer (checks.test_final.FinalChecks.test_sse_disconnect_and_reconnect_receives_other_writer) ... ok
+test_tied_likes_sort_is_stable_and_solution_can_change_or_clear (checks.test_final.FinalChecks.test_tied_likes_sort_is_stable_and_solution_can_change_or_clear) ... ok
+test_two_simultaneous_writers_keep_both_records (checks.test_final.FinalChecks.test_two_simultaneous_writers_keep_both_records) ... ok
+test_content_spans_categories_tags_replies_and_solutions (checks.test_genis.GenisDemo.test_content_spans_categories_tags_replies_and_solutions) ... ok
+test_failed_seed_rolls_back_every_added_row_and_marker (checks.test_genis.GenisDemo.test_failed_seed_rolls_back_every_added_row_and_marker) ... ok
+test_seed_is_40_total_and_repeatable_without_reviving_deletions (checks.test_genis.GenisDemo.test_seed_is_40_total_and_repeatable_without_reviving_deletions) ... ok
+test_cache_and_stale_vectors (checks.test_layers.Layers.test_cache_and_stale_vectors) ... ok
+test_closed_payload_and_rollback (checks.test_layers.Layers.test_closed_payload_and_rollback) ... ok
+test_control_queries_and_lab_consistency (checks.test_layers.Layers.test_control_queries_and_lab_consistency) ... ok
+test_filter_and_offline (checks.test_layers.Layers.test_filter_and_offline) ... ok
+test_legacy_moderator_login_and_profile (checks.test_layers.Layers.test_legacy_moderator_login_and_profile) ... ok
+test_no_network_for_results (checks.test_layers.Layers.test_no_network_for_results) ... ok
+test_stable_similarity_at_calibration_boundary (checks.test_layers.Layers.test_stable_similarity_at_calibration_boundary) ... ok
+test_busy (checks.test_moderation.Causes.test_busy) ... gemini_unavailable cause=busy attempts=0 ms=0
+ok
+test_causes (checks.test_moderation.Causes.test_causes) ... gemini_unavailable cause=timeout attempts=1 ms=1
+gemini_unavailable cause=http_error:400 attempts=1 ms=0
+gemini_unavailable cause=bad_json attempts=1 ms=8
+gemini_unavailable cause=bad_json attempts=1 ms=1
+gemini_unavailable cause=empty_response attempts=1 ms=0
+gemini_unavailable cause=invalid_decision attempts=1 ms=0
+gemini_unavailable cause=too_large attempts=1 ms=1
+ok
+test_no_key (checks.test_moderation.Causes.test_no_key) ... ok
+test_retry_gives_up_after_two_attempts (checks.test_moderation.Causes.test_retry_gives_up_after_two_attempts) ... gemini_unavailable cause=http_error:503 attempts=2 ms=1
+ok
+test_retry_on_rate_limit_then_success (checks.test_moderation.Causes.test_retry_on_rate_limit_then_success) ... ok
+test_block_needs_an_addressee (checks.test_moderation.LocalFilter.test_block_needs_an_addressee) ... ok
+test_named_third_person_attack (checks.test_moderation.LocalFilter.test_named_third_person_attack) ... ok
+test_no_false_positive_on_prefix_words (checks.test_moderation.LocalFilter.test_no_false_positive_on_prefix_words) ... ok
+test_review_rule (checks.test_moderation.LocalFilter.test_review_rule) ... ok
+test_bad_model_responses (checks.test_moderation.Moderation.test_bad_model_responses) ... gemini_unavailable cause=timeout attempts=1 ms=1
+gemini_unavailable cause=empty_response attempts=1 ms=0
+gemini_unavailable cause=bad_json attempts=1 ms=0
+ok
+test_local_only (checks.test_moderation.Moderation.test_local_only) ... ok
+test_model_contract (checks.test_moderation.Moderation.test_model_contract) ... ok
+test_block_appeal_and_self_moderation (checks.test_tur2.Tur2.test_block_appeal_and_self_moderation) ... ok
+test_helped_and_lab (checks.test_tur2.Tur2.test_helped_and_lab) ... ok
+test_pending_and_edits (checks.test_tur2.Tur2.test_pending_and_edits) ... ok
+test_report_dedup_and_remove (checks.test_tur2.Tur2.test_report_dedup_and_remove) ... ok
+test_reviewed_nested_reply (checks.test_tur2.Tur2.test_reviewed_nested_reply) ... ok
+test_stream_audiences_and_commit (checks.test_tur2.Tur2.test_stream_audiences_and_commit) ... ok
+test_account (test_server.Tur1.test_account) ... ok
+test_authorization_edit_and_moderation (test_server.Tur1.test_authorization_edit_and_moderation) ... ok
+test_credentials_and_sessions (test_server.Tur1.test_credentials_and_sessions) ... ok
+test_demo_and_ranking (test_server.Tur1.test_demo_and_ranking) ... ok
+test_depth_50_and_active_order (test_server.Tur1.test_depth_50_and_active_order) ... ok
+test_invalid_changes (test_server.Tur1.test_invalid_changes) ... ok
+test_membership_and_profile (test_server.Tur1.test_membership_and_profile) ... ok
+test_reply_limit (test_server.Tur1.test_reply_limit) ... ok
+test_transport (test_server.Tur1.test_transport) ... ok
+test_validation (test_server.Tur1.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 22.379s
+
+OK
+Hit@3 • Kasım 14/20, kelime 18/20, harf parçası ile 19/20

@@ -60,7 +60,7 @@ def calculate(c, cache, fetch):
         qv = vector_for("task: search result | query: " + q, cache, fetch)
         matched = set(search.by_word(c, q)) | set(search.by_part(c, q))
         lexical = any(search.close_enough(q, documents[i][0]) for i in matched)
-        peak = max(sum(a * b for a, b in zip(qv, v)) for _, v in documents.values())
+        peak = max(search.similarity(qv, v) for _, v in documents.values())
         samples.append(dict(query=q, lexical=lexical, max_similarity=peak))
     # >= eşiği için izin verilen sayıdan sonraki en büyük benzerliği dışla.
     budget = 1 - sum(r["lexical"] for r in samples)

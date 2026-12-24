@@ -28,6 +28,13 @@ python3 checks/capture.py --out "$OUT/screens" > "$OUT/capture.log" 2>&1
   date -Iseconds
   python3 --version
   python3 -c "import sqlite3; print('SQLite', sqlite3.sqlite_version)"
-  google-chrome --version
+  python3 - <<'PYBROWSER'
+from playwright.sync_api import sync_playwright
+from checks.browser_launch import launch
+with sync_playwright() as p:
+    browser = launch(p)
+    print("Chromium", browser.version)
+    browser.close()
+PYBROWSER
 } > "$OUT/version.txt"
 echo "Kanıtlar yazıldı: $OUT ($COMMIT)"

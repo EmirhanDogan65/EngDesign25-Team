@@ -1,7 +1,7 @@
 {
   "model": "gemini-embedding-2",
   "dimensions": 768,
-  "threshold": 0.6301640717987829,
+  "threshold": 0.6301640717987833,
   "documents": 24,
   "rule": "En çok bir hatalı öneri bırakan en düşük eşik, karşılaştırma >=.",
   "false_suggestions": 1,
@@ -9,27 +9,27 @@
     {
       "query": "yemekhane menüsü",
       "lexical": false,
-      "max_similarity": 0.5826151782936497
+      "max_similarity": 0.5826151782936503
     },
     {
       "query": "hava durumu adana",
       "lexical": false,
-      "max_similarity": 0.5696818964771707
+      "max_similarity": 0.5696818964771697
     },
     {
       "query": "futbol maçı bileti",
       "lexical": false,
-      "max_similarity": 0.5866629415740275
+      "max_similarity": 0.5866629415740274
     },
     {
       "query": "otobüs saatleri",
       "lexical": false,
-      "max_similarity": 0.579973723185525
+      "max_similarity": 0.5799737231855243
     },
     {
       "query": "yurt başvurusu",
       "lexical": false,
-      "max_similarity": 0.6033259485016806
+      "max_similarity": 0.6033259485016798
     },
     {
       "query": "kütüphane çalışma saatleri",
@@ -39,7 +39,7 @@
     {
       "query": "vize tarihleri ne zaman",
       "lexical": false,
-      "max_similarity": 0.5747497079041135
+      "max_similarity": 0.5747497079041141
     },
     {
       "query": "kampüste kahve nerede içilir",
@@ -49,37 +49,37 @@
     {
       "query": "bisiklet kiralama",
       "lexical": false,
-      "max_similarity": 0.5659462081508183
+      "max_similarity": 0.5659462081508184
     },
     {
       "query": "konser bileti var mı",
       "lexical": true,
-      "max_similarity": 0.5809002812418497
+      "max_similarity": 0.5809002812418491
     },
     {
       "query": "ev arkadaşı arıyorum",
       "lexical": false,
-      "max_similarity": 0.5945253387496707
+      "max_similarity": 0.5945253387496702
     },
     {
       "query": "ring servisi",
       "lexical": false,
-      "max_similarity": 0.6020678945119171
+      "max_similarity": 0.6020678945119174
     },
     {
       "query": "kayıp cüzdan",
       "lexical": false,
-      "max_similarity": 0.6301640717987828
+      "max_similarity": 0.6301640717987832
     },
     {
       "query": "spor salonu üyeliği",
       "lexical": false,
-      "max_similarity": 0.6249311886854427
+      "max_similarity": 0.6249311886854425
     },
     {
       "query": "yeni telefon önerisi",
       "lexical": false,
-      "max_similarity": 0.6061543569828389
+      "max_similarity": 0.6061543569828388
     }
   ]
 }

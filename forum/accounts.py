@@ -71,9 +71,22 @@ def logout(c, token):
         )
 
 
+def _canonical_login(c, name):
+    # Preserve actual accounts on upgrades. Only alias an unused legacy name.
+    if name == "moderator" and not c.execute(
+        "SELECT 1 FROM users WHERE username=?", (name,)
+    ).fetchone():
+        if c.execute(
+            "SELECT 1 FROM users WHERE username='muhittin' AND role='moderator'"
+        ).fetchone():
+            return "muhittin"
+    return name
+
+
 def login(c, body):
     name = str(body.get("username", "")).strip().lower()
     password = body.get("password", "")
+    name = _canonical_login(c, name)
     key = name
     times = [t for t in _failures.get(key, []) if time.monotonic() - t < 300]
     if len(times) >= 5:
@@ -103,7 +116,7 @@ def register(c, body):
         raise ApiError(422, "Kullanıcı adı 3–24 karakter olmalı")
     if not isinstance(password, str) or len(password) < 8:
         raise ApiError(422, "Parola en az 8 karakter olmalı")
-    if c.execute("SELECT 1 FROM users WHERE username=?", (name,)).fetchone():
+    if name == "moderator" or c.execute("SELECT 1 FROM users WHERE username=?", (name,)).fetchone():
         raise ApiError(422, "Bu kullanıcı adı kullanılıyor")
     salt = secrets.token_bytes(16)
     uid = c.execute(
@@ -114,6 +127,7 @@ def register(c, body):
 
 
 def profile(c, username, viewer=None):
+    username = _canonical_login(c, username)
     row = c.execute(
         "SELECT id,username,name,role FROM users WHERE username=?", (username,)
     ).fetchone()

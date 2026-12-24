@@ -136,12 +136,23 @@ class LocalFilter(unittest.TestCase):
             "'Salak' kelimesi neden yasak?",  # quoted
             "Hoca bana gerizekalı demiş",  # reporting cue
             "Bu siktiğimin sunucusu yine çöktü",  # profanity, nobody addressed
-            "Ali tam bir ahmak",  # third person
+            "Sunucu tam bir ahmak",
+            "Ali tam bir ahmak dedi",
+            "‘Ali tam bir ahmak’",
             "shit bu sunucu yine çöktü",
             "göt gibi sunucu",
             "porno izlemek için site önerin amcıklar vpnsiz bi yere girdirmiyo",  # live post 2026-12-18
         ]:
             self.assertEqual(self.local(text), "review", text)
+
+    def test_named_third_person_attack(self):
+        for text in (
+            "Ali tam bir ahmak",
+            "Kerem gerçekten gerizekalının teki, ona soru sormayın.",
+            "Kerem tam bir ahmak, ödevi kopyalayıp bir de bize ders veriyor.",
+            "@deniz tam bir salak",
+        ):
+            self.assertEqual(self.local(text), "block", text)
 
     def test_block_needs_an_addressee(self):
         for text in [

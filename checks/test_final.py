@@ -6,6 +6,7 @@ import threading
 import unittest
 from unittest.mock import patch
 
+from checks.browser_launch import launch
 from checks.verify import Client, server
 from forum import gemini, moderation
 
@@ -179,7 +180,7 @@ class FinalChecks(unittest.TestCase):
             "```html\n<script>window.pwned=1</script>\n```\n\n`<img src=x onerror=alert(1)>`",
         )
         with sync_playwright() as playwright:
-            browser = playwright.chromium.launch(channel="chrome")
+            browser = launch(playwright)
             page = browser.new_page()
             errors = []
             page.on("pageerror", lambda error: errors.append(str(error)))

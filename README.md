@@ -16,6 +16,8 @@ Windows'ta `py genis_demo.py`. Beş kategoride 120 kurgusal konu, 127 yanıt ve 
 
 ## Demo hesapları
 
+Eski `moderator` kullanıcı adıyla da giriş yapabilirsiniz. Aynı adlı eski bir hesap varsa kendi parolası ve yetkileri korunur. Yeni kurulumda bu ad `muhittin` hesabına yönlenir.
+
 |Kullanıcı|Rol|Yalnız yerel demo parolası|
 |---|---|---|
 |muhittin|Moderatör|Forum25!demo|
@@ -45,6 +47,9 @@ Eski kurgusal yazarların giriş parolası yoktur. V1 veritabanı ilk çalışt�
 ```sh
 python3 -m unittest discover -v
 python3 checks/invariants.py
+python3 checks/moderation_contract.py
+python3 checks/report_evidence.py
+python3 checks/report_search.py
 python3 checks/calibrate.py
 python3 checks/experiment.py
 python3 checks/moderation_eval.py --skip-gemini   # anahtarla: --skip-gemini olmadan
@@ -53,8 +58,14 @@ python3 checks/verify.py --browser
 python3 checks/capture.py --out /tmp/engdesign25-yeni-cekimler
 ```
 
-Bu kontroller Gemini anahtarı gerektirmez. Tarayıcı adımları ve kod bloğu testi için Playwright ve Chrome kullanıldı. Uygulamayı başlatmak için bu ikisi gerekmez. Tam koşuda tüm testler geçti (sayı `evidence/v2/unit.log` içinde). Gerçek tarayıcı gerektirmeyen arama denetimi için `python3 checks/verify.py` yeterli. Otomatik kontroller geçici veritabanları kullanır.
+Bu kontroller Gemini anahtarı gerektirmez. Tarayıcı testleri için `python3 -m pip install playwright` ve `python3 -m playwright install chromium` çalıştırın. Alternatif olarak `CHROMIUM_EXECUTABLE` ortam değişkenine Chromium dosyasının tam yolunu verin. Uygulamayı başlatmak için tarayıcı test araçları gerekmez.
 
-`checks/calibrate.py` 24 kurgusal soru ve 15 ilgisiz arama için `evidence/semantic_controls.json.gz` içindeki 39 vektörü kullanır. En fazla bir yanlış öneri bırakan eşik `checks/semantic_threshold.json` içinde. `checks/experiment.py` 20 kayıtlı sorgu vektörünü aynı laboratuvar işlevine verir ve `evidence/v2/search.json` dosyasını çevrimdışı yeniden üretir. Bu tekrar normal tarayıcı oturumunu etkilemez. 
+### 24 Aralık 2026 doğrulaması
+
+[62 test](evidence/regression/unit.log) · [Tarayıcı akışları](evidence/regression/browser.log) · [Veritabanı ve arama](evidence/regression/offline.log)
+
+Yerel filtre doğrudan bir kişiyi hedefleyen bazı açık hakaret kalıplarını engeller. Alıntıları ve hedefi belirsiz ifadeleri incelemeye gönderir. 60 etiketli örnekte 48 karar eşleşti. Bu örnekler geliştirme sırasında görüldü. Ölçüm canlı Gemini performansını göstermez. Arama ve kalibrasyon artık aynı toplama yöntemini kullanır. `evidence/v2` önceki ölçümleri içerir.
+
+`checks/calibrate.py` 24 kurgusal soru ve 15 ilgisiz arama için `evidence/semantic_controls.json.gz` içindeki 39 vektörü kullanır. En fazla bir yanlış öneri bırakan eşik `checks/semantic_threshold.json` içinde. `checks/experiment.py` 20 kayıtlı sorgu vektörünü aynı laboratuvar işlevine verir ve `evidence/v2/search.json` dosyasını çevrimdışı yeniden üretir. Bu tekrar normal tarayıcı oturumunu etkilemez.
 
 [Kanıtlar ve teslim bilgisi](TESLIM.md) · [Muhittin için proje turu](PROJE_TURU.md) · [V2 planı ve sözleşme](PLAN_V2.md). Çelişen maddelerde V2 geçerli.

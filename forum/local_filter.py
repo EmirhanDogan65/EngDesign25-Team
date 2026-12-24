@@ -104,7 +104,7 @@ def insult_hits(text):
 #   1. only inside quotation marks:             'Salak' kelimesi neden yasak?
 #   2. next to a reporting or meta cue:         bana "aptal" demiş / kelimesi / filtre
 #   3. not addressed to anyone: no sen/siz/-sın ending, e.g. profanity about a
-#      server or a week, or an insult about a third person.
+#      server or a week. Explicit named targets are handled below.
 # Only an unquoted insult plus an addressee marker is blocked. Irony and implied
 # insults contain no listed word, so this filter still publishes them.
 _QUOTED = re.compile(r"(?<!\w)[\"“‘'«]([^\"“”‘’'«»]{1,60})[\"”’'»](?!\w)")
@@ -133,6 +133,23 @@ def _addressed(words, hits):
     )
 
 
+# Restrict third-person blocking to direct predicates, e.g. "Ali tam bir ...".
+# Ambiguous standalone words and comments about objects stay in review.
+_NAMED_TARGET = re.compile(
+    r"(?:^|[.!?;]\s+)(@\w+|[A-ZÇĞİÖŞÜ][a-zçğıöşü]{1,30})\s+"
+    r"(?:(?:gerçekten|resmen|tam|çok|bir)\s+){1,3}(\w+)"
+)
+_NON_PERSON = set("bu su o bir bence bugun sistem sunucu kod proje uygulama program "
+                  "site hafta gun ders bilgisayar soru yorum algoritma hata internet".split())
+
+
+def _named_attack(text):
+    for target, predicate in _NAMED_TARGET.findall(text):
+        if fold(target) not in _NON_PERSON and insult_hits(predicate):
+            return True
+    return False
+
+
 def assess_local(text):
     """Return (decision, reason, "local")."""
     inside = " ".join(m.group(1) for m in _QUOTED.finditer(text))
@@ -145,6 +162,6 @@ def assess_local(text):
     words = tokens(outside)
     if CUES & set(words):
         return "review", "Hakaret sözcüğü aktarım olabilir; moderatör baksın.", "local"
-    if not _addressed(words, hits):
+    if not _addressed(words, hits) and not _named_attack(outside):
         return "review", "Hakaret sözcüğü var, muhatap belli değil; moderatör baksın.", "local"
     return "block", "Kişiye yönelik hakaret bulundu.", "local"

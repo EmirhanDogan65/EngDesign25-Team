@@ -9,6 +9,7 @@ from playwright.sync_api import expect, sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from checks.browser_launch import launch
 from checks.verify import server
 
 
@@ -26,7 +27,7 @@ def capture_mode(port, out, width, height, theme):
     prefix = "mobile" if mobile else "desktop"
     url = f"http://127.0.0.1:{port}/"
     with sync_playwright() as p:
-        browser = p.chromium.launch(channel="chrome")
+        browser = launch(p)
         context = browser.new_context(
             viewport={"width": width, "height": height},
             device_scale_factor=1,

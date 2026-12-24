@@ -2,6 +2,7 @@
 
 from playwright.sync_api import expect, sync_playwright
 
+from checks.browser_launch import launch
 from checks.verify import DEMO_PASSWORD, Client, deep_chain
 
 
@@ -11,7 +12,7 @@ def run(port):
     author.login("defne")
     post_id, leaf = deep_chain(author)
     with sync_playwright() as p:
-        browser = p.chromium.launch(channel="chrome")
+        browser = launch(p)
         page = browser.new_page(viewport={"width": 1366, "height": 900}, locale="tr-TR")
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
@@ -112,8 +113,8 @@ def live_flow(port):
         box.locator("[type=submit]").click()
 
     with sync_playwright() as p:
-        first = p.chromium.launch(channel="chrome")
-        second = p.chromium.launch(channel="chrome")
+        first = launch(p)
+        second = launch(p)
         moderator = enter(first, "muhittin")
         student = enter(second, "defne")
         expect(moderator.locator(".watching")).to_contain_text("2 kişi")
