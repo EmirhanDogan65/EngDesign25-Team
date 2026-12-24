@@ -13,7 +13,7 @@ class Tur2(unittest.TestCase):
         self.port = runner.__enter__()
         self.addCleanup(runner.__exit__, None, None, None)
         self.mod, self.author, self.reader = [Client(self.port) for _ in range(3)]
-        self.mod.login("moderator")
+        self.mod.login("muhittin")
         self.author.login("defne")
         self.reader.login("selin")
         self.body = dict(

@@ -45,10 +45,10 @@ async function route() {
     onLive: (fn) => listeners.push(fn),
     onLeave: (fn) => leave.push(fn),
     setTitle: (title) => {
-      if (mine === turn) document.title = `${title} | EngDesign Forum`;
+      if (mine === turn) document.title = `${title} | Buffer Overflow`;
     },
   };
-  document.title = 'EngDesign Forum';
+  document.title = 'Buffer Overflow';
   try {
     const content = await page(ctx, ...(hash.match(pattern) || []).slice(1));
     if (mine !== turn) return;
@@ -125,7 +125,7 @@ function drawTop() {
     el(
       'div',
       { class: 'top-in' },
-      el('a', { class: 'brand', href: '#/' }, logo(), 'EngDesign Forum'),
+      el('a', { class: 'brand', href: '#/' }, logo(), 'Buffer Overflow'),
       el(
         'nav',
         { class: 'top-nav', 'aria-label': 'Ana menü' },

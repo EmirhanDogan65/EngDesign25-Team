@@ -1,17 +1,58 @@
 test_browser_boundaries (checks.test_architecture.Architecture) ... ok
 test_python_boundaries (checks.test_architecture.Architecture) ... ok
+test_text_files_name_their_encoding (checks.test_architecture.FileEncoding) ... ok
+test_200_reply_limit (checks.test_contract.Contract) ... ok
+test_accepted_answer_rules (checks.test_contract.Contract) ... ok
+test_appeal_of_someone_elses_post_is_403 (checks.test_contract.Contract) ... ok
+test_appeal_of_unknown_item_is_404 (checks.test_contract.Contract) ... ok
+test_double_appeal_is_409 (checks.test_contract.Contract) ... ok
+test_log_records_why_gemini_was_not_used (checks.test_contract.Contract) ... ok
+test_reply_depth_limit (checks.test_contract.Contract) ... ok
+test_three_outcomes_over_http (checks.test_contract.Contract) ... ok
+test_matrix_precision_recall_and_unanswered (checks.test_eval.Arithmetic) ... ok
+test_search_score (checks.test_eval.Arithmetic) ... ok
+test_skipped_without_gemini (checks.test_eval.Arithmetic) ... ok
+test_search_judgments_cover_every_query (checks.test_eval.Labels) ... ok
+test_test_set_is_balanced_and_separate_from_dev (checks.test_eval.Labels) ... ok
+test_moderation_summary_matches_rows (checks.test_eval.StoredOutputs) ... ok
+test_search_summary_matches_rows (checks.test_eval.StoredOutputs) ... ok
 test_code_block_is_rendered_as_text_in_browser (checks.test_final.FinalChecks) ... ok
 test_comment_words_do_not_enter_search_index (checks.test_final.FinalChecks) ... ok
-test_quota_429_uses_local_moderation_fallback (checks.test_final.FinalChecks) ... ok
+test_quota_429_uses_local_moderation_fallback (checks.test_final.FinalChecks) ... gemini_unavailable cause=http_error:429 attempts=2 ms=0
+gemini_unavailable cause=http_error:429 attempts=2 ms=0
+ok
 test_sse_disconnect_and_reconnect_receives_other_writer (checks.test_final.FinalChecks) ... ok
 test_tied_likes_sort_is_stable_and_solution_can_change_or_clear (checks.test_final.FinalChecks) ... ok
 test_two_simultaneous_writers_keep_both_records (checks.test_final.FinalChecks) ... ok
+test_content_spans_categories_tags_replies_and_solutions (checks.test_genis.GenisDemo) ... ok
+test_failed_seed_rolls_back_every_added_row_and_marker (checks.test_genis.GenisDemo) ... ok
+test_seed_is_40_total_and_repeatable_without_reviving_deletions (checks.test_genis.GenisDemo) ... ok
 test_cache_and_stale_vectors (checks.test_layers.Layers) ... ok
 test_closed_payload_and_rollback (checks.test_layers.Layers) ... ok
 test_control_queries_and_lab_consistency (checks.test_layers.Layers) ... ok
 test_filter_and_offline (checks.test_layers.Layers) ... ok
 test_no_network_for_results (checks.test_layers.Layers) ... ok
-test_bad_model_responses (checks.test_moderation.Moderation) ... ok
+test_busy (checks.test_moderation.Causes) ... gemini_unavailable cause=busy attempts=0 ms=0
+ok
+test_causes (checks.test_moderation.Causes) ... gemini_unavailable cause=timeout attempts=1 ms=0
+gemini_unavailable cause=http_error:400 attempts=1 ms=0
+gemini_unavailable cause=bad_json attempts=1 ms=0
+gemini_unavailable cause=bad_json attempts=1 ms=0
+gemini_unavailable cause=empty_response attempts=1 ms=0
+gemini_unavailable cause=invalid_decision attempts=1 ms=0
+gemini_unavailable cause=too_large attempts=1 ms=0
+ok
+test_no_key (checks.test_moderation.Causes) ... ok
+test_retry_gives_up_after_two_attempts (checks.test_moderation.Causes) ... gemini_unavailable cause=http_error:503 attempts=2 ms=0
+ok
+test_retry_on_rate_limit_then_success (checks.test_moderation.Causes) ... ok
+test_block_needs_an_addressee (checks.test_moderation.LocalFilter) ... ok
+test_no_false_positive_on_prefix_words (checks.test_moderation.LocalFilter) ... ok
+test_review_rule (checks.test_moderation.LocalFilter) ... ok
+test_bad_model_responses (checks.test_moderation.Moderation) ... gemini_unavailable cause=timeout attempts=1 ms=0
+gemini_unavailable cause=empty_response attempts=1 ms=0
+gemini_unavailable cause=bad_json attempts=1 ms=0
+ok
 test_local_only (checks.test_moderation.Moderation) ... ok
 test_model_contract (checks.test_moderation.Moderation) ... ok
 test_block_appeal_and_self_moderation (checks.test_tur2.Tur2) ... ok
@@ -32,7 +73,7 @@ test_transport (test_server.Tur1) ... ok
 test_validation (test_server.Tur1) ... ok
 
 ----------------------------------------------------------------------
-Ran 32 tests in 13.999s
+Ran 59 tests in 18.953s
 
 OK
 Hit@3 • Kasım 14/20, kelime 18/20, harf parçası ile 19/20

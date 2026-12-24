@@ -99,7 +99,8 @@ CREATE TABLE IF NOT EXISTS moderation_log (
     method TEXT NOT NULL CHECK(method IN ('gemini','local','moderator')),
     ms INTEGER NOT NULL CHECK(ms>=0),
     excerpt TEXT NOT NULL CHECK(length(excerpt)<=40),
-    created_at TEXT NOT NULL
+    created_at TEXT NOT NULL,
+    cause TEXT CHECK(cause IS NULL OR length(cause)<=40)
 );
 CREATE UNIQUE INDEX IF NOT EXISTS one_open_report_per_content ON moderation_items(post_id,coalesce(comment_id,0)) WHERE source='report' AND state='open';
 CREATE TABLE IF NOT EXISTS embeddings (

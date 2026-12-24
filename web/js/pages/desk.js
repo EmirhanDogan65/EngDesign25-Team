@@ -83,7 +83,7 @@ export default async function desk(ctx) {
                   {},
                   el('td', {}, entry.text, el('time', {}, ago(entry.at))),
                   el('td', {}, el('span', { class: `verdict ${entry.decision}` }, DECISION[entry.decision])),
-                  el('td', {}, METHOD[entry.method]),
+                  el('td', {}, METHOD[entry.method], entry.cause ? el('time', {}, entry.cause) : ''),
                   el('td', { class: 'num' }, entry.ms ? `${entry.ms} ms` : ''),
                 ),
               ),

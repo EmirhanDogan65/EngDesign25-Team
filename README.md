@@ -1,70 +1,60 @@
-# EngDesign Forum
+# Buffer Overflow · Takım 25 · V2 · Final
 
-**CEN317 · Takım 25** — Bir öğrenci “veritabanı kilitlenmesi” yazıyor. Forum daha önceki SQLite sorusunu ve işe yarayan çözümü gösteriyor. Çözüm yetmezse öğrenci yeni soru açıp tartışmayı sürdürebiliyor.
+**Ekip sürümü · 24 Aralık 2026**
 
-[90 saniyelik tanıtım](TANITIM.md) · [Sunum](delivery/CEN317_Takim25_Sunum.pdf) · [Rapor](delivery/CEN317_Takim25_Final.pdf) · [Kod turu ve 13 soru](PROJE_TURU.md)
+Güncel kod için `main` dalını kullanın. [Güncel ZIP arşivini indirin](https://github.com/MuhittinYilmazer/EngDesign25-Team/archive/refs/heads/main.zip) veya `git pull --ff-only origin main` çalıştırın. `delivery/` ve `sources/` altındaki eski paketler arşivdir. Geniş demo için `python3 genis_demo.py` çalıştırın.
 
-![Başlık yazılırken bulunan SQLite sorusu](evidence/v2/screens/desktop-light-suggest.png)
+Proje dizininde `python3 main.py` çalıştırıp [yerel forumu aç](http://127.0.0.1:8000/). Python 3.10 ve FTS5 ile trigram destekli SQLite yeterli. Uygulama yeni paket gerektirmez. Sunucuyu Ctrl+C ile durdurabilirsin.
 
-## Hemen deneyelim
+## Geniş demo (120 konu)
 
-Python 3.10+ ve FTS5 ile trigram destekli SQLite yeterli. Uygulama için paket kurulumu veya API anahtarı gerekmiyor.
-
-```bash
-git clone https://github.com/MuhittinYilmazer/EngDesign25-Team.git
-cd EngDesign25-Team
+```sh
 python3 genis_demo.py
 ```
 
-Windows’ta son komut `py genis_demo.py`. [Forumu aç](http://127.0.0.1:8000). Kapatmak için Ctrl+C. Her bilgisayarda ayrı bir yerel forum açılır. Canlı yanıtları görmek için aynı bilgisayarda bir normal ve bir gizli pencere kullanın.
+Windows'ta `py genis_demo.py`. Beş kategoride 120 kurgusal konu, 127 yanıt ve 80 kabul edilmiş çözüm `forum.genis.db` dosyasına yüklenir (24 temel konu + `demo_ek.json` 16 + `demo_kampus.json` 80). Deneylerin ölçüldüğü 24 konuluk set `python3 main.py` ile açılır ve değişmez. İkisi aynı anda çalışacaksa farklı `PORT` ver. Ekran görüntüleri 120 konuluk geçici veritabanından alınır: `python3 checks/capture.py`.
 
-| Hangi demo? | Komut | Veri |
+## Demo hesapları
+
+|Kullanıcı|Rol|Yalnız yerel demo parolası|
 |---|---|---|
-| Arkadaşlarla denemek için | `python3 genis_demo.py` | `forum.genis.db` içinde 40 soru |
-| Rapordaki deneyi izlemek için | `python3 main.py` | `forum.db` içinde 24 soru |
+|muhittin|Moderatör|Forum25!demo|
+|defne|Üye|Forum25!demo|
+|selin|Üye|Forum25!demo|
 
-İki sürüm de varsayılan olarak 8000 portunu kullanır. Birini durdurduktan sonra diğerini başlatın. Yeniden açınca yazdıklarınız korunur. Terminalde güncelleme için proje klasöründe `git pull --ff-only` kullanın. Sadece değişiklikleri almak için `git fetch origin` yeterli.
+Eski kurgusal yazarların giriş parolası yoktur. V1 veritabanı ilk çalıştırmada `forum.v1.db` olarak korunur. V2 temiz veriyle başlar. `demo.json` sırası sabittir. `demo_threads.json` beş konunun tartışmalarını değiştirir. Başka bir dosya veya port için `FORUM_DB` ve `PORT` ortam değişkenleri kullanılabilir.
 
-**Demo hesapları** · `defne` ve `selin` üye, `moderator` moderatör. Üçünün yerel demo parolası `Forum25!demo`. Bu hesapları yalnız deneme amaçlı kullanın.
+## Beş adımda demo
 
-## Üç dakikalık deneme
+1. Ayrı iki tarayıcıda `muhittin` ve `defne` hesaplarına gir. Aynı tarayıcıdaki sekmeler oturum çerezini paylaşır.
+2. Defne olarak **Soru sor** ekranında “veritabanı kilitlenmesi” yaz. SQLite sorusunun kabul edilmiş yanıtını incele. **Bu sorunumu çözdü** düğmesi üye ve soru başına tek kayıt oluşturur. “hava durumu” için öneri beklenmez.
+3. İki tarayıcıda da aynı [SQLite sorusunu](http://127.0.0.1:8000/#/konu/7) aç. Birinde yanıt yaz. Diğerinde çıkan **yanıtladı, göster** düğmesi yeni yanıta götürür. Yazılmakta olan taslak kalır.
+4. Yerel filtreyle itirazı denemek için sunucuyu `GEMINI_API_KEY='' python3 main.py` ile çalıştır. Defne olarak “Sen aptalsın” yaz ve **Moderatör baksın** seçeneğine bas. Muhittin olarak **Masa** sayfasında karar ver. Kararı Defne bildirimlerinde görür.
+5. **Laboratuvar** sayfasında aynı sorgunun dört yöntemle sıralamasını karşılaştır. Bir hazır sorgu seçildiğinde beklenen konu yeşil işaretlenir. Bu işaret sıralamayı etkilemez. Sonuç sayısı, önlenen tekrar sayısından bağımsızdır.
 
-1. Defne ile **veritabanı kilitlenmesi** yazın. 7 numaralı sorudaki çözümü ve tartışma haritasını açın. **Soru sor** ekranında aynı başlığı yazarak çözümü yararlı bulduğunuzu işaretleyin.
-2. İki etiketli yeni bir soru gönderin. İkinci pencerede Selin ile oy verip yanıtlayın. Defne’nin sayfasında uyarıyı açın ve **Çözüm bu** ile yanıtı işaretleyin.
-3. Anahtarsız demoda “Bu yöntem berbat sonuç veriyor” ile “Sen aptalsın” örneklerini karşılaştırın. Engellenen mesaja itiraz edin. `moderator` hesabıyla **Masa** ekranını açın.
-4. **Laboratuvar** içinde “kelime başlangıcı” örneğini deneyin. Hedefi kaçıran bir arama da göreceksiniz.
+## Davranış ve sınırlar
 
-## İsteğe bağlı Gemini kurulumu
+- Soru, yanıt, düzenleme, silme, oy, beğeni, çözüm, kaydetme, profil ve rozetler Tur 1'den korunur. Bir konuda en fazla 200 yanıt satırı tutulur. Yanıt ağacı en fazla 50 düzey iner (51. düzey 422 döner).
+- Sıralama aramada ilgililik, diğer listelerde son hareket ile başlar. Başlık, etiket ve metin BM25 ağırlıkları 8, 4 ve 1. Kelime önekleri ve üç harfli parçalar RRF ile birleştirilir (`k=60`). Öneri için metin yakınlığı veya anlam eşiği gerekir. Arama listesi kelime eşleşmelerini de kabul eder.
+- Sunucu, anahtar tanımlıysa yazılan metinleri moderasyon ve soru vektörleri için, aramaları da anlam katmanı için Gemini'ye gönderebilir. Demo için yalnızca kurgusal içerik kullan. Anahtarı `.env` içinde veya ortamda tut. Anahtar ve veritabanı dosyaları Git dışında kalır.
+- Model kapalıysa veya çağrı başarısızsa arama yerel katmanlarla, moderasyon `forum/local_filter.py` ile sürer. Yerel filtre `publish`, `block` ve belirsizlikte (alıntı, aktarım, muhatap yok) `review` döndürür. İma ve iğneleme yakalanmaz. Gemini'nin neden yanıt vermediği `moderation_log.cause` sütununda ve moderatör masası çıktısında durur (`no_key`, `timeout`, `http_error:<kod>` ...). Gemini için çağrı başına 6 sn, toplam 8 sn, 429/5xx ve ağ hatasında tek yeniden deneme. Anlam sıralaması hesaplanamıyorsa laboratuvar bu sütunu boş gösterir. Kayıtlı sonuçların eksik olduğu yönteme isabet sayısı yazılmaz. Laboratuvardaki B yuvası takımın kendi sorgularını bekliyor (`checks/queries_team.tsv` yok). Kör B kümesi ayrıca `checks/additional_search.py` ile ölçülür.
+- İnceleme bekleyen taslak yayına girmez. Düzenlemelerde eski sürüm kalır. İtiraz bir defa yapılabilir. Moderatör kendi içeriğini karara bağlayamaz. Bildirimler alıcıya özeldir. Canlı akış tek sunucu sürecinde çalışır ve 50 bağlantıyla sınırlıdır.
 
-1. [Google AI Studio’da kişisel anahtarınızı oluşturun](https://aistudio.google.com/apikey). [Google’ın anahtar rehberi](https://ai.google.dev/gemini-api/docs/api-key) proje seçimini de anlatıyor.
-2. `main.py` yanındaki [`.env.example`](.env.example) dosyasını **`.env`** adıyla kopyalayın. Var olan `.env` dosyanız varsa onu açın. Linux/macOS için `cp -n .env.example .env`, PowerShell için `Copy-Item .env.example .env` komutunu dosya yokken kullanabilirsiniz.
-3. **Yalnız `.env` içinde** `GEMINI_API_KEY=` satırında eşittirin sağına kendi anahtarınızı yapıştırıp kaydedin. Sunucuyu kapatıp yeniden başlatın. Anahtarı örneğe, sohbete veya Git’e eklemeyin.
-4. Kurgusal bir yorum gönderin. **Masa → Son kararlar** satırında Gemini ya da yerel yöntemi görebilirsiniz. **Laboratuvar** içinde sorgu vektörü alınabildiyse **+ Anlam** sütunu çalışır.
+## Doğrulama
 
-Anahtar açıksa soru, yanıt ve sorgu metinleri Google’a gönderilebilir. Kişisel veri girmeyin. Anahtar yoksa, kota aşılırsa veya süre dolarsa yerel kelime filtresi ve iki yerel arama katmanı çalışmaya devam eder. `.env` Git dışında, bilgisayarınızda kalır.
-
-## Mimari
-
-Tarayıcıdaki [`web/js/api.js`](web/js/api.js), [Python sunucusuna](forum/server.py) JSON istekleri gönderir. [Konu modülü](forum/topics.py) oturum ve sahipliği kontrol eder. [SQLite şeması](forum/schema.sql) konuyu, etiketleri ve iki FTS5 indeksini birlikte günceller. Kayıt tamamlanınca [canlı yayın](forum/live.py) ilgili tarayıcılara bildirim gönderir.
-
-- [Arama](forum/search.py) başlığa 8, etikete 4, gövdeye 1 ağırlık verir. Harf parçaları Türkçe ekleri yakalamaya yardımcı olur. Gemini açıksa vektör sırası da eklenebilir.
-- [Moderasyon](forum/moderation.py) yayımlama, engelleme veya inceleme kararı verir. İtirazı başka bir moderatör değerlendirebilir.
-- [Hesaplar](forum/accounts.py) oturum, profil ve rozetleri yönetir. Bir kişi aynı soruya tek oy verir. Çözümü yalnız soruyu açan üye seçer.
-
-## Neyi sadeleştirelim?
-
-İlk tanıtımda soru → mevcut çözüm → canlı yanıt yolunu gösterelim. Rozetler, kaydetme, profil istatistikleri ve laboratuvarı isteyenler sonradan keşfedebilir. [Ekip için kısa anlatım ve geri bildirim soruları](TANITIM.md) hazır. Bu sürümde özellik kaldırılmadı.
-
-## Testler ve belgeler
-
-```bash
+```sh
 python3 -m unittest discover -v
 python3 checks/invariants.py
+python3 checks/calibrate.py
 python3 checks/experiment.py
+python3 checks/moderation_eval.py --skip-gemini   # anahtarla: --skip-gemini olmadan
+python3 checks/additional_search.py --offline
+python3 checks/verify.py --browser
+python3 checks/capture.py --out /tmp/engdesign25-yeni-cekimler
 ```
 
-Deney 24 soruluk sabit veriyle ve kayıtlı vektörlerle çevrimdışı çalışır. Chrome ve Playwright kuruluysa `python3 checks/verify.py --browser` ile iki tarayıcıyı, `python3 checks/capture.py --out yeni_cekimler` ile dört görünümü deneyebilirsiniz.
+Bu kontroller Gemini anahtarı gerektirmez. Tarayıcı adımları ve kod bloğu testi için Playwright ve Chrome kullanıldı. Uygulamayı başlatmak için bu ikisi gerekmez. Tam koşuda tüm testler geçti (sayı `evidence/v2/unit.log` içinde). Gerçek tarayıcı gerektirmeyen arama denetimi için `python3 checks/verify.py` yeterli. Otomatik kontroller geçici veritabanları kullanır.
 
-[Dosya dizini](DOSYALAR.md) · [Teslim ve test kayıtları](TESLIM.md) · [Mimari ve API](PLAN_V2.md) · [Sunum notları](delivery/Sunum_Notlari.md)
+`checks/calibrate.py` 24 kurgusal soru ve 15 ilgisiz arama için `evidence/semantic_controls.json.gz` içindeki 39 vektörü kullanır. En fazla bir yanlış öneri bırakan eşik `checks/semantic_threshold.json` içinde. `checks/experiment.py` 20 kayıtlı sorgu vektörünü aynı laboratuvar işlevine verir ve `evidence/v2/search.json` dosyasını çevrimdışı yeniden üretir. Bu tekrar normal tarayıcı oturumunu etkilemez. 
 
-Bu depo paylaşım için kişisel bilgilerden arındırılmış kopyadır. Eski sürüm kimlikleri özgün deneyleri tanımlar. Raporun kişisel katkıları kesinleşmedi. Takımın bağımsız B sorguları bekliyor.
+[Kanıtlar ve teslim bilgisi](TESLIM.md) · [Muhittin için proje turu](PROJE_TURU.md) · [V2 planı ve sözleşme](PLAN_V2.md). Çelişen maddelerde V2 geçerli.

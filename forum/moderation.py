@@ -1,40 +1,36 @@
 """Moderation decisions, reports, appeals, and moderator queue."""
 
-import re
 import time
 import json
-import unicodedata
 
 from . import ApiError, db, gemini, live
+from .local_filter import assess_local
 
-_INSULTS = ("aptal", "salak", "gerizekali", "ahmak")
+
+def assess_ex(text):
+    """Real system path: Gemini first, local filter when Gemini gives no usable answer.
+
+    cause is None when Gemini answered, otherwise the reason it did not."""
+    started = time.monotonic()
+    out = gemini.decide_ex(text)
+    if out["decision"]:
+        decision, reason, method, cause = out["decision"], out["reason"], "gemini", None
+    else:
+        decision, reason = assess_local(text)[:2]
+        method, cause = "local", out["cause"]
+    ms = int((time.monotonic() - started) * 1000)
+    return {
+        "decision": decision,
+        "reason": reason,
+        "method": method,
+        "ms": ms,
+        "cause": cause,
+    }
 
 
 def assess(text):
-    started = time.monotonic()
-    answer = gemini.decide(text)
-    decision, reason, method = answer if answer else (*assess_local(text)[:2], "local")
-    return decision, reason, method, int((time.monotonic() - started) * 1000)
-
-
-def assess_local(text):
-    folded = "".join(
-        x
-        for x in unicodedata.normalize(
-            "NFKD", text.replace("ı", "i").replace("İ", "i").casefold()
-        )
-        if not unicodedata.combining(x)
-    )
-    words = re.findall(r"\w+", folded)
-    hit = next(
-        (word for word in _INSULTS if any(token.startswith(word) for token in words)),
-        None,
-    )
-    return (
-        "block" if hit else "publish",
-        "Kişiye yönelik hakaret bulundu." if hit else "Yerel denetimde uygun bulundu.",
-        "local",
-    )
+    out = assess_ex(text)
+    return out["decision"], out["reason"], out["method"], out["ms"]
 
 
 def _item(c, item_id):
@@ -95,6 +91,7 @@ def desk(c, uid):
             }.get(r["decision"], r["decision"]),
             "method": r["method"],
             "ms": r["ms"],
+            "cause": r["cause"],
             "at": r["created_at"],
         }
         for r in c.execute("SELECT * FROM moderation_log ORDER BY id DESC LIMIT 100")
@@ -289,7 +286,11 @@ def report(c, uid, body):
 
 def appeal(c, uid, item_id):
     row = _item(c, item_id)
-    if row["author_id"] != uid or row["source"] != "model" or row["state"] != "blocked":
+    if row["author_id"] != uid or row["source"] not in ("model", "appeal"):
+        raise ApiError(403, "Bu yazı için itiraz edemezsin.")
+    if row["source"] == "appeal":
+        raise ApiError(409, "Bu yazı için itiraz zaten gönderildi.")
+    if row["state"] != "blocked":
         raise ApiError(403, "Bu yazı için itiraz edemezsin.")
     changed = c.execute(
         "UPDATE moderation_items SET source='appeal',state='open',decided_by=NULL,decided_at=NULL WHERE id=? AND state='blocked' AND source='model'",

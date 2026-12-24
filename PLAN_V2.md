@@ -98,7 +98,7 @@ Var olan tablolar kalır. Değişenler ve yeniler:
 
 Eski `forum.db` ilk açılışta `forum.v1.db` adıyla yedeklenir ve yeni şemayla kurulur. `demo.json` **değişmez**, çünkü arama deneyi ona bağlı. Tartışmalar `demo_threads.json` dosyasından gelir.
 
-Demo hesapları: `moderator` (moderatör), `defne` ve `selin` (üye). Parolaları README'de yazar, yalnızca yerel demo içindir. Var olan demo yazarları giriş yapılamayan hesaplardır.
+Demo hesapları: `muhittin` (moderatör), `defne` ve `selin` (üye). Parolaları README'de yazar, yalnızca yerel demo içindir. Var olan demo yazarları giriş yapılamayan hesaplardır.
 
 ## 4. API sözleşmesi
 

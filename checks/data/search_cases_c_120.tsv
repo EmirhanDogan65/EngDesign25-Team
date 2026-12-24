@@ -1,0 +1,23 @@
+id	query	targets
+Q01	Eski istek yeni arama sonucunu değiştiriyor	44
+Q02	Yorum yazılmamış dersleri de listede tutmak	29,58
+Q03	Etket adını değiştirdim ama aramada eskisi çıkıyor	71
+Q04	İki sütunlu indeks varken yalnızca ikinci kolondan aramak	31,57
+Q05	USB'den güç geliyor ama bilgisayar kartı tanımıyor	91
+Q06	Butona bir kere basınca sayac iki artıyor	98
+Q07	Sensörü taktım I2C taramasında bütün adresler boş	100
+Q08	Telefonda uzun URL yüzünden sayfayı yana kaydırabiliyorum	45
+Q09	Model servisi kota sınırına ulaşınca yazdığım metin kayboluyor	76
+Q10	Başlığı değiştirdim ama anlamsal arama eski metni buluyor	79
+Q11	Aynı yoruma iki kişi farklı moderasyon etiketi verdi	80
+Q12	Bir konunun sadece bir kabul edilmiş yanıtı olması için tablo tasarımı	69
+Q13	Sunum salonunda Wi-Fi yoksa demoyu nasıl gösteririz	87,113
+Q14	İki kişi farklı final dosyasını düzenlemiş sürümleri nasıl birleştiririz	112,115
+Q15	Rapordaki ekran resminin altına hangi açıklama yazılır	110
+Q16	İki tarayıcı aynı kaydı başka saatte gösteriyor UTC saklamak	52
+Q17	İki bağlantı SQLite verisine aynı anda yazınca kilitleniyor	7,61
+Q18	Gerçek öğrenci yorumları uzaktaki moderasyon servisine gönderilmeli mi	85
+Q19	KYK akşam yemek menüsünde bugün ne var	
+Q20	Üniversite ring otobüsü son sefer saat kaçta	
+Q21	Trigonometrik integralde değişken seçimi	
+Q22	Erlenmayer şişesinin hacmini mililitre ile ölçmek	

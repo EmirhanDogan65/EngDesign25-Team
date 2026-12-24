@@ -112,13 +112,16 @@ class FinalChecks(unittest.TestCase):
 
         with (
             patch.dict(os.environ, {"GEMINI_API_KEY": "test-only-key"}),
+            patch.object(gemini, "BACKOFF", 0),
             patch.object(gemini, "_request", side_effect=quota) as request,
         ):
-            clean = moderation.assess("Bu algoritma berbat sonuç veriyor.")
-            abusive = moderation.assess("Sen aptalsın.")
-        self.assertEqual((clean[0], clean[2]), ("publish", "local"))
-        self.assertEqual((abusive[0], abusive[2]), ("block", "local"))
-        self.assertEqual(request.call_count, 2)
+            clean = moderation.assess_ex("Bu algoritma berbat sonuç veriyor.")
+            abusive = moderation.assess_ex("Sen aptalsın.")
+        self.assertEqual((clean["decision"], clean["method"]), ("publish", "local"))
+        self.assertEqual((abusive["decision"], abusive["method"]), ("block", "local"))
+        self.assertEqual(abusive["cause"], "http_error:429")
+        # Each message gets one retry on 429.
+        self.assertEqual(request.call_count, 4)
 
     def test_tied_likes_sort_is_stable_and_solution_can_change_or_clear(self):
         first = self.post("Tie order first", "Same like count.")

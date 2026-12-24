@@ -137,9 +137,9 @@ def check_demo(c):
 
     def fake_service(text):
         assert not c.in_transaction, "Denetim öncesinde yazma işlemi başladı"
-        return None
+        return dict(decision=None, reason=None, cause="timeout", attempts=1, ms=0)
 
-    with patch.object(gemini, "decide", side_effect=fake_service):
+    with patch.object(gemini, "decide_ex", side_effect=fake_service):
         result = topics.create_comment(
             c, uid, 1, {"content": "Sen aptalsın " + "x" * 60}
         )

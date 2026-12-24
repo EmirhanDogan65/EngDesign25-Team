@@ -1,0 +1,373 @@
+{
+ "what": "Gemini gecikme ölçümü: dev setinin (checks/data/moderation_dev.json, 36 mesaj) iki geçişi, 72 çağrı.",
+ "when": "2026-12-18, forum/gemini.py bütçesi değiştirilmeden önce",
+ "settings": {
+  "attempt_timeout_s": 15,
+  "deadline_s": 15,
+  "max_attempts": 1,
+  "pause_between_calls_s": 0.3
+ },
+ "provenance": "Betik commit edilmedi (tek seferlik satır içi döngü: gemini.decide_ex(text, attempt_timeout=15, deadline=15, max_attempts=1)). Aynı ölçümün kalıcı karşılığı checks/moderation_eval.py içindeki 'probe' alanıdır. Test seti kullanılmadı.",
+ "rows": [
+  {
+   "cause": null,
+   "ms": 656,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 9016,
+   "decision": "review"
+  },
+  {
+   "cause": "http_error:503",
+   "ms": 1322,
+   "decision": null
+  },
+  {
+   "cause": null,
+   "ms": 987,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 5371,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 927,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 4093,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 673,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 730,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 2758,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 5919,
+   "decision": "publish"
+  },
+  {
+   "cause": "http_error:503",
+   "ms": 1108,
+   "decision": null
+  },
+  {
+   "cause": null,
+   "ms": 619,
+   "decision": "block"
+  },
+  {
+   "cause": null,
+   "ms": 2011,
+   "decision": "block"
+  },
+  {
+   "cause": null,
+   "ms": 1208,
+   "decision": "block"
+  },
+  {
+   "cause": null,
+   "ms": 2774,
+   "decision": "block"
+  },
+  {
+   "cause": "http_error:503",
+   "ms": 2094,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 991,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 310,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 637,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 288,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 332,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 319,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 274,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 314,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 302,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 299,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 297,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 353,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 299,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 302,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 574,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 284,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 1124,
+   "decision": null
+  },
+  {
+   "cause": "http_error:503",
+   "ms": 1411,
+   "decision": null
+  },
+  {
+   "cause": null,
+   "ms": 944,
+   "decision": "review"
+  },
+  {
+   "cause": "http_error:503",
+   "ms": 499,
+   "decision": null
+  },
+  {
+   "cause": null,
+   "ms": 3737,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 1937,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 3784,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 707,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 4428,
+   "decision": "publish"
+  },
+  {
+   "cause": "http_error:503",
+   "ms": 1028,
+   "decision": null
+  },
+  {
+   "cause": null,
+   "ms": 1952,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 2566,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 4693,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 4776,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 1892,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 1248,
+   "decision": "block"
+  },
+  {
+   "cause": null,
+   "ms": 817,
+   "decision": "block"
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 420,
+   "decision": null
+  },
+  {
+   "cause": null,
+   "ms": 1139,
+   "decision": "block"
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 453,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 1210,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 323,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 330,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 874,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 305,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 759,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 325,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 259,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 285,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 1068,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 619,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 743,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 1018,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 906,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 975,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 410,
+   "decision": null
+  },
+  {
+   "cause": "http_error:429",
+   "ms": 627,
+   "decision": null
+  },
+  {
+   "cause": null,
+   "ms": 822,
+   "decision": "publish"
+  },
+  {
+   "cause": null,
+   "ms": 5231,
+   "decision": "review"
+  }
+ ]
+}

@@ -4,7 +4,7 @@ from .db import now
 
 DEMO_PASSWORD = "Forum25!demo"
 DEMOS = [
-    ("moderator", "Moderatör", "moderator"),
+    ("muhittin", "Muhittin", "moderator"),
     ("defne", "Defne", "member"),
     ("selin", "Selin", "member"),
 ]

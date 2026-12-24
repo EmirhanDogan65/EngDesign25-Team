@@ -82,7 +82,7 @@ def capture_mode(port, out, width, height, theme):
         expect(map_view).to_be_visible()
         shot("map", top=False)
 
-        login(page, "moderator")
+        login(page, "muhittin")
         page.goto(url + "#/konu/7")
         page.wait_for_selector(".question h1")
         page.locator('[aria-label="Beğen"]').first.click()
@@ -105,8 +105,9 @@ def capture_mode(port, out, width, height, theme):
         student.goto(url + "#/konu/7")
         student.wait_for_selector(".question h1")
         expect(page.locator(".watching")).to_contain_text("2 kişi")
+        # A realistic reply; earlier captures left a test label in the desk log.
         student.locator(".thread + .composer textarea").fill(
-            f"Canlı yanıt {prefix} {theme}."
+            "Kilit hatası geçti, teşekkürler."
         )
         student.locator(".thread + .composer [type=submit]").click()
         expect(page.locator(".new-pill")).to_contain_text("Defne")
@@ -180,7 +181,7 @@ def main():
         (390, 844, "light"),
         (390, 844, "dark"),
     ):
-        with server() as port:
+        with server(wide_demo=True) as port:
             capture_mode(port, out, width, height, theme)
             print(f"HAZIR • {width}x{height} {theme}")
 

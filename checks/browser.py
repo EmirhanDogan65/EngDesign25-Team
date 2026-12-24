@@ -22,7 +22,7 @@ def run(port):
         page.click(".more")
         expect(loc(".row")).to_have_count(24)
         page.click(".top >> text=Giriş yap")
-        page.fill("#login-name", "moderator")
+        page.fill("#login-name", "muhittin")
         page.fill("#login-password", DEMO_PASSWORD)
         page.click(".dialog .primary")
         page.wait_for_selector(".me")
@@ -40,17 +40,23 @@ def run(port):
         expect(last).to_contain_text("Derinlik 50 için yanıt")
         expect(loc(".question .rich")).to_contain_text("<script>örnek</script>")
         expect(loc(".question script")).to_have_count(0)
+        # Level 50 is the last level: one more reply is refused with a visible message.
         last.get_by_text("Yanıtla", exact=True).click()
         loc(".slot .composer textarea").fill("Derinlik 51 için tarayıcı yanıtı")
         loc(".slot .composer [type=submit]").click()
-        expect(loc(".comment")).to_have_count(52)
-        expect(loc(".comment").last).to_contain_text("Derinlik 51 için tarayıcı yanıtı")
-        print("GEÇTİ • derinlik 50 görünür, arayüzden 51'e yanıt, metin güvenliği")
-        author.call("DELETE", f"comments/{leaf}")
+        expect(loc(".slot .composer .form-note")).to_contain_text("en fazla 50 düzey")
+        expect(loc(".comment")).to_have_count(51)
+        print("GEÇTİ • derinlik 50 görünür, 51. düzey arayüzde reddedilir, metin güvenliği")
+        parent = next(
+            c["parent_id"]
+            for c in author.get(f"posts/{post_id}")["comments"]
+            if c["id"] == leaf
+        )
+        author.call("DELETE", f"comments/{parent}")
         page.reload()
-        expect(last).to_contain_text("Bu yanıt silindi.")
-        expect(loc(".comment")).to_have_count(52)
-        expect(loc(".comment").last).to_contain_text("Derinlik 51 için tarayıcı yanıtı")
+        expect(loc(f'[data-comment="{parent}"]')).to_contain_text("Bu yanıt silindi.")
+        expect(loc(".comment")).to_have_count(51)
+        expect(last).to_contain_text("Derinlik 50 için yanıt")
         print("GEÇTİ • derin bir üst yanıt silindiğinde alt yanıt hâlâ görünüyor")
         page.goto(url + "#/sor")
         page.fill("#title", "Yeni deneme sorusu")
@@ -74,7 +80,7 @@ def run(port):
         expect(loc(".comment")).to_have_count(1)
         page.click("text=Çözüm bu")
         expect(loc(".solution").first).to_be_visible()
-        page.goto(url + "#/uye/moderator")
+        page.goto(url + "#/uye/muhittin")
         expect(loc(".harvest")).to_be_visible()
         assert not errors, errors
         print("GEÇTİ • soru açma, eleştiri, hakaret engeli, çözüm seçme ve profil")
@@ -108,7 +114,7 @@ def live_flow(port):
     with sync_playwright() as p:
         first = p.chromium.launch(channel="chrome")
         second = p.chromium.launch(channel="chrome")
-        moderator = enter(first, "moderator")
+        moderator = enter(first, "muhittin")
         student = enter(second, "defne")
         expect(moderator.locator(".watching")).to_contain_text("2 kişi")
         moderator.evaluate("window._tur2Test = 25")

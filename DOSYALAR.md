@@ -1,3 +1,5 @@
+> **Arşiv · 40 konuluk sürüm** — [Güncel 120 konuluk demo ve kurulum](README.md)
+
 # Projede ne nerede?
 
 **İlk bakışta** [README](README.md) ile uygulamayı açın. [Tanıtım](TANITIM.md) 90 saniyelik anlatımı, kısa paylaşım mesajını ve ekip içinde tartışılabilecek sadeleştirmeleri içerir.

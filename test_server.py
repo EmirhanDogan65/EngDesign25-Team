@@ -14,7 +14,7 @@ class Tur1(unittest.TestCase):
         self.addCleanup(running.__exit__, None, None, None)
         self.owner, self.other = Client(port), Client(port)
         self.assertIsNone(self.owner.get("session")["user"])
-        self.assertEqual(self.owner.login("moderator")["role"], "moderator")
+        self.assertEqual(self.owner.login("muhittin")["role"], "moderator")
         self.assertEqual(self.other.login("defne")["role"], "member")
         self.body = dict(
             title="Örnek sıralama",
@@ -96,9 +96,9 @@ class Tur1(unittest.TestCase):
     def test_credentials_and_sessions(self):
         a, b = self.owner, self.other
         b.call("POST", "register", dict(username=None, password="123456789"), 422)
-        b.login("moderator")
+        b.login("muhittin")
         b.call("POST", "logout", {})
-        self.assertEqual(a.get("session")["user"]["username"], "moderator")
+        self.assertEqual(a.get("session")["user"]["username"], "muhittin")
         bad = dict(username="selin", password="geçersiz")
         other = b.call("POST", "login", dict(bad, username="yok"), 401)
         for _ in range(5):
@@ -280,9 +280,9 @@ class Tur1(unittest.TestCase):
         self.assertTrue(post["comments"][0]["deleted"])
         self.assertNotIn("Yeni yanıt", post["comments"][0]["content"])
         self.assertIsNone(post["solution_id"])
-        count = a.get("users/moderator")["solutions"]
+        count = a.get("users/muhittin")["solutions"]
         a.call("PUT", path + "/solution", dict(comment_id=reply))
-        self.assertEqual(a.get("users/moderator")["solutions"], count)
+        self.assertEqual(a.get("users/muhittin")["solutions"], count)
         a.call("DELETE", f"comments/{reply}")
         self.assertNotIn(reply, [x["id"] for x in a.get(path)["comments"]])
 

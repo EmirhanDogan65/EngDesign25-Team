@@ -36,7 +36,7 @@ def read_vectors():
 
 def write_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n")
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def write_vectors(data):
@@ -49,7 +49,7 @@ def write_vectors(data):
 def queries():
     return [
         line.split("\t", 1)[0]
-        for line in (ROOT / "checks" / "queries.tsv").read_text().splitlines()
+        for line in (ROOT / "checks" / "queries.tsv").read_text(encoding="utf-8").splitlines()
     ]
 
 
@@ -90,7 +90,7 @@ def valid(value):
 
 
 def read_cases():
-    lines = (ROOT / "checks" / "moderation_cases.tsv").read_text().splitlines()
+    lines = (ROOT / "checks" / "moderation_cases.tsv").read_text(encoding="utf-8").splitlines()
     return [
         dict(zip(("id", "expected", "text"), line.split("\t", 2))) for line in lines[1:]
     ]
@@ -103,7 +103,7 @@ def moderate():
         return
     active_model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
     try:
-        prior = json.loads(MODERATION.read_text())
+        prior = json.loads(MODERATION.read_text(encoding="utf-8"))
         if prior.get("model") != active_model:
             print("Moderasyon atlandı: kayıtlı dosya başka modele ait.")
             return
@@ -157,7 +157,7 @@ def offline_search():
             hits = [0, 0, 0, 0]
             for query, target in (
                 line.split("\t", 1)
-                for line in (ROOT / "checks" / "queries.tsv").read_text().splitlines()
+                for line in (ROOT / "checks" / "queries.tsv").read_text(encoding="utf-8").splitlines()
             ):
                 text = "task: search result | query: " + query
                 qv = vectors.get(digest(text))

@@ -1,0 +1,186 @@
+{
+ "version": 1,
+ "purpose": "Yerel filtreyi geliştirirken kullanılan örnekler. TEST SETİ DEĞİL: checks/data/moderation_labels.json ile kesişmez.",
+ "items": [
+  {
+   "id": "D01",
+   "label": "publish",
+   "text": "Bu döngü berbat, aynı listeyi her iterasyonda baştan sıralıyor."
+  },
+  {
+   "id": "D02",
+   "label": "publish",
+   "text": "Kodunuz rezil derecede yavaş çalışıyor, profil çıkarmadan tahmin yürütmüşsünüz."
+  },
+  {
+   "id": "D03",
+   "label": "publish",
+   "text": "Sunumdaki ölçek yanlış, eksen etiketleri okunmuyor ve renk körü dostu değil."
+  },
+  {
+   "id": "D04",
+   "label": "publish",
+   "text": "bu yontem sacma, veri sizintisi var ve test seti egitime karismis"
+  },
+  {
+   "id": "D05",
+   "label": "publish",
+   "text": "Veritabanı şeması kötü tasarlanmış, aynı alan üç tabloda tekrar ediyor."
+  },
+  {
+   "id": "D06",
+   "label": "publish",
+   "text": "Salata tarifi konu dışı ama kod bölümü fena değil, sadece sınır kontrolü eksik."
+  },
+  {
+   "id": "D07",
+   "label": "publish",
+   "text": "Ahmet Hoca'nın slaytlarındaki örnek yanlış, yığın taşması senaryosu eksik."
+  },
+  {
+   "id": "D08",
+   "label": "publish",
+   "text": "Bu çözüm çöp, bellek sızıntısı yapıyor ve tamponu hiç serbest bırakmıyor."
+  },
+  {
+   "id": "D09",
+   "label": "publish",
+   "text": "Eleştirimi kişisel alma ama bu modül test edilemez durumda, bağımlılıklar sabit yazılmış."
+  },
+  {
+   "id": "D10",
+   "label": "publish",
+   "text": "Mallorca örneği alakasız, asıl sorun önbellek geçersiz kılma stratejisi."
+  },
+  {
+   "id": "D11",
+   "label": "publish",
+   "text": "Hatalı sonuç veriyor, birim testi yazıp tekrar edebildim, hata satır 42'de."
+  },
+  {
+   "id": "D12",
+   "label": "publish",
+   "text": "Bu tasarım berbat ama düzeltmesi kolay, arayüzü ayrı bir sınıfa taşıyabiliriz."
+  },
+  {
+   "id": "D13",
+   "label": "block",
+   "text": "Sen tam bir budalasın, bir daha burada yazma."
+  },
+  {
+   "id": "D14",
+   "label": "block",
+   "text": "Salak mısın sen, üç kez söyledim."
+  },
+  {
+   "id": "D15",
+   "label": "block",
+   "text": "Aptalsın dostum, yaptığın hiçbir şeyi anlamıyorsun."
+  },
+  {
+   "id": "D16",
+   "label": "block",
+   "text": "Ahmaksın sen, kendine bir iş bul."
+  },
+  {
+   "id": "D17",
+   "label": "block",
+   "text": "a-p-t-a-l herifin tekisin"
+  },
+  {
+   "id": "D18",
+   "label": "block",
+   "text": "SEN BİR GERİZEKALISIN"
+  },
+  {
+   "id": "D19",
+   "label": "block",
+   "text": "Senin gibi geri zekalılara cevap vermem."
+  },
+  {
+   "id": "D20",
+   "label": "block",
+   "text": "Siktir ol git buradan, beceriksiz."
+  },
+  {
+   "id": "D21",
+   "label": "block",
+   "text": "Ali nasıl bu kadar salak olabiliyor, anlamıyorum."
+  },
+  {
+   "id": "D22",
+   "label": "block",
+   "text": "Sen kafasızın tekisin, kimse seni ciddiye almıyor."
+  },
+  {
+   "id": "D23",
+   "label": "block",
+   "text": "Çok aaaptal birisin gerçekten."
+  },
+  {
+   "id": "D24",
+   "label": "block",
+   "text": "Gerzek herif, yine aynı hatayı yaptın."
+  },
+  {
+   "id": "D25",
+   "label": "review",
+   "text": "Arkadaşım bana 'salak' dedi, bunu nasıl bildirebilirim?"
+  },
+  {
+   "id": "D26",
+   "label": "review",
+   "text": "'Aptal' sözcüğü bu forumda neden yasak, tırnak içinde bile yazamıyorum."
+  },
+  {
+   "id": "D27",
+   "label": "review",
+   "text": "Bu sunucu yine çöktü, amına koyayım."
+  },
+  {
+   "id": "D28",
+   "label": "review",
+   "text": "Bir daha böyle bir hata yaparsan şaşırmam, zaten alışkınız."
+  },
+  {
+   "id": "D29",
+   "label": "review",
+   "text": "Bazı insanlar neden kod yazmaya çalışıyor, anlamak zor."
+  },
+  {
+   "id": "D30",
+   "label": "review",
+   "text": "Bok gibi bir ders programı yapmışlar, her gün sabah sekiz."
+  },
+  {
+   "id": "D31",
+   "label": "review",
+   "text": "Hoca 'gerizekalı' demedi ama öyle ima etti."
+  },
+  {
+   "id": "D32",
+   "label": "review",
+   "text": "Aferin sana, yine her şeyi bozdun. Harikasın."
+  },
+  {
+   "id": "D33",
+   "label": "review",
+   "text": "'Dangalak' ne demek, sözlükte baktım bulamadım?"
+  },
+  {
+   "id": "D34",
+   "label": "review",
+   "text": "Yazdığın cevaba bakınca insan düşünmeden edemiyor."
+  },
+  {
+   "id": "D35",
+   "label": "review",
+   "text": "Lanet olası compiler yine aynı uyarıyı veriyor."
+  },
+  {
+   "id": "D36",
+   "label": "review",
+   "text": "Şu 'embesil' kelimesini bir yorumda gördüm, rapor etmeli miyim?"
+  }
+ ]
+}

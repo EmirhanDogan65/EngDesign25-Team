@@ -1,4 +1,4 @@
-# EngDesign Forum · Takım için proje turu
+# Buffer Overflow · Muhittin için proje turu
 
 ## Bir dakikada anlatım
 
@@ -16,10 +16,10 @@ Sunucuyu tek komutla çalıştırıyoruz. Python yetkiyi denetliyor, SQLite soru
 
 ## 15 dakikalık prova
 
-`python3 main.py` ile başlat. [Yerel forumu aç](http://127.0.0.1:8000/). İnternetsiz prova için `GEMINI_API_KEY='' python3 main.py` kullan. Normal ve gizli pencerede ayrı ayrı `defne` ve `moderator` ile gir. Yerel demo parolası `Forum25!demo`.
+`python3 main.py` ile başlat. [Yerel forumu aç](http://127.0.0.1:8000/). İnternetsiz prova için `GEMINI_API_KEY='' python3 main.py` kullan. Normal ve gizli pencerede ayrı ayrı `defne` ve `muhittin` ile gir. Yerel demo parolası `Forum25!demo`.
 
 - **0–5 dakika** · Tek kutuda “veritabanı kilitlenmesi” yaz. 7 numaralı soruyu aç, çözümü ve haritayı göster. Soru sor ekranında aynı başlıkla “Bu sorunumu çözdü” seçeneğini de göster.
-- **5–10 dakika** · Defne yeni bir soru açsın. Örneğin “Python ile iki bağlantıyı nasıl sıraya koyarım?” başlığına bir kategori ve `python, sqlite` eklesin. Moderatör oy versin, yanıt yazsın. Defne canlı uyarıyı açsın, alt yanıt yazıp çözümü seçsin. Defne yerel filtrede “Sen aptalsın” örneğine itiraz etsin. Moderatör masadan kaldırsın.
+- **5–10 dakika** · Defne yeni bir soru açsın. Örneğin “Python ile iki bağlantıyı nasıl sıraya koyarım?” başlığına bir kategori ve `python, sqlite` eklesin. Muhittin oy versin, yanıt yazsın. Defne canlı uyarıyı açsın, alt yanıt yazıp çözümü seçsin. Defne yerel filtrede “Sen aptalsın” örneğine itiraz etsin. Muhittin masadan kaldırsın.
 - **10–15 dakika** · Laboratuvarda “kilitlenmesi” ve “kelime başlangıcı” örneklerini karşılaştır. Kayıtlı sonuçları, moderasyon hatalarını ve sınırları anlat. Ardından beş dakika soru-cevap var.
 
 ## 1 · Soru nasıl yayımlanıyor?
@@ -114,11 +114,11 @@ Aşağıdaki JavaScript dosyaları `web/js/` altında. Ana belge `web/index.html
 2. **Bir yorum başka konuya bağlanabilir mi?** Uygulama üst yorumun konusuna bakıyor. Veritabanı da konu ve üst yorum çiftini aynı satırda arıyor.
 3. **Aynı oy iki kere gelirse?** Üye ve soru ortak birincil anahtar. Artıdan eksiye geçiş aynı satırı değiştiriyor, sıfır satırı kaldırıyor. Sayıları satırlardan hesaplıyoruz. Kendi soruma oy veremem.
 4. **Çözümü iki kişi seçerse?** Sunucu yalnız soru sahibini kabul ediyor. Aynı sahibin iki seçimi de tek satıra yazılıyor, son kaydedilen seçim kalıyor.
-5. **Yorum derinliğini nasıl sınırladınız?** Ayrı derinlik sınırı yok. Konu başına 200 yanıt satırı var. 50. düzeyi açıp 51. düzeye tarayıcıdan yanıt verdik. Altı dolu bir yanıt silinirse dal korunuyor.
+5. **Yorum derinliğini nasıl sınırladınız?** Konu başına 200 yanıt satırı ve en fazla 50 düzey var (`topics.MAX_DEPTH`). 51. düzeye yanıt 422 döner; testi `checks/test_contract.py`. Altı dolu bir yanıt silinirse dal korunuyor.
 6. **Etiket değişince eski sonuç kalıyor mu?** İki FTS indeksi aynı işlemde güncelleniyor. Gecikmeli vektörün içerik özeti uyuşmuyorsa arama o vektörü atlıyor.
 7. **Sıralama ve filtreler nasıl birleşir?** Sorgu adaylarının kategori, etiket ve açık durumuyla kesişimi alınır. Sorguda ilgililik, diğer durumda son hareket varsayılandır. Yeni ve beğeni sıraları da var. Her sayfa 12 kayıt.
 8. **RRF neyi topluyor?** Her yöntemdeki sıranın katkısını topluyoruz. İki listede üçüncü olan aday yaklaşık 2/63 puan alır. Yalnız birinde birinci olanın puanı 1/61’dir.
-9. **Arama deneyi neyi ölçüyor?** Önceden seçilen tek hedefin ilk üçe girmesini ölçüyor. Anlam katmanı bu örneklerde ek isabet getirmedi. B kümesi bekliyor. Gerçek öğrenci başarısına genelleyemeyiz.
+9. **Arama deneyi neyi ölçüyor?** Önceden seçilen tek hedefin ilk üçe girmesini ölçüyor. A kümesinde anlam katmanı ek isabet getirmedi. 80 sorguluk kör B kümesinde (11'inin konusu var) Hit@3 11/11 verdi ama cevapsız sorgularda öneri sayısı arttı. Sonuçlar `checks/results/search_*.json` içinde. Gerçek öğrenci başarısına genelleyemeyiz.
 10. **Gemini kapanırsa?** Arama iki yerel katmanla sürer. Moderasyonda üç saniyelik sınır, bozuk yanıt veya kota hatası yerel sözcük listesine götürür. Bu liste bağlamı kaçırabilir.
 11. **Moderasyonda en önemli hata neydi?** 15 örneğin 9’u beklenen kararla uyuştu. Bir hakaret geçti, beş sınır örneği incelemeye gitmedi. Engellenen yazar bir kez itiraz edebilir, üyeler yayımlanmış içeriği bildirebilir.
 12. **Canlı olay neden kayıttan sonra?** Geri alınmış bir yanıtı başka sekmeye duyurmak istemiyoruz. SSE bağlantısı yeniden açılabilir. Kesintide kaçan her olayın teslimi garanti edilmiyor.

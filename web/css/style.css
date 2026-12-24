@@ -1,4 +1,4 @@
-/* EngDesign Forum: yaprak, portakal ve Taşköprü. */
+/* Buffer Overflow: yaprak, portakal ve Taşköprü. */
 @font-face { font-family: Onest; src: url('../fonts/onest-latin-ext.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20C0; }
 @font-face { font-family: Onest; src: url('../fonts/onest-latin.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F; }
 @font-face { font-family: Plex; src: url('../fonts/plex-mono-latin-ext.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F; }

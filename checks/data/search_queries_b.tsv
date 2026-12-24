@@ -1,0 +1,81 @@
+id	category	style	query
+B01	Yazılım	d	python liste üreteci nasıl çalışır
+B02	Yazılım	d	recursion ne zaman sonsuz döngüye girer
+B03	Yazılım	d	git merge conflict nasıl çözülür
+B04	Yazılım	k	unit test mock kullanımı
+B05	Yazılım	k	REST API hata kodları
+B06	Yazılım	d	bellek sızıntısı nasıl bulunur
+B07	Yazılım	k	en büyük ortak bölen algoritması
+B08	Yazılım	d	kalıtım mı bileşim mi tercih edilmeli
+B09	Yazılım	d	javascript async await hata yakalama
+B10	Yazılım	d	kod incelemesinde nelere bakılmalı
+B11	Yazılım	y	fonksiyon neden cok yavas calisir
+B12	Yazılım	d	stack overflow hatasının sebebi ne
+B13	Yazılım	k	ikili arama ağacı dengeleme
+B14	Yazılım	k	regex e-posta doğrulama
+B15	Yazılım	d	thread güvenliği nedir
+B16	Yazılım	k	docker ile uygulama paketleme
+B17	Veri tabanı	d	indeks eklemek sorguyu hızlandırır mı
+B18	Veri tabanı	k	normalizasyon nedir neden gerekir
+B19	Veri tabanı	d	transaction geri alma nasıl yapılır
+B20	Veri tabanı	d	join sorgusu çok yavaş çalışıyor
+B21	Veri tabanı	d	sql injection nasıl önlenir
+B22	Veri tabanı	k	birincil anahtar yabancı anahtar farkı
+B23	Veri tabanı	k	tam metin arama
+B24	Veri tabanı	k	veritabanı yedeği almak
+B25	Veri tabanı	d	NoSQL ne zaman tercih edilir
+B26	Veri tabanı	k	büyük tabloda sayfalama
+B27	Veri tabanı	d	iki işlem birbirini bekliyor deadlock
+B28	Veri tabanı	d	tablo şeması değişikliği nasıl yönetilir
+B29	Veri tabanı	d	aynı kayıt iki kez eklenmesin
+B30	Veri tabanı	y	zaman damgasi saklamak icin hangi tur
+B31	Veri tabanı	d	önbellek ile veritabanı tutarlılığı
+B32	Veri tabanı	k	group by toplama fonksiyonları
+B33	Yapay zekâ	d	sinir ağı aşırı öğrenme nasıl engellenir
+B34	Yapay zekâ	d	eğitim ve test verisi neden ayrılır
+B35	Yapay zekâ	k	dil modeli halüsinasyon
+B36	Yapay zekâ	k	gradyan inişi öğrenme hızı
+B37	Yapay zekâ	d	metin sınıflandırma için hangi model
+B38	Yapay zekâ	d	embedding vektörleri ne işe yarar
+B39	Yapay zekâ	k	görüntüde nesne tanıma
+B40	Yapay zekâ	k	pekiştirmeli öğrenme ödül fonksiyonu
+B41	Yapay zekâ	k	veri artırma yöntemleri
+B42	Yapay zekâ	d	model doğruluğu yanıltıcı olabilir mi
+B43	Yapay zekâ	d	prompt yazarken nelere dikkat edilmeli
+B44	Yapay zekâ	k	kümeleme algoritmaları karşılaştırması
+B45	Yapay zekâ	y	yapay zeka onyargi ve etik
+B46	Yapay zekâ	d	öğrenme eğrisi nasıl yorumlanır
+B47	Yapay zekâ	k	transformer dikkat mekanizması
+B48	Yapay zekâ	d	az veriyle model nasıl eğitilir
+B49	Donanım	d	arduino ile sensör verisi okuma
+B50	Donanım	d	ekran kartı sıcaklığı çok yüksek
+B51	Donanım	d	ram artırmak bilgisayarı hızlandırır mı
+B52	Donanım	k	ssd hdd karşılaştırma
+B53	Donanım	d	mikrodenetleyicide kesme nedir
+B54	Donanım	k	motor sürücü devresi
+B55	Donanım	y	bilgisayar kendiliginden kapaniyor
+B56	Donanım	d	raspberry pi ile sunucu kurmak
+B57	Donanım	k	güç kaynağı seçimi
+B58	Donanım	d	osiloskop ile sinyal ölçme
+B59	Donanım	k	i2c spi farkı
+B60	Donanım	d	laptop pil ömrü nasıl uzatılır
+B61	Donanım	k	FPGA mantık devresi
+B62	Donanım	d	PCB tasarımında nelere dikkat edilmeli
+B63	Donanım	k	işlemci çekirdek sayısı
+B64	Donanım	y	kablosuz modul menzili
+B65	Kampüs	d	final haftası çalışma planı nasıl yapılır
+B66	Kampüs	d	yurtta internet bağlantısı sorunu
+B67	Kampüs	d	staj başvurusu için neler gerekli
+B68	Kampüs	k	kütüphane çalışma saatleri
+B69	Kampüs	d	ders kaydında çakışma olursa ne yapılır
+B70	Kampüs	d	proje için ekip arkadaşı nasıl bulunur
+B71	Kampüs	k	yemekhane önerisi
+B72	Kampüs	d	transkript nereden alınır
+B73	Kampüs	d	danışman hocayla nasıl görüşülür
+B74	Kampüs	k	öğrenci kulüpleri
+B75	Kampüs	k	burs başvuru şartları
+B76	Kampüs	d	bitirme projesi konusu nasıl seçilir
+B77	Kampüs	y	cift anadal basvurusu
+B78	Kampüs	d	sınav takvimine nereden bakılır
+B79	Kampüs	k	kampüs servis saatleri
+B80	Kampüs	d	CV hazırlarken nelere dikkat edilmeli

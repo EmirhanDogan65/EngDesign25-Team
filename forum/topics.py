@@ -28,6 +28,9 @@ def _tags(c, post_id):
     ]
 
 
+MAX_DEPTH = 50  # deepest reply level; level 0 is a top-level reply
+
+
 def publish_comment(c, post_id, author_id, content, parent_id=None):
     """Insert a vetted reply and emit the same activity/notifications for every path."""
     count = c.execute(
@@ -43,6 +46,8 @@ def publish_comment(c, post_id, author_id, content, parent_id=None):
         if not parent:
             raise ApiError(422, "Üst yanıt bulunamadı.")
         depth = parent[0] + 1
+        if depth > MAX_DEPTH:
+            raise ApiError(422, f"Yanıt ağacı en fazla {MAX_DEPTH} düzey iner.")
     cur = c.execute(
         "INSERT INTO comments(post_id,author_id,content,parent_id,depth,created_at) VALUES(?,?,?,?,?,?)",
         (post_id, author_id, content, parent_id, depth, db.now()),
@@ -304,11 +309,21 @@ def _moderated(c, uid, kind, payload, post_id=None, comment_id=None):
             " ".join(payload.get("tags", [])),
         ]
     )
-    decision, reason, method, ms = moderation.assess(checked)
+    verdict = moderation.assess_ex(checked)
+    decision, reason = verdict["decision"], verdict["reason"]
     excerpt = checked[:40]
     log = c.execute(
-        "INSERT INTO moderation_log(decision,method,ms,excerpt,created_at) SELECT ?,?,?,?,? WHERE ?!='comment' OR (SELECT count(*) FROM comments WHERE post_id=?)<200",
-        (decision, method, ms, excerpt, db.now(), kind, post_id),
+        "INSERT INTO moderation_log(decision,method,ms,excerpt,created_at,cause) SELECT ?,?,?,?,?,? WHERE ?!='comment' OR (SELECT count(*) FROM comments WHERE post_id=?)<200",
+        (
+            decision,
+            verdict["method"],
+            verdict["ms"],
+            excerpt,
+            db.now(),
+            verdict["cause"],
+            kind,
+            post_id,
+        ),
     )
     if not log.rowcount:
         raise ApiError(422, "Bu konuda yanıt sınırına ulaşıldı.")
@@ -555,6 +570,8 @@ def create_comment(c, uid, post_id, body):
         ).fetchone()
         if not p:
             raise ApiError(422, "Üst yanıt bulunamadı.")
+        if p[0] + 1 > MAX_DEPTH:
+            raise ApiError(422, f"Yanıt ağacı en fazla {MAX_DEPTH} düzey iner.")
     blocked = _moderated(
         c, uid, "comment", {"content": content, "parent_id": parent}, post_id
     )

@@ -43,7 +43,7 @@ def vector_for(text, cache, fetch):
 
 
 def calculate(c, cache, fetch):
-    controls = (ROOT / "checks" / "alakasiz_sorgular.txt").read_text().splitlines()
+    controls = (ROOT / "checks" / "alakasiz_sorgular.txt").read_text(encoding="utf-8").splitlines()
     assert len(set(controls)) == 15
     documents = {}
     for i in range(1, 25):
@@ -101,8 +101,8 @@ def main():
                 )
                 print(len(cache), "vektör")
     if fetch:
-        REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
-    elif report != json.loads(REPORT.read_text()):
+        REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    elif report != json.loads(REPORT.read_text(encoding="utf-8")):
         raise ValueError("Çevrimdışı doğrulama kayıtla eşleşmiyor.")
     print(
         f"Eşik {report['threshold']:.8f} • yanlış öneri {report['false_suggestions']}/15"

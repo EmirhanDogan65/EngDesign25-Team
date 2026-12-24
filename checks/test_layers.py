@@ -65,7 +65,7 @@ class Layers(unittest.TestCase):
     def test_control_queries_and_lab_consistency(self):
         search.initialize_embeddings()
         controls = json.loads(
-            Path(__file__).with_name("semantic_threshold.json").read_text()
+            Path(__file__).with_name("semantic_threshold.json").read_text(encoding="utf-8")
         )
         incorrect = []
         with patch.object(gemini, "embed", return_value=None) as outbound:
@@ -96,9 +96,10 @@ class Layers(unittest.TestCase):
         form = dict(
             title="Onay izleme", content="Z" * 125, category_id=1, tags=["kontrol"]
         )
-        with patch.object(
-            gemini, "decide", return_value=("review", "Sınırda", "gemini")
-        ):
+        answer = dict(
+            decision="review", reason="Sınırda", cause=None, attempts=1, ms=1
+        )
+        with patch.object(gemini, "decide_ex", return_value=answer):
             with c:
                 self.assertEqual(
                     topics.create_post(c, author, form)["state"], "pending"

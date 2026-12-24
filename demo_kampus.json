@@ -1,0 +1,1577 @@
+[
+  {
+    "category_id": 1,
+    "title": "Python'da None dönebilen fonksiyon nasıl yazılır?",
+    "author_name": "Duru",
+    "content": "Öğrenci bulunmazsa None dönüyor. Çağıran kodda IDE sürekli uyarı veriyor.",
+    "tags": [
+      "py",
+      "typing"
+    ],
+    "minutes_ago": 303,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Bora",
+        "content": "Dönüş tipini Student veya None olarak yaz. Özelliğe erişmeden önce if student is None ile ayır.",
+        "minutes_ago": 298,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Kendi commitimi geri alırken hangisini kullanayım?",
+    "author_name": "Nehir",
+    "content": "Main'e yanlışlıkla boş bir ayar ekledim ve arkadaşlarım dalı çekti.",
+    "tags": [
+      "git",
+      "merge"
+    ],
+    "minutes_ago": 790,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "İpek",
+        "content": "Paylaşılan dalda git revert ile ters değişikliği yeni commit olarak ekle. Geçmişi yeniden yazmadan düzeltirsin.",
+        "minutes_ago": 785,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Fixture her testte yeni liste vermiyor",
+    "author_name": "Mert",
+    "content": "İlk test listeye ekliyor, ikinci test boş liste bekliyor. Tek tek geçiyorlar.",
+    "tags": [
+      "python",
+      "pytest"
+    ],
+    "minutes_ago": 1277,
+    "likes": 0,
+    "replies": [
+      {
+        "author": "Ece",
+        "content": "Listeyi function kapsamlı fixture içinde oluştur. Modül kapsamına taşınmış ortak nesneyi kontrol et.",
+        "minutes_ago": 1272,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Eski arama isteği yeni sonucu eziyor",
+    "author_name": "Selin",
+    "content": "Hızlı yazınca üçüncü harfin cevabı dördüncü harften sonra geliyor.",
+    "tags": [
+      "javascript",
+      "async"
+    ],
+    "minutes_ago": 1764,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Can",
+        "content": "Her istek için sıra numarası tut ve sadece en son isteğin sonucunu göster. İptal için AbortController da ekleyebilirsin.",
+        "minutes_ago": 1759,
+        "likes": 1
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Mobil kartta uzun link taşıyor",
+    "author_name": "Kerem",
+    "content": "Kartın metni normal ama uzun bir GitHub adresi ekranı yana kaydırıyor.",
+    "tags": [
+      "css",
+      "mobil"
+    ],
+    "minutes_ago": 311,
+    "likes": 6,
+    "replies": [
+      {
+        "author": "Derin",
+        "content": "Linkin kapsayıcısında overflow-wrap: anywhere kullan. Flex içindeyse daralacak elemana min-width: 0 ver.",
+        "minutes_ago": 306,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Dizi parametresinde sizeof neden 8?",
+    "author_name": "Deniz",
+    "content": "Fonksiyon içinde 20 elemanlı dizinin uzunluğunu ölçüyorum.",
+    "tags": [
+      "c",
+      "bellek"
+    ],
+    "minutes_ago": 798,
+    "likes": 2,
+    "replies": [
+      {
+        "author": "Sera",
+        "content": "Parametre adres olarak aktarılır, sizeof burada işaretçiyi ölçer. Eleman sayısını ayrı parametre olarak geçir.",
+        "minutes_ago": 793,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "BFS'de ziyaret ne zaman işaretlenmeli?",
+    "author_name": "Yaren",
+    "content": "Bir düğüm kuyrukta bazen iki kere görünüyor.",
+    "tags": [
+      "algoritma",
+      "graflar"
+    ],
+    "minutes_ago": 1285,
+    "likes": 5
+  },
+  {
+    "category_id": 1,
+    "title": "Form iki kere gönderiliyor",
+    "author_name": "Bora",
+    "content": "Enter ile bir kez tıklayınca iki API çağrısı görüyorum.",
+    "tags": [
+      "javascript",
+      "form"
+    ],
+    "minutes_ago": 1772,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Bilge",
+        "content": "Gönderimi yalnız formun submit olayında ele al. Düğmenin click dinleyicisinde aynı isteği ayrıca başlatma.",
+        "minutes_ago": 1767,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Aynı sanal ortamda iki Python görüyorum",
+    "author_name": "İpek",
+    "content": "pip kurulumu geçti ama çalıştırınca modül yok diyor.",
+    "tags": [
+      "python",
+      "paket"
+    ],
+    "minutes_ago": 319,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Pelin",
+        "content": "Kurulum ve çalıştırmada aynı yorumlayıcıyı kullan. python -m pip ile başlayıp sys.executable çıktısını karşılaştır.",
+        "minutes_ago": 314,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Uzun günlük dosyasında son hataları ayırmak",
+    "author_name": "Ece",
+    "content": "Deneme çalışırken bütün logu her seferinde açmadan son hatayı görmek istiyorum.",
+    "tags": [
+      "linux",
+      "log"
+    ],
+    "minutes_ago": 806,
+    "likes": 0,
+    "replies": [
+      {
+        "author": "Arda",
+        "content": "Önce tail -n 100 ile kapsamı daralt. O satırlarda hata düzeyini arayıp olayın öncesine de bak.",
+        "minutes_ago": 801,
+        "likes": 3
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "HTTP testinde sabit port çakışıyor",
+    "author_name": "Can",
+    "content": "Testler sırayla geçiyor ama iki süreç aynı anda açılınca biri duruyor.",
+    "tags": [
+      "test",
+      "http"
+    ],
+    "minutes_ago": 1293,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Ada",
+        "content": "Sınama sunucusu için boş portu işletim sistemine seçtir. Dinlemeye başladıktan sonra gerçek portu istemciye ilet.",
+        "minutes_ago": 1288,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Tarihleri SQLite'a hangi saatle yazmalı?",
+    "author_name": "Derin",
+    "content": "İki tarayıcı farklı bölgede test ediliyor. Aynı kayıt iki saat gösteriyor.",
+    "tags": [
+      "python",
+      "datetime"
+    ],
+    "minutes_ago": 1780,
+    "likes": 6,
+    "replies": [
+      {
+        "author": "Ekin",
+        "content": "Zamanı UTC kaydet. Sunarken kullanıcının bölgesine dönüştür ve tarih metninde zaman dilimi açık kalsın.",
+        "minutes_ago": 1775,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Bir dosyanın son iki değişikliğini anlamak",
+    "author_name": "Sera",
+    "content": "Bir ayarın hangi değişiklikte farklılaştığını bulmam lazım.",
+    "tags": [
+      "git",
+      "inceleme"
+    ],
+    "minutes_ago": 327,
+    "likes": 2,
+    "replies": [
+      {
+        "author": "Baran",
+        "content": "git log -p -- dosya ile bu dosyanın geçmişini ve farklarını sırayla incele.",
+        "minutes_ago": 322,
+        "likes": 2
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Sayfalama için önce link mi toplam mı?",
+    "author_name": "Doruk",
+    "content": "Sınıf projesinde liste uzayacak. Arayüzde toplam sayıyı da göstermek istiyoruz.",
+    "tags": [
+      "api",
+      "tasarım"
+    ],
+    "minutes_ago": 814,
+    "likes": 5
+  },
+  {
+    "category_id": 1,
+    "title": "Çıktıyı aynı anda dosyada ve terminalde görme",
+    "author_name": "Bilge",
+    "content": "Prova sırasında ilerleme görünmeli ama sonucu da arkadaşlara atacağım.",
+    "tags": [
+      "terminal",
+      "python"
+    ],
+    "minutes_ago": 1301,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Nehir",
+        "content": "Pipeline içinde tee kullanabilirsin. Hata akışı da gerekiyorsa yönlendirmeyi bilinçli şekilde dahil et.",
+        "minutes_ago": 1296,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 1,
+    "title": "Kartlar klavyeyle seçildiğinde çizgi görünmüyor",
+    "author_name": "Pelin",
+    "content": "Farede hover var. Sekme tuşuyla mühendislik demosu yapınca nerede olduğumu kaybediyorum.",
+    "tags": [
+      "css",
+      "erişilebilirlik"
+    ],
+    "minutes_ago": 1788,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Mert",
+        "content": "Tıklanabilir içeriği link veya button olarak yaz. :focus-visible için yüksek kontrastlı dış çizgi kullan.",
+        "minutes_ago": 1783,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "İki sütunlu index tek alan aramasına yarar mı?",
+    "author_name": "Selin",
+    "content": "Kayıtları çoğunlukla ders ve tarihle arıyorum. Bazen yalnız tarih filtresi var.",
+    "tags": [
+      "sqlite",
+      "index"
+    ],
+    "minutes_ago": 594,
+    "likes": 2,
+    "replies": [
+      {
+        "author": "Can",
+        "content": "Bileşik indeksin sol sütunu önemlidir. Tarih tek başına sık kullanılıyorsa EXPLAIN QUERY PLAN ile ayrı indeksi karşılaştır.",
+        "minutes_ago": 589,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "LEFT JOIN sonrası boş dersler kayboluyor",
+    "author_name": "Kerem",
+    "content": "Yorum almayan dersleri de görmek istiyorum, ama koşul ekleyince hiç gelmiyorlar.",
+    "tags": [
+      "sql",
+      "join"
+    ],
+    "minutes_ago": 1081,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "Derin",
+        "content": "Sağ tablonun koşulunu ON bölümüne taşı. WHERE koşulu boş sağ satırı eleyebilir.",
+        "minutes_ago": 1076,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "Konu kaydoldu ama etiketi yok",
+    "author_name": "Deniz",
+    "content": "Kaydı ve etiketleri ayrı commit ile yazıyorum. Bir denemede etiket sorgusu hata verdi.",
+    "tags": [
+      "sqlite",
+      "transaction"
+    ],
+    "minutes_ago": 1568,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Sera",
+        "content": "Konu ve etiket bağlarını aynı transaction içinde yaz. Her iki adım da başarılı olunca commit yap.",
+        "minutes_ago": 1563,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "COUNT neden boş konuyu bir sayıyor?",
+    "author_name": "Yaren",
+    "content": "LEFT JOIN ile yorum sayarken yorumu olmayan bir konu 1 görünüyor.",
+    "tags": [
+      "sql",
+      "group-by"
+    ],
+    "minutes_ago": 115,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Doruk",
+        "content": "COUNT(*) birleştirilen satırı sayar. COUNT(comments.id) boş yorum kimliğini saymaz.",
+        "minutes_ago": 110,
+        "likes": 1
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "WAL açınca iki yazıcı aynı anda çalışır mı?",
+    "author_name": "Bora",
+    "content": "İki tarayıcıyla küçük test yapıyoruz. WAL ayarı kilidi tamamen kaldırıyor mu?",
+    "tags": [
+      "sqlite",
+      "wal"
+    ],
+    "minutes_ago": 602,
+    "likes": 0,
+    "replies": [
+      {
+        "author": "Bilge",
+        "content": "WAL okuma ile yazmanın çakışmasını azaltabilir. SQLite yine aynı anda bir yazma işlemi yürütür, transaction'ı kısa tut.",
+        "minutes_ago": 597,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "Aynı kişi bir konuya iki oy bırakmış",
+    "author_name": "İpek",
+    "content": "Butona iki kere hızlı basınca aynı kullanıcı için iki satır oluşuyor.",
+    "tags": [
+      "sql",
+      "unique"
+    ],
+    "minutes_ago": 1089,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Pelin",
+        "content": "Konu ve kullanıcı çiftine UNIQUE kısıtı ekle. Yön değiştirmeyi aynı satırı güncelleyen işlemle yap.",
+        "minutes_ago": 1084,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "Eşit tarihte sayfalar kayıyor",
+    "author_name": "Ece",
+    "content": "Birden fazla konunun zamanı aynı. İkinci sayfa bazen önceki konuyu tekrar veriyor.",
+    "tags": [
+      "sql",
+      "sıralama"
+    ],
+    "minutes_ago": 1576,
+    "likes": 6
+  },
+  {
+    "category_id": 2,
+    "title": "SQLite yabancı anahtarı niye çalışmıyor?",
+    "author_name": "Can",
+    "content": "Testte var olmayan kategoriye kayıt ekleyebildim. Şemada REFERENCES var.",
+    "tags": [
+      "sqlite",
+      "foreign-key"
+    ],
+    "minutes_ago": 123,
+    "likes": 2,
+    "replies": [
+      {
+        "author": "Ada",
+        "content": "PRAGMA foreign_keys her bağlantıda açık olmalı. Uygulamanın bağlantı fonksiyonunda ayarla.",
+        "minutes_ago": 118,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "NOT IN beklediğim sonuçları vermiyor",
+    "author_name": "Derin",
+    "content": "Alt sorguda boş değer olabiliyor. Satırların tamamı yok oluyor.",
+    "tags": [
+      "sql",
+      "boş-değer"
+    ],
+    "minutes_ago": 610,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "Ekin",
+        "content": "NULL ile yapılan karşılaştırma true olmaz. NOT EXISTS ile eşleşmenin olmamasını doğrudan kontrol et.",
+        "minutes_ago": 605,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "Çalışan SQLite dosyasından güvenli kopya",
+    "author_name": "Sera",
+    "content": "Demodan önce veriyi yedeklemek istiyorum. Sunucu açıkken dosyayı kopyalamak güvenilir mi?",
+    "tags": [
+      "sqlite",
+      "yedek"
+    ],
+    "minutes_ago": 1097,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Baran",
+        "content": "SQLite backup arayüzünü veya .backup komutunu kullan. Açık WAL veritabanında tek dosyayı kopyalamaya güvenme.",
+        "minutes_ago": 1092,
+        "likes": 3
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "Kısa terim trigram aramasında çıkmıyor",
+    "author_name": "Doruk",
+    "content": "İki harfli bir kısaltma bazı indekslerde hiç sonuç vermiyor.",
+    "tags": [
+      "sql",
+      "fts5"
+    ],
+    "minutes_ago": 1584,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Duru",
+        "content": "Trigram ile üç karakterden kısa girdiyi yakalamak mümkün olmayabilir. Kısa girdilerde kelime öneki ayrı değerlendirilebilir.",
+        "minutes_ago": 1579,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "Demo verisini iki kez eklemeden geliştirmek",
+    "author_name": "Bilge",
+    "content": "İkinci açılışta örnek konular tekrar oluşuyor. Kullanıcının yazdığı konular da var.",
+    "tags": [
+      "sql",
+      "test"
+    ],
+    "minutes_ago": 131,
+    "likes": 0,
+    "replies": [
+      {
+        "author": "Nehir",
+        "content": "Her seed paketine sürüm kaydı koy. Örnekler ve sürüm işareti aynı transaction içinde yazılsın.",
+        "minutes_ago": 126,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "Tek kabul edilen yanıt için tablo yaklaşımı",
+    "author_name": "Pelin",
+    "content": "Ayrı solutions tablosu mu, post içinde çözüm kimliği mi daha anlaşılır?",
+    "tags": [
+      "sqlite",
+      "kısıt"
+    ],
+    "minutes_ago": 618,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Mert",
+        "content": "Ayrı tabloda post_id anahtar olabilir. Böylece tek satırı güncelleyerek çözümü değiştirebilirsin.",
+        "minutes_ago": 613,
+        "likes": 2
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "Küçük bir veride sorgu hızı farkını ölçmek",
+    "author_name": "Arda",
+    "content": "Kayıt sayısı az. İndeks ekleyince sonuçlar birbirine çok yakın.",
+    "tags": [
+      "sql",
+      "ölçüm"
+    ],
+    "minutes_ago": 1105,
+    "likes": 6
+  },
+  {
+    "category_id": 2,
+    "title": "Etiket adı değişince arama eski adı buluyor",
+    "author_name": "Ada",
+    "content": "Etiket listesinde yeni yazı var, aramada eski yazıyı elle bulabiliyorum.",
+    "tags": [
+      "sql",
+      "fts5"
+    ],
+    "minutes_ago": 1592,
+    "likes": 2,
+    "replies": [
+      {
+        "author": "Kerem",
+        "content": "Etiket adını güncelleyen yolu test et. FTS satırındaki etiket metnini de aynı işlemde yeniden oluştur.",
+        "minutes_ago": 1587,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "title": "CSV aktarımında Türkçe harfler bozuluyor",
+    "author_name": "Ekin",
+    "content": "Dışa aktarılan tabloda İ ve ğ farklı karakterlerle açılıyor.",
+    "tags": [
+      "sql",
+      "import"
+    ],
+    "minutes_ago": 139,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "Deniz",
+        "content": "Dosyanın hangi kodlamayla yazıldığını belirle. Okuyucu ve yazıcıyı UTF-8 için açıkça ayarla.",
+        "minutes_ago": 134,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Hit@3 ile ilk sırayı ölçmek aynı mı?",
+    "author_name": "Yaren",
+    "content": "Bir yöntem doğru konuyu üçüncü sıraya koyuyor. Diğeri ilk sıraya koyuyor.",
+    "tags": [
+      "yapay-zekâ",
+      "ölçüm"
+    ],
+    "minutes_ago": 885,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Doruk",
+        "content": "Hit@3 ikisini de başarılı sayar. İlk sırayı ayırmak istiyorsan Hit@1 veya ortalama ters sıra da raporlanabilir.",
+        "minutes_ago": 880,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Benzerlik puanına kaç eşik vermeliyim?",
+    "author_name": "Bora",
+    "content": "Bazı alakasız sorgular da orta düzey puan alıyor. Her puan gösterilmeli mi?",
+    "tags": [
+      "embedding",
+      "arama"
+    ],
+    "minutes_ago": 1372,
+    "likes": 6,
+    "replies": [
+      {
+        "author": "Bilge",
+        "content": "Model ve veri için küçük bir kalibrasyon seti ayır. Eşiği seçtiğin veriyle başarı oranı için ayırdığın veriyi karıştırma.",
+        "minutes_ago": 1367,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Alıntıdaki hakaret filtreye takılıyor",
+    "author_name": "İpek",
+    "content": "Bir öğrenci neden engellendiğini sormak için örneği yazınca tekrar engelleniyor.",
+    "tags": [
+      "yapay-zekâ",
+      "moderasyon"
+    ],
+    "minutes_ago": 1859,
+    "likes": 2,
+    "replies": [
+      {
+        "author": "Pelin",
+        "content": "Alıntı ve doğrudan hakareti ayrı test örnekleri yap. Bağlam belirsizse incelemeye almak bir tasarım seçeneği.",
+        "minutes_ago": 1854,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Model kotası bitince form boş kalıyor",
+    "author_name": "Ece",
+    "content": "Girdi kayboluyor ve kullanıcı nedenini anlamıyor.",
+    "tags": [
+      "llm",
+      "kota"
+    ],
+    "minutes_ago": 406,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "Arda",
+        "content": "Form metnini tarayıcıda koru. Sunucu yerel karara dönebiliyorsa arayüzde sonucu açıkça göster.",
+        "minutes_ago": 401,
+        "likes": 1
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Türkçe büyük I hangi harfe dönüşmeli?",
+    "author_name": "Can",
+    "content": "İ ve I için arama bazen iki farklı sonuç veriyor.",
+    "tags": [
+      "nlp",
+      "türkçe"
+    ],
+    "minutes_ago": 893,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Ada",
+        "content": "Neyi eş sayacağını açıkça tanımla. İ, I, ı ve i içeren örneklerle hem dizinleme hem sorgu ön işlemeyi test et.",
+        "minutes_ago": 888,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Değerlendirme sorularını kim yazmalı?",
+    "author_name": "Derin",
+    "content": "Yöntemi geliştiren kişi bütün sorguları da seçerse taraflı olur mu?",
+    "tags": [
+      "yapay-zekâ",
+      "veri"
+    ],
+    "minutes_ago": 1380,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Ekin",
+        "content": "Küçük bir geliştirme setiyle ilerleyip başka ekip üyelerinden bağımsız sorgular iste. Yöntemi sabitledikten sonra bunlarla ölç.",
+        "minutes_ago": 1375,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Konu düzenlenince vektör eskidi",
+    "author_name": "Sera",
+    "content": "Başlık değişti ama anlam aramasında önceki kelimeler etkili.",
+    "tags": [
+      "embedding",
+      "önbellek"
+    ],
+    "minutes_ago": 1867,
+    "likes": 0
+  },
+  {
+    "category_id": 3,
+    "title": "Sınırdaki yorumda iki kişi farklı karar verdi",
+    "author_name": "Doruk",
+    "content": "Biri yayımla dedi, diğeri inceleme dedi. Test setinde hangisi doğru?",
+    "tags": [
+      "yapay-zekâ",
+      "etiketleme"
+    ],
+    "minutes_ago": 414,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Duru",
+        "content": "Önce örnek ölçütü yaz. Anlaşmazlığı veri olarak kaydet ve raporda beklenti etiketlerinin nasıl belirlendiğini belirt.",
+        "minutes_ago": 409,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Uzun bir yorum kaç token eder?",
+    "author_name": "Bilge",
+    "content": "Bir sayfalık metin verince uzunluk kestirimi İngilizce örneklerle uyuşmuyor.",
+    "tags": [
+      "nlp",
+      "token"
+    ],
+    "minutes_ago": 901,
+    "likes": 6,
+    "replies": [
+      {
+        "author": "Nehir",
+        "content": "Kullandığın modelin tokenizer'ı ile ölç. Karakter sayısından türetilen oran diller ve içerik türleri arasında değişir.",
+        "minutes_ago": 896,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Moderasyon süresinde p95 anlamlı mı?",
+    "author_name": "Pelin",
+    "content": "Yalnızca 15 örnek var. Birkaç istek zaman aşımına yaklaştı.",
+    "tags": [
+      "yapay-zekâ",
+      "gecikme"
+    ],
+    "minutes_ago": 1388,
+    "likes": 2,
+    "replies": [
+      {
+        "author": "Mert",
+        "content": "Örnek sayısını ve her denemenin süresini ver. Bu ölçekte ortalama ile birlikte yavaş örnekleri açıkça göstermek anlaşılır.",
+        "minutes_ago": 1383,
+        "likes": 3
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Aynı konuyu iki yöntem getirince skor nasıl toplanır?",
+    "author_name": "Arda",
+    "content": "Kelime skoru ve kosinüs benzerliği farklı ölçeklerde.",
+    "tags": [
+      "embedding",
+      "arama"
+    ],
+    "minutes_ago": 1875,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "Selin",
+        "content": "Sıra temelli birleştirme kullanabilirsin. Her listede yüksek sıradan gelen aynı konu daha yüksek birleşik puan alır.",
+        "minutes_ago": 1870,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Model bazen JSON yerine açıklama yazıyor",
+    "author_name": "Ada",
+    "content": "Uygulama doğrudan ayrıştırmaya çalışıyor ve istek hata veriyor.",
+    "tags": [
+      "llm",
+      "json"
+    ],
+    "minutes_ago": 422,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Kerem",
+        "content": "Kararı kayıt öncesi şemaya göre doğrula. Bozuk yanıtta belirlenmiş güvenli davranışı uygula ve yöntemi kayda geçir.",
+        "minutes_ago": 417,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Demo için gerçek öğrenci yorumları kullanılır mı?",
+    "author_name": "Ekin",
+    "content": "Modere edilen örneklerin küçük bir kısmı internet üzerinden değerlendirilecek.",
+    "tags": [
+      "yapay-zekâ",
+      "gizlilik"
+    ],
+    "minutes_ago": 909,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Deniz",
+        "content": "Kurgusal metinler kullanın. Dış servise hangi içeriğin gittiğini raporda ve demo açıklamasında belirtin.",
+        "minutes_ago": 904,
+        "likes": 2
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Aramada birden fazla doğru konu varsa ne yapalım?",
+    "author_name": "Baran",
+    "content": "İki konu aynı soruyu farklı yollarla çözüyor. Tek hedef adil gelmiyor.",
+    "tags": [
+      "yapay-zekâ",
+      "ölçüm"
+    ],
+    "minutes_ago": 1396,
+    "likes": 0
+  },
+  {
+    "category_id": 3,
+    "title": "İnternetsiz demoda hangi işlevler gösterilebilir?",
+    "author_name": "Duru",
+    "content": "Sunum salonunda bağlantının çalışıp çalışmadığını bilmiyoruz.",
+    "tags": [
+      "yapay-zekâ",
+      "yerel"
+    ],
+    "minutes_ago": 1883,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Bora",
+        "content": "Yerel arama, soru gönderme ve yerel moderasyonu önceden çevrimdışı dene. Uzak modele bağlı paneli koşula göre göster.",
+        "minutes_ago": 1878,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "title": "Aramada hiçbir şey çıkmadığını ne zaman söylemeli?",
+    "author_name": "Nehir",
+    "content": "Konu formu her yazıya bir öneri verince kullanıcı alakasız gördüğünü söylüyor.",
+    "tags": [
+      "nlp",
+      "arama"
+    ],
+    "minutes_ago": 430,
+    "likes": 6,
+    "replies": [
+      {
+        "author": "İpek",
+        "content": "Öneri ile genel aramaya farklı kabul kuralları koy. Hiçbiri eşiği geçmiyorsa kişiyi boş yere başka konuya yönlendirme.",
+        "minutes_ago": 425,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Seri monitörde anlamsız karakterler",
+    "author_name": "Ece",
+    "content": "Karttan beklediğim okunabilir mesaj yerine semboller geliyor.",
+    "tags": [
+      "donanım",
+      "seri-port"
+    ],
+    "minutes_ago": 1176,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Arda",
+        "content": "Cihaz ve seri monitörde hız, veri biti ve parite ayarlarını karşılaştır. Önce sabit bir test satırı gönder.",
+        "minutes_ago": 1171,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Potansiyometre değeri boşta değişiyor",
+    "author_name": "Can",
+    "content": "Masa üzerinde dokunmadan okuduğum değer birkaç birim oynuyor.",
+    "tags": [
+      "arduino",
+      "sensör"
+    ],
+    "minutes_ago": 1663,
+    "likes": 0,
+    "replies": [
+      {
+        "author": "Ada",
+        "content": "Önce toprağı ve bağlantıları kontrol et. Küçük rastgele gürültü için birkaç ölçümün medyanını alabilirsin.",
+        "minutes_ago": 1658,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Aynı kablo şarj ediyor ama kartı göstermiyor",
+    "author_name": "Derin",
+    "content": "Kartın LED'i yanıyor, bilgisayarda yeni bir aygıt görünmüyor.",
+    "tags": [
+      "donanım",
+      "usb"
+    ],
+    "minutes_ago": 210,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Ekin",
+        "content": "Bazı USB kabloları yalnızca güç taşır. Veri taşıdığı bilinen bir kablo ve başka bir port ile karşılaştır.",
+        "minutes_ago": 205,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Delay yüzünden düğme bazen kaçıyor",
+    "author_name": "Sera",
+    "content": "LED animasyonu sırasında düğmeye kısa basınca tepki yok.",
+    "tags": [
+      "mikrodenetleyici",
+      "timer"
+    ],
+    "minutes_ago": 697,
+    "likes": 6,
+    "replies": [
+      {
+        "author": "Baran",
+        "content": "Bekleyen delay yerine zaman damgalarıyla adımları ilerlet. Döngü her turda düğmeyi okuyabilsin.",
+        "minutes_ago": 692,
+        "likes": 1
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Multimetre ile direnç devre üzerinde ölçülür mü?",
+    "author_name": "Doruk",
+    "content": "Ölçtüğüm değer üzerindeki renk kodundan daha düşük çıktı.",
+    "tags": [
+      "donanım",
+      "ölçüm"
+    ],
+    "minutes_ago": 1184,
+    "likes": 2,
+    "replies": [
+      {
+        "author": "Duru",
+        "content": "Devre kapalıyken paralel yollar ölçümü etkileyebilir. Gerekirse direncin bir ucunu ayırıp yeniden ölç.",
+        "minutes_ago": 1179,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Düğme basılmadan 0 ve 1 okuyor",
+    "author_name": "Bilge",
+    "content": "Girişte pull-up ayarı yok. EL değmeden değer değişiyor.",
+    "tags": [
+      "arduino",
+      "gpio"
+    ],
+    "minutes_ago": 1671,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "Nehir",
+        "content": "Dahili pull-up etkinleştir ve düğmeyi toprakla bağlayan düzeni kullan. Bu düzende basılı durum 0 okunur.",
+        "minutes_ago": 1666,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "İki modül ortak toprak istiyor mu?",
+    "author_name": "Pelin",
+    "content": "İki kart ayrı USB'de. Aradaki sinyal beklediğim gibi okunmuyor.",
+    "tags": [
+      "donanım",
+      "besleme"
+    ],
+    "minutes_ago": 218,
+    "likes": 1
+  },
+  {
+    "category_id": 4,
+    "title": "Seri aygıtın adı her takışta değişiyor",
+    "author_name": "Arda",
+    "content": "Bir denemede ttyUSB0, başka denemede ttyUSB1 geliyor.",
+    "tags": [
+      "linux",
+      "usb"
+    ],
+    "minutes_ago": 705,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Selin",
+        "content": "Mevcutsa /dev/serial/by-id altındaki kalıcı bağlantıyı kullan. Uygulamada aygıt yolunu ayar olarak ver.",
+        "minutes_ago": 700,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "LED parlaklığı neden doğrusal görünmüyor?",
+    "author_name": "Ada",
+    "content": "PWM değerini eşit adımlarla artırdım fakat gözle fark aynı değil.",
+    "tags": [
+      "donanım",
+      "pwm"
+    ],
+    "minutes_ago": 1192,
+    "likes": 0,
+    "replies": [
+      {
+        "author": "Kerem",
+        "content": "Göz ışığı doğrusal algılamaz. Gözle eşit görünen adımlar için küçük bir gamma eşleme tablosu deneyebilirsin.",
+        "minutes_ago": 1187,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Tek basış iki olay sayılıyor",
+    "author_name": "Ekin",
+    "content": "Düğmeye bir kere basıyorum, sayaç bazen iki artıyor.",
+    "tags": [
+      "arduino",
+      "debounce"
+    ],
+    "minutes_ago": 1679,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Deniz",
+        "content": "Basış geçişinde kısa bir kararlılık süresi kullan. Uzun basışı ayrı bir durum olarak ele al.",
+        "minutes_ago": 1674,
+        "likes": 3
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Küçük kart yeniden başlıyor",
+    "author_name": "Baran",
+    "content": "Uzun seri mesajlar ekledikten sonra program bazen başa dönüyor.",
+    "tags": [
+      "donanım",
+      "bellek"
+    ],
+    "minutes_ago": 226,
+    "likes": 6,
+    "replies": [
+      {
+        "author": "Yaren",
+        "content": "İlk olarak serbest belleği ve beslemeyi kontrol edin. Büyük dizileri ve uzun dinamik metinleri kademeli azaltıp farkı ölçün.",
+        "minutes_ago": 221,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "I2C taraması hiç adres bulmuyor",
+    "author_name": "Duru",
+    "content": "Örnek kodu yükledim ama sensör görünmüyor.",
+    "tags": [
+      "mikrodenetleyici",
+      "i2c"
+    ],
+    "minutes_ago": 713,
+    "likes": 2,
+    "replies": [
+      {
+        "author": "Bora",
+        "content": "SDA ve SCL eşlemesini, ortak toprağı ve kartın çalışma gerilimini okuyup karşılaştır. Tek modülle yeniden dene.",
+        "minutes_ago": 708,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Aynı test ikinci kez daha yavaş çalışıyor",
+    "author_name": "Nehir",
+    "content": "Dizüstünü kablo ile besliyorum. Isındıkça süre uzuyor gibi.",
+    "tags": [
+      "donanım",
+      "ısı"
+    ],
+    "minutes_ago": 1200,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "İpek",
+        "content": "Sıcaklık ve işlemci frekansını her koşuyla kaydet. İlk ve sonraki koşular için aynı bekleme süresini kullan.",
+        "minutes_ago": 1195,
+        "likes": 2
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Sensör kaydında zaman sütunu nasıl tutulur?",
+    "author_name": "Mert",
+    "content": "Seri monitörü kapatıp açınca ölçümlerin sırasını anlayamıyorum.",
+    "tags": [
+      "arduino",
+      "log"
+    ],
+    "minutes_ago": 1687,
+    "likes": 1
+  },
+  {
+    "category_id": 4,
+    "title": "Teker çapı değişince mesafe hesabı sapıyor",
+    "author_name": "Selin",
+    "content": "Kod aynı ama iki prototip aynı komutta farklı mesafe gidiyor.",
+    "tags": [
+      "donanım",
+      "robotik"
+    ],
+    "minutes_ago": 234,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Can",
+        "content": "Darbe başına yol için gerçek teker çevresini ölç. Zeminde kaymayı ayrı bir hata kaynağı olarak kontrol et.",
+        "minutes_ago": 229,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "title": "Ölçüm hatası mı yoksa sensör farkı mı?",
+    "author_name": "Kerem",
+    "content": "İki aynı sensör odada farklı sıcaklık söylüyor.",
+    "tags": [
+      "donanım",
+      "ölçüm"
+    ],
+    "minutes_ago": 721,
+    "likes": 0,
+    "replies": [
+      {
+        "author": "Derin",
+        "content": "Aynı yerde dengelenmelerini bekle. Birini yer değiştirip yeniden ölçerek çevre ve sensör etkisini ayır.",
+        "minutes_ago": 716,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Sınıfta beş dakikalık demo provası",
+    "author_name": "Sera",
+    "content": "Projeyi sırayla herkes anlatınca süreyi aşıyoruz. Önce nereyi göstermeliyiz?",
+    "tags": [
+      "kampüs",
+      "prova"
+    ],
+    "minutes_ago": 1467,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "Baran",
+        "content": "Bir öğrenci akışı seçin. Soru yazma, mevcut cevabı bulma ve ikinci tarayıcıdan yanıt verme üç kısa adım olabilir.",
+        "minutes_ago": 1462,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Takımda bir işi iki kişi birlikte yaptı",
+    "author_name": "Doruk",
+    "content": "Rapor katkı bölümünde kesin ayrı roller yazmak garip geliyor.",
+    "tags": [
+      "kampüs",
+      "ekip"
+    ],
+    "minutes_ago": 14,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Duru",
+        "content": "Ortak işi ortak olarak yazın. Kişileri tek başına sahip gibi göstermek yerine ekipçe ne yaptığınızı listeleyin.",
+        "minutes_ago": 9,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Ders notlarını etiketlemek için öneri",
+    "author_name": "Bilge",
+    "content": "Aynı not hem algoritma hem sınav kategorisine giriyor. İki kopya tutmak istemiyorum.",
+    "tags": [
+      "kampüs",
+      "ders"
+    ],
+    "minutes_ago": 501,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "Nehir",
+        "content": "Bir ana kategori seç. Algoritma ve sınavı iki etiket yaparak tek kayıtla iki yoldan bulunmasını sağla.",
+        "minutes_ago": 496,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Staj için portföyde demo mu ekran görüntüsü mü?",
+    "author_name": "Pelin",
+    "content": "Tek sayfalık portföyde ders projesine yer ayıracağım.",
+    "tags": [
+      "kampüs",
+      "staj"
+    ],
+    "minutes_ago": 988,
+    "likes": 0,
+    "replies": [
+      {
+        "author": "Mert",
+        "content": "Bir ekran görüntüsü ve kısa çalışma komutu yeterli olabilir. Ekip projesiyse kendi katkını doğrulukla anlat.",
+        "minutes_ago": 983,
+        "likes": 1
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Ders çalışma grubunda sorular kayboluyor",
+    "author_name": "Arda",
+    "content": "Mesajlaşmada gelen soruyu üç gün sonra kimse bulamıyor.",
+    "tags": [
+      "kampüs",
+      "grup"
+    ],
+    "minutes_ago": 1475,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Selin",
+        "content": "Çözülmüş soruyu forumda başlık ve etiketle tut. Sohbette açılan tartışmaya o bağlantıyı ekle.",
+        "minutes_ago": 1470,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Ekran görüntüsünü raporda açıklamak",
+    "author_name": "Ada",
+    "content": "Liste ve çözüm ekranını koyduk. Altyazılara ne yazmalıyız?",
+    "tags": [
+      "kampüs",
+      "rapor"
+    ],
+    "minutes_ago": 22,
+    "likes": 6,
+    "replies": [
+      {
+        "author": "Kerem",
+        "content": "Her resimde görülen işi söyleyin. Örneğin bir başlık girilince ilgili eski sorunun önerildiğini belirtin.",
+        "minutes_ago": 17,
+        "likes": 3,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Dört final için çalışma bloğu planlama",
+    "author_name": "Ekin",
+    "content": "Her oturumda konu değiştiriyorum ve hiçbir dersi bitiremiyorum.",
+    "tags": [
+      "kampüs",
+      "program"
+    ],
+    "minutes_ago": 509,
+    "likes": 2
+  },
+  {
+    "category_id": 5,
+    "title": "Takım projesinde dosya isimleri karışıyor",
+    "author_name": "Baran",
+    "content": "Ortak klasörde üç tane final-son var. Hangisinin gönderileceği belli değil.",
+    "tags": [
+      "kampüs",
+      "proje"
+    ],
+    "minutes_ago": 996,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "Yaren",
+        "content": "Gönderim adını ve tarihini tek dosyada tutun. Diğer taslaklara sürüm numarası ekleyin.",
+        "minutes_ago": 991,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Demo internet kesilirse ne gösterelim?",
+    "author_name": "Duru",
+    "content": "Sınıfın Wi-Fi bağlantısı bazen kopuyor.",
+    "tags": [
+      "kampüs",
+      "sunum"
+    ],
+    "minutes_ago": 1483,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Bora",
+        "content": "Sunumu yerel veriyle prova edin. Canlı servis gerektiren adım için önceden kaydedilmiş sonucu ayrı bir slaytta gösterin.",
+        "minutes_ago": 1478,
+        "likes": 2,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Sunumda telefon görünümü okunmuyor",
+    "author_name": "Nehir",
+    "content": "Ekran yansıtılınca küçük yazılar seçilemiyor.",
+    "tags": [
+      "kampüs",
+      "erişilebilirlik"
+    ],
+    "minutes_ago": 30,
+    "likes": 4,
+    "replies": [
+      {
+        "author": "İpek",
+        "content": "Telefon görünümünü tek figür olarak büyüt. Tüm sayfayı göstermek yerine açıklayacağın alanı kadraja al.",
+        "minutes_ago": 25,
+        "likes": 3
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Sürüm teslimine aynı anda düzeltme gelmesi",
+    "author_name": "Mert",
+    "content": "İki kişi raporun farklı kopyasında son düzeltmeleri yaptı.",
+    "tags": [
+      "kampüs",
+      "takım"
+    ],
+    "minutes_ago": 517,
+    "likes": 0,
+    "replies": [
+      {
+        "author": "Ece",
+        "content": "Gönderimden önce tek kişide birleştirin. Diğer iki kişi birleşmiş PDF'yi açıp bölümlerini kontrol etsin.",
+        "minutes_ago": 512,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Bir geri bildirimi rapora nasıl yazarım?",
+    "author_name": "Selin",
+    "content": "Demo yapan arkadaşımız önerileri çok erken bulduğunu söyledi.",
+    "tags": [
+      "kampüs",
+      "ödev"
+    ],
+    "minutes_ago": 1004,
+    "likes": 3,
+    "replies": [
+      {
+        "author": "Can",
+        "content": "Ne gözlendiğini, neyi değiştirdiğinizi ve ardından nasıl denediğinizi birer cümleyle yazın.",
+        "minutes_ago": 999,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Sessiz çalışma ve grup konuşması aynı oturumda",
+    "author_name": "Kerem",
+    "content": "Üçümüzün de farklı işi var ama arada konuşmamız gerekiyor.",
+    "tags": [
+      "kampüs",
+      "kütüphane"
+    ],
+    "minutes_ago": 1491,
+    "likes": 6,
+    "replies": [
+      {
+        "author": "Derin",
+        "content": "İlk yarım saati kişisel görev yapın. Sonra kısa bir toplantı ayırıp herkes bir sorun ve bir ilerleme paylaşsın.",
+        "minutes_ago": 1486,
+        "likes": 2
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Farklı derslerde benzer kavramları ayırmak",
+    "author_name": "Deniz",
+    "content": "Kontrol sistemleri ve algoritmalarda kararlılık kelimesi geçiyor. Notlarım karıştı.",
+    "tags": [
+      "kampüs",
+      "sınav"
+    ],
+    "minutes_ago": 38,
+    "likes": 2
+  },
+  {
+    "category_id": 5,
+    "title": "Arkadaşla uygulama denemesinden ne toplayalım?",
+    "author_name": "Yaren",
+    "content": "Demoda kullanıcı soruyu buldu, sonra hemen yeni soru açmaya geçti.",
+    "tags": [
+      "kampüs",
+      "geri-bildirim"
+    ],
+    "minutes_ago": 525,
+    "likes": 5,
+    "replies": [
+      {
+        "author": "Doruk",
+        "content": "Önce ona ne beklediğini sorun. Daha sonra hangi ekranı ve hangi düğmeyi kullandığını not edin.",
+        "minutes_ago": 520,
+        "likes": 0,
+        "solution": true
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "title": "Kulüp etkinlikleri için forum kategorisi yeterli mi?",
+    "author_name": "Bora",
+    "content": "Duyurular ders sorularını aşağı itmesin istiyoruz. Yeni bir özellik eklemek istemiyoruz.",
+    "tags": [
+      "kampüs",
+      "etkinlik"
+    ],
+    "minutes_ago": 1012,
+    "likes": 1,
+    "replies": [
+      {
+        "author": "Bilge",
+        "content": "Önce mevcut Kampüs kategorisini ve etkinlik etiketini deneyin. Sonra kullanılan filtreleri gözleyip karar verin.",
+        "minutes_ago": 1007,
+        "likes": 1,
+        "solution": true
+      }
+    ]
+  }
+]

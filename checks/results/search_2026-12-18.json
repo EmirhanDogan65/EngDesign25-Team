@@ -1,0 +1,4685 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-18T15:20:08+00:00",
+ "code_commit": "cc47d4b29ed15a470c6f93e720c4cc91fcd904c7",
+ "code_dirty": false,
+ "embedding": {
+  "model": "gemini-embedding-2",
+  "dimensions": 768,
+  "threshold": 0.6301640717987829
+ },
+ "semantic_status": {
+  "A": "REPLAY",
+  "B": "LIVE"
+ },
+ "sets": {
+  "A": {
+   "file": "checks/queries.tsv",
+   "n": 20,
+   "blind": false
+  },
+  "B": {
+   "file": "checks/data/search_queries_b.tsv",
+   "judgments": "checks/data/search_judgments_b.json",
+   "n": 80,
+   "answerable": 11,
+   "blind": true
+  }
+ },
+ "methods": {
+  "november": "Kasım",
+  "word": "Kelime",
+  "part": "+ Harf parçası",
+  "semantic": "+ Anlam"
+ },
+ "summary": {
+  "suggestion_box": {
+   "A": {
+    "answerable": 20,
+    "target_suggested": 19,
+    "target_suggested_ci95": [
+     0.764,
+     0.991
+    ],
+    "no_answer_queries": 0,
+    "no_answer_with_suggestion": 0,
+    "no_answer_with_suggestion_ci95": null
+   },
+   "B": {
+    "answerable": 11,
+    "target_suggested": 11,
+    "target_suggested_ci95": [
+     0.741,
+     1.0
+    ],
+    "no_answer_queries": 69,
+    "no_answer_with_suggestion": 36,
+    "no_answer_with_suggestion_ci95": [
+     0.406,
+     0.635
+    ]
+   }
+  },
+  "A": {
+   "november": {
+    "n": 20,
+    "hit1": 6,
+    "hit1_rate": 0.3,
+    "hit1_ci95": [
+     0.145,
+     0.519
+    ],
+    "hit3": 14,
+    "hit3_rate": 0.7,
+    "hit3_ci95": [
+     0.481,
+     0.855
+    ],
+    "mrr": 0.49,
+    "not_found": 2
+   },
+   "word": {
+    "n": 20,
+    "hit1": 18,
+    "hit1_rate": 0.9,
+    "hit1_ci95": [
+     0.699,
+     0.972
+    ],
+    "hit3": 18,
+    "hit3_rate": 0.9,
+    "hit3_ci95": [
+     0.699,
+     0.972
+    ],
+    "mrr": 0.9,
+    "not_found": 2
+   },
+   "part": {
+    "n": 20,
+    "hit1": 19,
+    "hit1_rate": 0.95,
+    "hit1_ci95": [
+     0.764,
+     0.991
+    ],
+    "hit3": 19,
+    "hit3_rate": 0.95,
+    "hit3_ci95": [
+     0.764,
+     0.991
+    ],
+    "mrr": 0.95,
+    "not_found": 1
+   },
+   "semantic": {
+    "n": 20,
+    "hit1": 18,
+    "hit1_rate": 0.9,
+    "hit1_ci95": [
+     0.699,
+     0.972
+    ],
+    "hit3": 19,
+    "hit3_rate": 0.95,
+    "hit3_ci95": [
+     0.764,
+     0.991
+    ],
+    "mrr": 0.925,
+    "not_found": 1
+   }
+  },
+  "B": {
+   "november": {
+    "n": 11,
+    "hit1": 1,
+    "hit1_rate": 0.091,
+    "hit1_ci95": [
+     0.016,
+     0.377
+    ],
+    "hit3": 4,
+    "hit3_rate": 0.364,
+    "hit3_ci95": [
+     0.152,
+     0.646
+    ],
+    "mrr": 0.31,
+    "not_found": 1,
+    "no_answer_queries": 69,
+    "no_answer_nonempty": 48,
+    "no_answer_nonempty_rate": 0.696,
+    "no_answer_nonempty_ci95": [
+     0.579,
+     0.792
+    ]
+   },
+   "word": {
+    "n": 11,
+    "hit1": 6,
+    "hit1_rate": 0.545,
+    "hit1_ci95": [
+     0.28,
+     0.787
+    ],
+    "hit3": 9,
+    "hit3_rate": 0.818,
+    "hit3_ci95": [
+     0.523,
+     0.949
+    ],
+    "mrr": 0.705,
+    "not_found": 1,
+    "no_answer_queries": 69,
+    "no_answer_nonempty": 48,
+    "no_answer_nonempty_rate": 0.696,
+    "no_answer_nonempty_ci95": [
+     0.579,
+     0.792
+    ]
+   },
+   "part": {
+    "n": 11,
+    "hit1": 7,
+    "hit1_rate": 0.636,
+    "hit1_ci95": [
+     0.354,
+     0.848
+    ],
+    "hit3": 9,
+    "hit3_rate": 0.818,
+    "hit3_ci95": [
+     0.523,
+     0.949
+    ],
+    "mrr": 0.735,
+    "not_found": 1,
+    "no_answer_queries": 69,
+    "no_answer_nonempty": 48,
+    "no_answer_nonempty_rate": 0.696,
+    "no_answer_nonempty_ci95": [
+     0.579,
+     0.792
+    ]
+   },
+   "semantic": {
+    "n": 11,
+    "hit1": 9,
+    "hit1_rate": 0.818,
+    "hit1_ci95": [
+     0.523,
+     0.949
+    ],
+    "hit3": 11,
+    "hit3_rate": 1.0,
+    "hit3_ci95": [
+     0.741,
+     1.0
+    ],
+    "mrr": 0.894,
+    "not_found": 0,
+    "no_answer_queries": 69,
+    "no_answer_nonempty": 54,
+    "no_answer_nonempty_rate": 0.783,
+    "no_answer_nonempty_ci95": [
+     0.672,
+     0.864
+    ]
+   }
+  },
+  "B_without_borderline": {
+   "november": {
+    "n": 8,
+    "hit1": 0,
+    "hit1_rate": 0.0,
+    "hit1_ci95": [
+     0.0,
+     0.324
+    ],
+    "hit3": 3,
+    "hit3_rate": 0.375,
+    "hit3_ci95": [
+     0.137,
+     0.694
+    ],
+    "mrr": 0.244,
+    "not_found": 1,
+    "no_answer_queries": 69,
+    "no_answer_nonempty": 48,
+    "no_answer_nonempty_rate": 0.696,
+    "no_answer_nonempty_ci95": [
+     0.579,
+     0.792
+    ]
+   },
+   "word": {
+    "n": 8,
+    "hit1": 4,
+    "hit1_rate": 0.5,
+    "hit1_ci95": [
+     0.215,
+     0.785
+    ],
+    "hit3": 6,
+    "hit3_rate": 0.75,
+    "hit3_ci95": [
+     0.409,
+     0.929
+    ],
+    "mrr": 0.656,
+    "not_found": 1,
+    "no_answer_queries": 69,
+    "no_answer_nonempty": 48,
+    "no_answer_nonempty_rate": 0.696,
+    "no_answer_nonempty_ci95": [
+     0.579,
+     0.792
+    ]
+   },
+   "part": {
+    "n": 8,
+    "hit1": 5,
+    "hit1_rate": 0.625,
+    "hit1_ci95": [
+     0.306,
+     0.863
+    ],
+    "hit3": 6,
+    "hit3_rate": 0.75,
+    "hit3_ci95": [
+     0.409,
+     0.929
+    ],
+    "mrr": 0.698,
+    "not_found": 1,
+    "no_answer_queries": 69,
+    "no_answer_nonempty": 48,
+    "no_answer_nonempty_rate": 0.696,
+    "no_answer_nonempty_ci95": [
+     0.579,
+     0.792
+    ]
+   },
+   "semantic": {
+    "n": 8,
+    "hit1": 7,
+    "hit1_rate": 0.875,
+    "hit1_ci95": [
+     0.529,
+     0.978
+    ],
+    "hit3": 8,
+    "hit3_rate": 1.0,
+    "hit3_ci95": [
+     0.676,
+     1.0
+    ],
+    "mrr": 0.917,
+    "not_found": 0,
+    "no_answer_queries": 69,
+    "no_answer_nonempty": 54,
+    "no_answer_nonempty_rate": 0.783,
+    "no_answer_nonempty_ci95": [
+     0.672,
+     0.864
+    ]
+   }
+  }
+ },
+ "rows": {
+  "A": [
+   {
+    "id": "A01",
+    "query": "SQLite etiket arama",
+    "relevant": [
+     1
+    ],
+    "suggest": [
+     1,
+     16,
+     7,
+     20
+    ],
+    "top5": {
+     "november": [
+      23,
+      20,
+      19,
+      16,
+      13
+     ],
+     "word": [
+      1,
+      13,
+      16,
+      23,
+      7
+     ],
+     "part": [
+      1,
+      13,
+      16,
+      7,
+      23
+     ],
+     "semantic": [
+      1,
+      16,
+      7,
+      20,
+      23
+     ]
+    },
+    "n_results": {
+     "november": 8,
+     "word": 8,
+     "part": 8,
+     "semantic": 9
+    },
+    "rank": {
+     "november": 8,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A02",
+    "query": "robo",
+    "relevant": [
+     5
+    ],
+    "suggest": [
+     1,
+     5
+    ],
+    "top5": {
+     "november": [
+      5,
+      1
+     ],
+     "word": [
+      5,
+      1
+     ],
+     "part": [
+      5,
+      1
+     ],
+     "semantic": [
+      1,
+      5
+     ]
+    },
+    "n_results": {
+     "november": 2,
+     "word": 2,
+     "part": 2,
+     "semantic": 2
+    },
+    "rank": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 2
+    }
+   },
+   {
+    "id": "A03",
+    "query": "mutex",
+    "relevant": [
+     2
+    ],
+    "suggest": [
+     2,
+     7
+    ],
+    "top5": {
+     "november": [
+      2
+     ],
+     "word": [
+      2
+     ],
+     "part": [
+      2
+     ],
+     "semantic": [
+      2,
+      7
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 2
+    },
+    "rank": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A04",
+    "query": "ikili arama",
+    "relevant": [
+     4
+    ],
+    "suggest": [
+     4,
+     23,
+     1,
+     16
+    ],
+    "top5": {
+     "november": [
+      23,
+      16,
+      4,
+      1
+     ],
+     "word": [
+      4,
+      23,
+      1,
+      16
+     ],
+     "part": [
+      4,
+      23,
+      1,
+      16
+     ],
+     "semantic": [
+      4,
+      23,
+      1,
+      16,
+      24
+     ]
+    },
+    "n_results": {
+     "november": 4,
+     "word": 4,
+     "part": 4,
+     "semantic": 5
+    },
+    "rank": {
+     "november": 3,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A05",
+    "query": "çizgi izleyen araç",
+    "relevant": [
+     5
+    ],
+    "suggest": [
+     5,
+     22
+    ],
+    "top5": {
+     "november": [
+      22,
+      9,
+      5
+     ],
+     "word": [
+      5,
+      22,
+      9
+     ],
+     "part": [
+      5,
+      22,
+      9
+     ],
+     "semantic": [
+      5,
+      22,
+      9
+     ]
+    },
+    "n_results": {
+     "november": 3,
+     "word": 3,
+     "part": 3,
+     "semantic": 3
+    },
+    "rank": {
+     "november": 3,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A06",
+    "query": "eğitim kaybı",
+    "relevant": [
+     6
+    ],
+    "suggest": [
+     6,
+     24,
+     13,
+     12
+    ],
+    "top5": {
+     "november": [
+      24,
+      13,
+      6
+     ],
+     "word": [
+      6,
+      24,
+      13
+     ],
+     "part": [
+      6,
+      24,
+      13
+     ],
+     "semantic": [
+      6,
+      24,
+      13,
+      12
+     ]
+    },
+    "n_results": {
+     "november": 3,
+     "word": 3,
+     "part": 3,
+     "semantic": 4
+    },
+    "rank": {
+     "november": 3,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A07",
+    "query": "SQLite kilitli",
+    "relevant": [
+     7
+    ],
+    "suggest": [
+     7,
+     20,
+     16,
+     1
+    ],
+    "top5": {
+     "november": [
+      20,
+      19,
+      16,
+      7,
+      1
+     ],
+     "word": [
+      7,
+      16,
+      1,
+      20,
+      19
+     ],
+     "part": [
+      7,
+      20,
+      16,
+      1,
+      19
+     ],
+     "semantic": [
+      7,
+      20,
+      16,
+      1,
+      19
+     ]
+    },
+    "n_results": {
+     "november": 5,
+     "word": 5,
+     "part": 5,
+     "semantic": 7
+    },
+    "rank": {
+     "november": 4,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A08",
+    "query": "git son commit",
+    "relevant": [
+     8
+    ],
+    "suggest": [
+     8,
+     14
+    ],
+    "top5": {
+     "november": [
+      23,
+      14,
+      8,
+      6
+     ],
+     "word": [
+      8,
+      14,
+      23,
+      6
+     ],
+     "part": [
+      8,
+      14,
+      6,
+      23
+     ],
+     "semantic": [
+      8,
+      14,
+      6,
+      23
+     ]
+    },
+    "n_results": {
+     "november": 4,
+     "word": 4,
+     "part": 4,
+     "semantic": 4
+    },
+    "rank": {
+     "november": 3,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A09",
+    "query": "staj günlüğü",
+    "relevant": [
+     9
+    ],
+    "suggest": [
+     9,
+     21,
+     15,
+     8
+    ],
+    "top5": {
+     "november": [
+      21,
+      9
+     ],
+     "word": [
+      9,
+      21
+     ],
+     "part": [
+      9,
+      21
+     ],
+     "semantic": [
+      9,
+      21,
+      15,
+      8,
+      12
+     ]
+    },
+    "n_results": {
+     "november": 2,
+     "word": 2,
+     "part": 2,
+     "semantic": 5
+    },
+    "rank": {
+     "november": 2,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A10",
+    "query": "arduino mesafe ölçümü",
+    "relevant": [
+     10
+    ],
+    "suggest": [
+     10,
+     17,
+     22,
+     5
+    ],
+    "top5": {
+     "november": [
+      22,
+      17,
+      10
+     ],
+     "word": [
+      10,
+      17,
+      22
+     ],
+     "part": [
+      10,
+      17,
+      22
+     ],
+     "semantic": [
+      10,
+      17,
+      22,
+      5
+     ]
+    },
+    "n_results": {
+     "november": 3,
+     "word": 3,
+     "part": 3,
+     "semantic": 4
+    },
+    "rank": {
+     "november": 3,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A11",
+    "query": "python sözlük",
+    "relevant": [
+     11
+    ],
+    "suggest": [
+     11,
+     17,
+     19,
+     7
+    ],
+    "top5": {
+     "november": [
+      21,
+      20,
+      19,
+      17,
+      13
+     ],
+     "word": [
+      11,
+      19,
+      17,
+      3,
+      13
+     ],
+     "part": [
+      11,
+      19,
+      17,
+      3,
+      13
+     ],
+     "semantic": [
+      11,
+      17,
+      19,
+      7,
+      3
+     ]
+    },
+    "n_results": {
+     "november": 8,
+     "word": 8,
+     "part": 8,
+     "semantic": 8
+    },
+    "rank": {
+     "november": 6,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A12",
+    "query": "sql eksik satırlar",
+    "relevant": [
+     12
+    ],
+    "suggest": [
+     12,
+     20,
+     16,
+     1
+    ],
+    "top5": {
+     "november": [
+      20,
+      19,
+      16,
+      12,
+      7
+     ],
+     "word": [
+      12,
+      20,
+      16,
+      7,
+      1
+     ],
+     "part": [
+      12,
+      20,
+      16,
+      7,
+      1
+     ],
+     "semantic": [
+      12,
+      20,
+      16,
+      1,
+      7
+     ]
+    },
+    "n_results": {
+     "november": 6,
+     "word": 6,
+     "part": 6,
+     "semantic": 6
+    },
+    "rank": {
+     "november": 4,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A13",
+    "query": "etiket dağılımı",
+    "relevant": [
+     13
+    ],
+    "suggest": [
+     13,
+     1
+    ],
+    "top5": {
+     "november": [
+      13,
+      1
+     ],
+     "word": [
+      13,
+      1
+     ],
+     "part": [
+      13,
+      1
+     ],
+     "semantic": [
+      13,
+      1
+     ]
+    },
+    "n_results": {
+     "november": 2,
+     "word": 2,
+     "part": 2,
+     "semantic": 2
+    },
+    "rank": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A14",
+    "query": "git çakışma",
+    "relevant": [
+     14
+    ],
+    "suggest": [
+     14,
+     8,
+     20,
+     7
+    ],
+    "top5": {
+     "november": [
+      14,
+      8
+     ],
+     "word": [
+      14,
+      8
+     ],
+     "part": [
+      14,
+      8
+     ],
+     "semantic": [
+      14,
+      8,
+      20,
+      7,
+      12
+     ]
+    },
+    "n_results": {
+     "november": 2,
+     "word": 2,
+     "part": 2,
+     "semantic": 6
+    },
+    "rank": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A15",
+    "query": "proje demo",
+    "relevant": [
+     15
+    ],
+    "suggest": [
+     15,
+     9,
+     14,
+     21
+    ],
+    "top5": {
+     "november": [
+      21,
+      15,
+      14,
+      9
+     ],
+     "word": [
+      15,
+      14,
+      9,
+      21
+     ],
+     "part": [
+      15,
+      14,
+      9,
+      21
+     ],
+     "semantic": [
+      15,
+      9,
+      14,
+      21,
+      19
+     ]
+    },
+    "n_results": {
+     "november": 4,
+     "word": 4,
+     "part": 4,
+     "semantic": 5
+    },
+    "rank": {
+     "november": 2,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A16",
+    "query": "sqlite sorgu planı",
+    "relevant": [
+     16
+    ],
+    "suggest": [
+     16,
+     7,
+     20,
+     1
+    ],
+    "top5": {
+     "november": [
+      20,
+      19,
+      16,
+      7,
+      1
+     ],
+     "word": [
+      16,
+      7,
+      1,
+      20,
+      19
+     ],
+     "part": [
+      16,
+      7,
+      1,
+      20,
+      19
+     ],
+     "semantic": [
+      16,
+      7,
+      20,
+      1,
+      19
+     ]
+    },
+    "n_results": {
+     "november": 5,
+     "word": 5,
+     "part": 5,
+     "semantic": 6
+    },
+    "rank": {
+     "november": 3,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A17",
+    "query": "seri port",
+    "relevant": [
+     17
+    ],
+    "suggest": [
+     17
+    ],
+    "top5": {
+     "november": [
+      17
+     ],
+     "word": [
+      17
+     ],
+     "part": [
+      17
+     ],
+     "semantic": [
+      17
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    },
+    "rank": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A18",
+    "query": "sınıf başarısı",
+    "relevant": [
+     18
+    ],
+    "suggest": [
+     18,
+     13
+    ],
+    "top5": {
+     "november": [
+      18,
+      13
+     ],
+     "word": [
+      18,
+      13
+     ],
+     "part": [
+      18,
+      13
+     ],
+     "semantic": [
+      18,
+      13
+     ]
+    },
+    "n_results": {
+     "november": 2,
+     "word": 2,
+     "part": 2,
+     "semantic": 2
+    },
+    "rank": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A19",
+    "query": "veritabanı kilitlenmesi",
+    "relevant": [
+     7
+    ],
+    "suggest": [
+     7,
+     20,
+     15,
+     16
+    ],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [
+      7
+     ],
+     "semantic": [
+      7,
+      20,
+      15,
+      16,
+      12
+     ]
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 1,
+     "semantic": 6
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "A20",
+    "query": "kelime başlangıcı",
+    "relevant": [
+     1
+    ],
+    "suggest": [
+     23
+    ],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [
+      23
+     ],
+     "semantic": [
+      23
+     ]
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 1,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   }
+  ],
+  "B": [
+   {
+    "id": "B01",
+    "category": "Yazılım",
+    "style": "d",
+    "query": "python liste üreteci nasıl çalışır",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      24,
+      21,
+      20,
+      19,
+      17
+     ],
+     "word": [
+      11,
+      12,
+      17,
+      19,
+      13
+     ],
+     "part": [
+      11,
+      3,
+      19,
+      17,
+      21
+     ],
+     "semantic": [
+      11,
+      3,
+      19,
+      17,
+      21
+     ]
+    },
+    "n_results": {
+     "november": 17,
+     "word": 17,
+     "part": 17,
+     "semantic": 17
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B02",
+    "category": "Yazılım",
+    "style": "d",
+    "query": "recursion ne zaman sonsuz döngüye girer",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      10,
+      7,
+      6,
+      5,
+      1
+     ],
+     "word": [
+      10,
+      5,
+      6,
+      7,
+      1
+     ],
+     "part": [
+      10,
+      6,
+      1,
+      5,
+      7
+     ],
+     "semantic": [
+      10,
+      6,
+      1,
+      5,
+      7
+     ]
+    },
+    "n_results": {
+     "november": 5,
+     "word": 5,
+     "part": 5,
+     "semantic": 5
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B03",
+    "category": "Yazılım",
+    "style": "d",
+    "query": "git merge conflict nasıl çözülür",
+    "relevant": [
+     14
+    ],
+    "suggest": [
+     14,
+     8,
+     3
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      14
+     ],
+     "word": [
+      8,
+      14,
+      9,
+      21,
+      24
+     ],
+     "part": [
+      14,
+      9,
+      8,
+      24,
+      21
+     ],
+     "semantic": [
+      14,
+      8,
+      9,
+      24,
+      21
+     ]
+    },
+    "n_results": {
+     "november": 12,
+     "word": 12,
+     "part": 12,
+     "semantic": 13
+    },
+    "rank": {
+     "november": 5,
+     "word": 2,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "B04",
+    "category": "Yazılım",
+    "style": "k",
+    "query": "unit test mock kullanımı",
+    "relevant": [],
+    "suggest": [
+     19,
+     14
+    ],
+    "top5": {
+     "november": [
+      24,
+      19,
+      16,
+      14,
+      13
+     ],
+     "word": [
+      16,
+      19,
+      24,
+      14,
+      13
+     ],
+     "part": [
+      16,
+      19,
+      24,
+      13,
+      14
+     ],
+     "semantic": [
+      19,
+      14,
+      16,
+      24,
+      13
+     ]
+    },
+    "n_results": {
+     "november": 5,
+     "word": 5,
+     "part": 5,
+     "semantic": 5
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B05",
+    "category": "Yazılım",
+    "style": "k",
+    "query": "REST API hata kodları",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      7,
+      6
+     ],
+     "word": [
+      7,
+      6
+     ],
+     "part": [
+      7,
+      6
+     ],
+     "semantic": [
+      7,
+      6
+     ]
+    },
+    "n_results": {
+     "november": 2,
+     "word": 2,
+     "part": 2,
+     "semantic": 2
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B06",
+    "category": "Yazılım",
+    "style": "d",
+    "query": "bellek sızıntısı nasıl bulunur",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      13
+     ],
+     "word": [
+      8,
+      9,
+      21,
+      24,
+      1
+     ],
+     "part": [
+      24,
+      4,
+      1,
+      9,
+      13
+     ],
+     "semantic": [
+      24,
+      4,
+      1,
+      9,
+      13
+     ]
+    },
+    "n_results": {
+     "november": 11,
+     "word": 11,
+     "part": 11,
+     "semantic": 11
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B07",
+    "category": "Yazılım",
+    "style": "k",
+    "query": "en büyük ortak bölen algoritması",
+    "relevant": [],
+    "suggest": [
+     4
+    ],
+    "top5": {
+     "november": [
+      23
+     ],
+     "word": [
+      23
+     ],
+     "part": [
+      23,
+      4
+     ],
+     "semantic": [
+      23,
+      4
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 2,
+     "semantic": 2
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B08",
+    "category": "Yazılım",
+    "style": "d",
+    "query": "kalıtım mı bileşim mi tercih edilmeli",
+    "relevant": [],
+    "suggest": [
+     3
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      19,
+      15,
+      11
+     ],
+     "word": [
+      9,
+      19,
+      15,
+      3,
+      11
+     ],
+     "part": [
+      3,
+      19,
+      24,
+      2,
+      21
+     ],
+     "semantic": [
+      3,
+      19,
+      24,
+      2,
+      21
+     ]
+    },
+    "n_results": {
+     "november": 8,
+     "word": 8,
+     "part": 8,
+     "semantic": 8
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B09",
+    "category": "Yazılım",
+    "style": "d",
+    "query": "javascript async await hata yakalama",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      7,
+      6
+     ],
+     "word": [
+      7,
+      6
+     ],
+     "part": [
+      7,
+      6
+     ],
+     "semantic": [
+      7,
+      6
+     ]
+    },
+    "n_results": {
+     "november": 2,
+     "word": 2,
+     "part": 2,
+     "semantic": 2
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B10",
+    "category": "Yazılım",
+    "style": "d",
+    "query": "kod incelemesinde nelere bakılmalı",
+    "relevant": [],
+    "suggest": [
+     21,
+     14
+    ],
+    "top5": {
+     "november": [
+      21
+     ],
+     "word": [
+      21
+     ],
+     "part": [
+      21
+     ],
+     "semantic": [
+      21,
+      14
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 2
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B11",
+    "category": "Yazılım",
+    "style": "y",
+    "query": "fonksiyon neden cok yavas calisir",
+    "relevant": [],
+    "suggest": [
+     16
+    ],
+    "top5": {
+     "november": [
+      16,
+      10,
+      6,
+      5
+     ],
+     "word": [
+      10,
+      5,
+      6,
+      16
+     ],
+     "part": [
+      5,
+      16,
+      10,
+      6
+     ],
+     "semantic": [
+      16,
+      5,
+      10,
+      6
+     ]
+    },
+    "n_results": {
+     "november": 4,
+     "word": 4,
+     "part": 4,
+     "semantic": 4
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B12",
+    "category": "Yazılım",
+    "style": "d",
+    "query": "stack overflow hatasının sebebi ne",
+    "relevant": [],
+    "suggest": [
+     6
+    ],
+    "top5": {
+     "november": [
+      10,
+      7,
+      6,
+      5,
+      1
+     ],
+     "word": [
+      10,
+      5,
+      6,
+      7,
+      1
+     ],
+     "part": [
+      6,
+      7,
+      5,
+      10,
+      1
+     ],
+     "semantic": [
+      6,
+      7,
+      5,
+      10,
+      1
+     ]
+    },
+    "n_results": {
+     "november": 5,
+     "word": 5,
+     "part": 5,
+     "semantic": 5
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B13",
+    "category": "Yazılım",
+    "style": "k",
+    "query": "ikili arama ağacı dengeleme",
+    "relevant": [],
+    "suggest": [
+     4
+    ],
+    "top5": {
+     "november": [
+      23,
+      16,
+      4,
+      1
+     ],
+     "word": [
+      4,
+      23,
+      1,
+      16
+     ],
+     "part": [
+      4,
+      23,
+      1,
+      16
+     ],
+     "semantic": [
+      4,
+      23,
+      1,
+      16
+     ]
+    },
+    "n_results": {
+     "november": 4,
+     "word": 4,
+     "part": 4,
+     "semantic": 4
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B14",
+    "category": "Yazılım",
+    "style": "k",
+    "query": "regex e-posta doğrulama",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      24,
+      20,
+      14,
+      13,
+      12
+     ],
+     "word": [
+      6,
+      24,
+      14,
+      13,
+      12
+     ],
+     "part": [
+      6,
+      24,
+      12,
+      20,
+      1
+     ],
+     "semantic": [
+      6,
+      24,
+      12,
+      20,
+      1
+     ]
+    },
+    "n_results": {
+     "november": 8,
+     "word": 8,
+     "part": 8,
+     "semantic": 8
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B15",
+    "category": "Yazılım",
+    "style": "d",
+    "query": "thread güvenliği nedir",
+    "relevant": [
+     2
+    ],
+    "suggest": [
+     2
+    ],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": [
+      2
+     ]
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "B16",
+    "category": "Yazılım",
+    "style": "k",
+    "query": "docker ile uygulama paketleme",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      23,
+      17,
+      14,
+      12,
+      10
+     ],
+     "word": [
+      14,
+      10,
+      1,
+      17,
+      12
+     ],
+     "part": [
+      1,
+      14,
+      10,
+      12,
+      17
+     ],
+     "semantic": [
+      1,
+      14,
+      10,
+      12,
+      17
+     ]
+    },
+    "n_results": {
+     "november": 7,
+     "word": 7,
+     "part": 7,
+     "semantic": 7
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B17",
+    "category": "Veri tabanı",
+    "style": "d",
+    "query": "indeks eklemek sorguyu hızlandırır mı",
+    "relevant": [
+     16
+    ],
+    "suggest": [
+     16,
+     1
+    ],
+    "top5": {
+     "november": [
+      19,
+      16,
+      15,
+      9
+     ],
+     "word": [
+      16,
+      19,
+      9,
+      15
+     ],
+     "part": [
+      16,
+      9,
+      19,
+      15
+     ],
+     "semantic": [
+      16,
+      9,
+      19,
+      1,
+      15
+     ]
+    },
+    "n_results": {
+     "november": 4,
+     "word": 4,
+     "part": 4,
+     "semantic": 5
+    },
+    "rank": {
+     "november": 2,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "B18",
+    "category": "Veri tabanı",
+    "style": "k",
+    "query": "normalizasyon nedir neden gerekir",
+    "relevant": [],
+    "suggest": [
+     23,
+     20
+    ],
+    "top5": {
+     "november": [
+      23,
+      11,
+      10,
+      6,
+      5
+     ],
+     "word": [
+      10,
+      5,
+      6,
+      11,
+      23
+     ],
+     "part": [
+      10,
+      23,
+      11,
+      5,
+      6
+     ],
+     "semantic": [
+      23,
+      10,
+      11,
+      5,
+      6
+     ]
+    },
+    "n_results": {
+     "november": 5,
+     "word": 5,
+     "part": 5,
+     "semantic": 6
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B19",
+    "category": "Veri tabanı",
+    "style": "d",
+    "query": "transaction geri alma nasıl yapılır",
+    "relevant": [],
+    "suggest": [
+     8
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      13
+     ],
+     "word": [
+      8,
+      9,
+      21,
+      24,
+      1
+     ],
+     "part": [
+      21,
+      4,
+      1,
+      8,
+      24
+     ],
+     "semantic": [
+      8,
+      21,
+      4,
+      1,
+      24
+     ]
+    },
+    "n_results": {
+     "november": 11,
+     "word": 11,
+     "part": 11,
+     "semantic": 11
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B20",
+    "category": "Veri tabanı",
+    "style": "d",
+    "query": "join sorgusu çok yavaş çalışıyor",
+    "relevant": [],
+    "suggest": [
+     12,
+     16
+    ],
+    "top5": {
+     "november": [
+      16,
+      12
+     ],
+     "word": [
+      12,
+      16
+     ],
+     "part": [
+      16,
+      12
+     ],
+     "semantic": [
+      12,
+      16
+     ]
+    },
+    "n_results": {
+     "november": 2,
+     "word": 2,
+     "part": 2,
+     "semantic": 2
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B21",
+    "category": "Veri tabanı",
+    "style": "d",
+    "query": "sql injection nasıl önlenir",
+    "relevant": [],
+    "suggest": [
+     20,
+     16,
+     1,
+     12
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      20,
+      19,
+      17
+     ],
+     "word": [
+      1,
+      16,
+      12,
+      7,
+      20
+     ],
+     "part": [
+      1,
+      20,
+      16,
+      12,
+      8
+     ],
+     "semantic": [
+      20,
+      16,
+      1,
+      12,
+      7
+     ]
+    },
+    "n_results": {
+     "november": 15,
+     "word": 15,
+     "part": 15,
+     "semantic": 15
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B22",
+    "category": "Veri tabanı",
+    "style": "k",
+    "query": "birincil anahtar yabancı anahtar farkı",
+    "relevant": [],
+    "suggest": [
+     20,
+     12
+    ],
+    "top5": {
+     "november": [
+      11
+     ],
+     "word": [
+      11
+     ],
+     "part": [
+      11
+     ],
+     "semantic": [
+      11,
+      20,
+      12
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 3
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B23",
+    "category": "Veri tabanı",
+    "style": "k",
+    "query": "tam metin arama",
+    "relevant": [
+     1
+    ],
+    "suggest": [
+     16,
+     23,
+     1,
+     9
+    ],
+    "top5": {
+     "november": [
+      23,
+      16,
+      13,
+      4,
+      1
+     ],
+     "word": [
+      13,
+      16,
+      23,
+      1,
+      4
+     ],
+     "part": [
+      13,
+      16,
+      23,
+      1,
+      4
+     ],
+     "semantic": [
+      16,
+      23,
+      1,
+      13,
+      4
+     ]
+    },
+    "n_results": {
+     "november": 5,
+     "word": 5,
+     "part": 5,
+     "semantic": 7
+    },
+    "rank": {
+     "november": 5,
+     "word": 4,
+     "part": 4,
+     "semantic": 3
+    }
+   },
+   {
+    "id": "B24",
+    "category": "Veri tabanı",
+    "style": "k",
+    "query": "veritabanı yedeği almak",
+    "relevant": [],
+    "suggest": [
+     7,
+     15,
+     8,
+     20
+    ],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": [
+      7,
+      15,
+      8,
+      20
+     ]
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 4
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B25",
+    "category": "Veri tabanı",
+    "style": "d",
+    "query": "NoSQL ne zaman tercih edilir",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      10,
+      7,
+      6,
+      5,
+      1
+     ],
+     "word": [
+      10,
+      5,
+      6,
+      7,
+      1
+     ],
+     "part": [
+      7,
+      6,
+      10,
+      1,
+      5
+     ],
+     "semantic": [
+      7,
+      6,
+      10,
+      1,
+      5
+     ]
+    },
+    "n_results": {
+     "november": 5,
+     "word": 5,
+     "part": 5,
+     "semantic": 5
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B26",
+    "category": "Veri tabanı",
+    "style": "k",
+    "query": "büyük tabloda sayfalama",
+    "relevant": [],
+    "suggest": [
+     23,
+     16,
+     12,
+     20
+    ],
+    "top5": {
+     "november": [
+      23
+     ],
+     "word": [
+      23
+     ],
+     "part": [
+      23
+     ],
+     "semantic": [
+      23,
+      16,
+      12,
+      20
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 4
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B27",
+    "category": "Veri tabanı",
+    "style": "d",
+    "query": "iki işlem birbirini bekliyor deadlock",
+    "relevant": [
+     7
+    ],
+    "suggest": [
+     7,
+     2,
+     14
+    ],
+    "top5": {
+     "november": [
+      24,
+      20,
+      14,
+      7,
+      4
+     ],
+     "word": [
+      7,
+      4,
+      14,
+      2,
+      20
+     ],
+     "part": [
+      7,
+      2,
+      20,
+      14,
+      24
+     ],
+     "semantic": [
+      7,
+      2,
+      14,
+      20,
+      24
+     ]
+    },
+    "n_results": {
+     "november": 6,
+     "word": 6,
+     "part": 6,
+     "semantic": 6
+    },
+    "rank": {
+     "november": 4,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "B28",
+    "category": "Veri tabanı",
+    "style": "d",
+    "query": "tablo şeması değişikliği nasıl yönetilir",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      13
+     ],
+     "word": [
+      16,
+      8,
+      9,
+      21,
+      24
+     ],
+     "part": [
+      16,
+      8,
+      17,
+      24,
+      21
+     ],
+     "semantic": [
+      16,
+      8,
+      17,
+      24,
+      21
+     ]
+    },
+    "n_results": {
+     "november": 11,
+     "word": 11,
+     "part": 11,
+     "semantic": 11
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B29",
+    "category": "Veri tabanı",
+    "style": "d",
+    "query": "aynı kayıt iki kez eklenmesin",
+    "relevant": [
+     20
+    ],
+    "suggest": [
+     20,
+     7,
+     14,
+     12
+    ],
+    "top5": {
+     "november": [
+      24,
+      20,
+      16,
+      14,
+      13
+     ],
+     "word": [
+      20,
+      7,
+      14,
+      2,
+      24
+     ],
+     "part": [
+      20,
+      7,
+      14,
+      12,
+      24
+     ],
+     "semantic": [
+      20,
+      7,
+      14,
+      12,
+      24
+     ]
+    },
+    "n_results": {
+     "november": 9,
+     "word": 9,
+     "part": 9,
+     "semantic": 11
+    },
+    "rank": {
+     "november": 2,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "B30",
+    "category": "Veri tabanı",
+    "style": "y",
+    "query": "zaman damgasi saklamak icin hangi tur",
+    "relevant": [],
+    "suggest": [
+     9
+    ],
+    "top5": {
+     "november": [
+      23,
+      22,
+      18,
+      15,
+      14
+     ],
+     "word": [
+      13,
+      23,
+      18,
+      9,
+      15
+     ],
+     "part": [
+      18,
+      23,
+      13,
+      11,
+      14
+     ],
+     "semantic": [
+      9,
+      18,
+      23,
+      13,
+      11
+     ]
+    },
+    "n_results": {
+     "november": 11,
+     "word": 11,
+     "part": 11,
+     "semantic": 11
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B31",
+    "category": "Veri tabanı",
+    "style": "d",
+    "query": "önbellek ile veritabanı tutarlılığı",
+    "relevant": [],
+    "suggest": [
+     7,
+     13
+    ],
+    "top5": {
+     "november": [
+      23,
+      17,
+      14,
+      12,
+      10
+     ],
+     "word": [
+      14,
+      10,
+      1,
+      17,
+      12
+     ],
+     "part": [
+      10,
+      2,
+      17,
+      1,
+      14
+     ],
+     "semantic": [
+      7,
+      10,
+      2,
+      17,
+      1
+     ]
+    },
+    "n_results": {
+     "november": 7,
+     "word": 7,
+     "part": 8,
+     "semantic": 9
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B32",
+    "category": "Veri tabanı",
+    "style": "k",
+    "query": "group by toplama fonksiyonları",
+    "relevant": [],
+    "suggest": [
+     12
+    ],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": [
+      12
+     ]
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B33",
+    "category": "Yapay zekâ",
+    "style": "d",
+    "query": "sinir ağı aşırı öğrenme nasıl engellenir",
+    "relevant": [
+     6
+    ],
+    "suggest": [
+     6,
+     24
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      13
+     ],
+     "word": [
+      6,
+      8,
+      9,
+      21,
+      24
+     ],
+     "part": [
+      6,
+      4,
+      8,
+      13,
+      17
+     ],
+     "semantic": [
+      6,
+      24,
+      4,
+      8,
+      13
+     ]
+    },
+    "n_results": {
+     "november": 11,
+     "word": 11,
+     "part": 11,
+     "semantic": 11
+    },
+    "rank": {
+     "november": 9,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "B34",
+    "category": "Yapay zekâ",
+    "style": "d",
+    "query": "eğitim ve test verisi neden ayrılır",
+    "relevant": [
+     24,
+     13
+    ],
+    "suggest": [
+     24,
+     6,
+     13,
+     19
+    ],
+    "top5": {
+     "november": [
+      24,
+      23,
+      22,
+      19,
+      18
+     ],
+     "word": [
+      24,
+      6,
+      13,
+      19,
+      10
+     ],
+     "part": [
+      24,
+      6,
+      13,
+      19,
+      10
+     ],
+     "semantic": [
+      24,
+      6,
+      13,
+      19,
+      14
+     ]
+    },
+    "n_results": {
+     "november": 14,
+     "word": 14,
+     "part": 14,
+     "semantic": 14
+    },
+    "rank": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "B35",
+    "category": "Yapay zekâ",
+    "style": "k",
+    "query": "dil modeli halüsinasyon",
+    "relevant": [],
+    "suggest": [
+     18,
+     6,
+     24
+    ],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": [
+      18,
+      6,
+      24
+     ]
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 3
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B36",
+    "category": "Yapay zekâ",
+    "style": "k",
+    "query": "gradyan inişi öğrenme hızı",
+    "relevant": [],
+    "suggest": [
+     6
+    ],
+    "top5": {
+     "november": [
+      6
+     ],
+     "word": [
+      6
+     ],
+     "part": [
+      6
+     ],
+     "semantic": [
+      6
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B37",
+    "category": "Yapay zekâ",
+    "style": "d",
+    "query": "metin sınıflandırma için hangi model",
+    "relevant": [],
+    "suggest": [
+     13,
+     18,
+     24,
+     6
+    ],
+    "top5": {
+     "november": [
+      24,
+      23,
+      22,
+      18,
+      15
+     ],
+     "word": [
+      13,
+      18,
+      6,
+      24,
+      9
+     ],
+     "part": [
+      18,
+      13,
+      24,
+      6,
+      9
+     ],
+     "semantic": [
+      13,
+      18,
+      24,
+      6,
+      9
+     ]
+    },
+    "n_results": {
+     "november": 12,
+     "word": 12,
+     "part": 12,
+     "semantic": 12
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B38",
+    "category": "Yapay zekâ",
+    "style": "d",
+    "query": "embedding vektörleri ne işe yarar",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      10,
+      7,
+      6,
+      5,
+      1
+     ],
+     "word": [
+      10,
+      5,
+      6,
+      7,
+      1
+     ],
+     "part": [
+      5,
+      10,
+      1,
+      7,
+      6
+     ],
+     "semantic": [
+      5,
+      10,
+      1,
+      7,
+      6
+     ]
+    },
+    "n_results": {
+     "november": 5,
+     "word": 5,
+     "part": 5,
+     "semantic": 5
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B39",
+    "category": "Yapay zekâ",
+    "style": "k",
+    "query": "görüntüde nesne tanıma",
+    "relevant": [],
+    "suggest": [
+     24,
+     6
+    ],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": [
+      24,
+      6
+     ]
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 2
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B40",
+    "category": "Yapay zekâ",
+    "style": "k",
+    "query": "pekiştirmeli öğrenme ödül fonksiyonu",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      6
+     ],
+     "word": [
+      6
+     ],
+     "part": [
+      6
+     ],
+     "semantic": [
+      6
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B41",
+    "category": "Yapay zekâ",
+    "style": "k",
+    "query": "veri artırma yöntemleri",
+    "relevant": [],
+    "suggest": [
+     24,
+     6,
+     18,
+     13
+    ],
+    "top5": {
+     "november": [
+      24,
+      23,
+      22,
+      19,
+      18
+     ],
+     "word": [
+      24,
+      19,
+      17,
+      7,
+      11
+     ],
+     "part": [
+      19,
+      22,
+      15,
+      11,
+      17
+     ],
+     "semantic": [
+      24,
+      6,
+      18,
+      13,
+      19
+     ]
+    },
+    "n_results": {
+     "november": 12,
+     "word": 12,
+     "part": 12,
+     "semantic": 12
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B42",
+    "category": "Yapay zekâ",
+    "style": "d",
+    "query": "model doğruluğu yanıltıcı olabilir mi",
+    "relevant": [
+     18
+    ],
+    "suggest": [
+     18,
+     6,
+     24,
+     13
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      18,
+      11,
+      9
+     ],
+     "word": [
+      24,
+      18,
+      6,
+      3,
+      11
+     ],
+     "part": [
+      24,
+      6,
+      18,
+      9,
+      3
+     ],
+     "semantic": [
+      18,
+      6,
+      24,
+      9,
+      3
+     ]
+    },
+    "n_results": {
+     "november": 8,
+     "word": 8,
+     "part": 8,
+     "semantic": 9
+    },
+    "rank": {
+     "november": 3,
+     "word": 2,
+     "part": 3,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "B43",
+    "category": "Yapay zekâ",
+    "style": "d",
+    "query": "prompt yazarken nelere dikkat edilmeli",
+    "relevant": [],
+    "suggest": [
+     9
+    ],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": [
+      9
+     ]
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B44",
+    "category": "Yapay zekâ",
+    "style": "k",
+    "query": "kümeleme algoritmaları karşılaştırması",
+    "relevant": [],
+    "suggest": [
+     3
+    ],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": [
+      3
+     ]
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B45",
+    "category": "Yapay zekâ",
+    "style": "y",
+    "query": "yapay zeka onyargi ve etik",
+    "relevant": [],
+    "suggest": [
+     13,
+     24,
+     18
+    ],
+    "top5": {
+     "november": [
+      24,
+      23,
+      22,
+      19,
+      18
+     ],
+     "word": [
+      13,
+      1,
+      24,
+      19,
+      17
+     ],
+     "part": [
+      13,
+      17,
+      1,
+      11,
+      24
+     ],
+     "semantic": [
+      13,
+      24,
+      18,
+      17,
+      1
+     ]
+    },
+    "n_results": {
+     "november": 13,
+     "word": 13,
+     "part": 13,
+     "semantic": 13
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B46",
+    "category": "Yapay zekâ",
+    "style": "d",
+    "query": "öğrenme eğrisi nasıl yorumlanır",
+    "relevant": [
+     6
+    ],
+    "suggest": [
+     6,
+     18
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      13
+     ],
+     "word": [
+      6,
+      8,
+      9,
+      21,
+      24
+     ],
+     "part": [
+      6,
+      8,
+      1,
+      24,
+      10
+     ],
+     "semantic": [
+      6,
+      8,
+      1,
+      18,
+      24
+     ]
+    },
+    "n_results": {
+     "november": 11,
+     "word": 11,
+     "part": 11,
+     "semantic": 12
+    },
+    "rank": {
+     "november": 9,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    }
+   },
+   {
+    "id": "B47",
+    "category": "Yapay zekâ",
+    "style": "k",
+    "query": "transformer dikkat mekanizması",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B48",
+    "category": "Yapay zekâ",
+    "style": "d",
+    "query": "az veriyle model nasıl eğitilir",
+    "relevant": [],
+    "suggest": [
+     6,
+     18,
+     24,
+     13
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      18,
+      17,
+      16
+     ],
+     "word": [
+      18,
+      24,
+      6,
+      10,
+      8
+     ],
+     "part": [
+      18,
+      6,
+      24,
+      8,
+      21
+     ],
+     "semantic": [
+      6,
+      18,
+      24,
+      13,
+      8
+     ]
+    },
+    "n_results": {
+     "november": 12,
+     "word": 12,
+     "part": 12,
+     "semantic": 12
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B49",
+    "category": "Donanım",
+    "style": "d",
+    "query": "arduino ile sensör verisi okuma",
+    "relevant": [
+     17,
+     10
+    ],
+    "suggest": [
+     22,
+     17,
+     10,
+     5
+    ],
+    "top5": {
+     "november": [
+      24,
+      23,
+      22,
+      19,
+      17
+     ],
+     "word": [
+      22,
+      17,
+      10,
+      24,
+      14
+     ],
+     "part": [
+      22,
+      17,
+      10,
+      24,
+      5
+     ],
+     "semantic": [
+      22,
+      17,
+      10,
+      24,
+      5
+     ]
+    },
+    "n_results": {
+     "november": 12,
+     "word": 12,
+     "part": 12,
+     "semantic": 12
+    },
+    "rank": {
+     "november": 5,
+     "word": 2,
+     "part": 2,
+     "semantic": 2
+    }
+   },
+   {
+    "id": "B50",
+    "category": "Donanım",
+    "style": "d",
+    "query": "ekran kartı sıcaklığı çok yüksek",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B51",
+    "category": "Donanım",
+    "style": "d",
+    "query": "ram artırmak bilgisayarı hızlandırır mı",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      19,
+      15,
+      9
+     ],
+     "word": [
+      19,
+      9,
+      15
+     ],
+     "part": [
+      9,
+      19,
+      15
+     ],
+     "semantic": [
+      9,
+      19,
+      15
+     ]
+    },
+    "n_results": {
+     "november": 3,
+     "word": 3,
+     "part": 3,
+     "semantic": 3
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B52",
+    "category": "Donanım",
+    "style": "k",
+    "query": "ssd hdd karşılaştırma",
+    "relevant": [],
+    "suggest": [
+     22
+    ],
+    "top5": {
+     "november": [
+      22
+     ],
+     "word": [
+      22
+     ],
+     "part": [
+      22
+     ],
+     "semantic": [
+      22
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B53",
+    "category": "Donanım",
+    "style": "d",
+    "query": "mikrodenetleyicide kesme nedir",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B54",
+    "category": "Donanım",
+    "style": "k",
+    "query": "motor sürücü devresi",
+    "relevant": [],
+    "suggest": [
+     5
+    ],
+    "top5": {
+     "november": [
+      5
+     ],
+     "word": [
+      5
+     ],
+     "part": [
+      5
+     ],
+     "semantic": [
+      5
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B55",
+    "category": "Donanım",
+    "style": "y",
+    "query": "bilgisayar kendiliginden kapaniyor",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      17
+     ],
+     "word": [
+      17
+     ],
+     "part": [
+      17
+     ],
+     "semantic": [
+      17
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B56",
+    "category": "Donanım",
+    "style": "d",
+    "query": "raspberry pi ile sunucu kurmak",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      23,
+      17,
+      14,
+      12,
+      10
+     ],
+     "word": [
+      5,
+      14,
+      10,
+      1,
+      17
+     ],
+     "part": [
+      14,
+      10,
+      23,
+      1,
+      17
+     ],
+     "semantic": [
+      14,
+      10,
+      23,
+      1,
+      17
+     ]
+    },
+    "n_results": {
+     "november": 8,
+     "word": 8,
+     "part": 8,
+     "semantic": 8
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B57",
+    "category": "Donanım",
+    "style": "k",
+    "query": "güç kaynağı seçimi",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B58",
+    "category": "Donanım",
+    "style": "d",
+    "query": "osiloskop ile sinyal ölçme",
+    "relevant": [],
+    "suggest": [
+     10
+    ],
+    "top5": {
+     "november": [
+      23,
+      17,
+      14,
+      12,
+      10
+     ],
+     "word": [
+      14,
+      10,
+      1,
+      17,
+      12
+     ],
+     "part": [
+      10,
+      14,
+      1,
+      12,
+      17
+     ],
+     "semantic": [
+      10,
+      14,
+      1,
+      12,
+      17
+     ]
+    },
+    "n_results": {
+     "november": 7,
+     "word": 7,
+     "part": 7,
+     "semantic": 7
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B59",
+    "category": "Donanım",
+    "style": "k",
+    "query": "i2c spi farkı",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B60",
+    "category": "Donanım",
+    "style": "d",
+    "query": "laptop pil ömrü nasıl uzatılır",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      13
+     ],
+     "word": [
+      8,
+      9,
+      21,
+      24,
+      1
+     ],
+     "part": [
+      21,
+      8,
+      17,
+      9,
+      10
+     ],
+     "semantic": [
+      21,
+      8,
+      17,
+      9,
+      10
+     ]
+    },
+    "n_results": {
+     "november": 11,
+     "word": 11,
+     "part": 11,
+     "semantic": 11
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B61",
+    "category": "Donanım",
+    "style": "k",
+    "query": "FPGA mantık devresi",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B62",
+    "category": "Donanım",
+    "style": "d",
+    "query": "PCB tasarımında nelere dikkat edilmeli",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B63",
+    "category": "Donanım",
+    "style": "k",
+    "query": "işlemci çekirdek sayısı",
+    "relevant": [],
+    "suggest": [
+     2
+    ],
+    "top5": {
+     "november": [
+      16
+     ],
+     "word": [
+      16
+     ],
+     "part": [
+      16
+     ],
+     "semantic": [
+      16,
+      2
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 2
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B64",
+    "category": "Donanım",
+    "style": "y",
+    "query": "kablosuz modul menzili",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B65",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "final haftası çalışma planı nasıl yapılır",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      13
+     ],
+     "word": [
+      16,
+      8,
+      9,
+      21,
+      24
+     ],
+     "part": [
+      16,
+      8,
+      21,
+      4,
+      10
+     ],
+     "semantic": [
+      16,
+      8,
+      21,
+      4,
+      10
+     ]
+    },
+    "n_results": {
+     "november": 11,
+     "word": 11,
+     "part": 11,
+     "semantic": 11
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B66",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "yurtta internet bağlantısı sorunu",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      23
+     ],
+     "word": [
+      23
+     ],
+     "part": [
+      23
+     ],
+     "semantic": [
+      23
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B67",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "staj başvurusu için neler gerekli",
+    "relevant": [],
+    "suggest": [
+     21,
+     9
+    ],
+    "top5": {
+     "november": [
+      22,
+      21,
+      15,
+      13,
+      11
+     ],
+     "word": [
+      9,
+      21,
+      13,
+      15,
+      11
+     ],
+     "part": [
+      21,
+      9,
+      11,
+      13,
+      22
+     ],
+     "semantic": [
+      21,
+      9,
+      11,
+      13,
+      22
+     ]
+    },
+    "n_results": {
+     "november": 7,
+     "word": 7,
+     "part": 7,
+     "semantic": 7
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B68",
+    "category": "Kampüs",
+    "style": "k",
+    "query": "kütüphane çalışma saatleri",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B69",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "ders kaydında çakışma olursa ne yapılır",
+    "relevant": [],
+    "suggest": [
+     14,
+     20,
+     12
+    ],
+    "top5": {
+     "november": [
+      20,
+      14,
+      12,
+      10,
+      7
+     ],
+     "word": [
+      14,
+      20,
+      1,
+      10,
+      5
+     ],
+     "part": [
+      14,
+      20,
+      12,
+      1,
+      6
+     ],
+     "semantic": [
+      14,
+      20,
+      12,
+      1,
+      6
+     ]
+    },
+    "n_results": {
+     "november": 8,
+     "word": 8,
+     "part": 8,
+     "semantic": 8
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B70",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "proje için ekip arkadaşı nasıl bulunur",
+    "relevant": [],
+    "suggest": [
+     14,
+     15,
+     9
+    ],
+    "top5": {
+     "november": [
+      24,
+      22,
+      21,
+      17,
+      16
+     ],
+     "word": [
+      14,
+      9,
+      15,
+      13,
+      21
+     ],
+     "part": [
+      14,
+      15,
+      9,
+      21,
+      1
+     ],
+     "semantic": [
+      14,
+      15,
+      9,
+      21,
+      1
+     ]
+    },
+    "n_results": {
+     "november": 15,
+     "word": 15,
+     "part": 15,
+     "semantic": 15
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B71",
+    "category": "Kampüs",
+    "style": "k",
+    "query": "yemekhane önerisi",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B72",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "transkript nereden alınır",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [
+      8
+     ],
+     "word": [
+      8
+     ],
+     "part": [
+      8
+     ],
+     "semantic": [
+      8
+     ]
+    },
+    "n_results": {
+     "november": 1,
+     "word": 1,
+     "part": 1,
+     "semantic": 1
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B73",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "danışman hocayla nasıl görüşülür",
+    "relevant": [],
+    "suggest": [
+     9,
+     21,
+     15
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      13
+     ],
+     "word": [
+      8,
+      9,
+      21,
+      24,
+      1
+     ],
+     "part": [
+      8,
+      9,
+      24,
+      6,
+      4
+     ],
+     "semantic": [
+      9,
+      21,
+      8,
+      24,
+      6
+     ]
+    },
+    "n_results": {
+     "november": 11,
+     "word": 11,
+     "part": 11,
+     "semantic": 12
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B74",
+    "category": "Kampüs",
+    "style": "k",
+    "query": "öğrenci kulüpleri",
+    "relevant": [],
+    "suggest": [
+     20
+    ],
+    "top5": {
+     "november": [
+      20,
+      12
+     ],
+     "word": [
+      12,
+      20
+     ],
+     "part": [
+      12,
+      20
+     ],
+     "semantic": [
+      20,
+      12
+     ]
+    },
+    "n_results": {
+     "november": 2,
+     "word": 2,
+     "part": 2,
+     "semantic": 2
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B75",
+    "category": "Kampüs",
+    "style": "k",
+    "query": "burs başvuru şartları",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B76",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "bitirme projesi konusu nasıl seçilir",
+    "relevant": [],
+    "suggest": [
+     21,
+     9,
+     15
+    ],
+    "top5": {
+     "november": [
+      24,
+      21,
+      17,
+      16,
+      14
+     ],
+     "word": [
+      14,
+      21,
+      8,
+      9,
+      24
+     ],
+     "part": [
+      14,
+      21,
+      9,
+      6,
+      24
+     ],
+     "semantic": [
+      21,
+      9,
+      14,
+      15,
+      6
+     ]
+    },
+    "n_results": {
+     "november": 12,
+     "word": 12,
+     "part": 12,
+     "semantic": 13
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B77",
+    "category": "Kampüs",
+    "style": "y",
+    "query": "cift anadal basvurusu",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B78",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "sınav takvimine nereden bakılır",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B79",
+    "category": "Kampüs",
+    "style": "k",
+    "query": "kampüs servis saatleri",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   },
+   {
+    "id": "B80",
+    "category": "Kampüs",
+    "style": "d",
+    "query": "CV hazırlarken nelere dikkat edilmeli",
+    "relevant": [],
+    "suggest": [],
+    "top5": {
+     "november": [],
+     "word": [],
+     "part": [],
+     "semantic": []
+    },
+    "n_results": {
+     "november": 0,
+     "word": 0,
+     "part": 0,
+     "semantic": 0
+    },
+    "rank": {
+     "november": null,
+     "word": null,
+     "part": null,
+     "semantic": null
+    }
+   }
+  ]
+ }
+}

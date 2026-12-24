@@ -1,3 +1,5 @@
+> **Arşiv · 40 konuluk sürüm** — [Güncel 120 konuluk demo ve kurulum](README.md)
+
 # Arkadaşlara 90 saniyede EngDesign Forum
 
 “Laboratuvarda SQLite kilitlendi. Aynı sorunu geçen hafta başka birinin çözmüş olma ihtimali yüksek. Bizim forumun çıkış noktası bu. Yeni soru açmaya başlamışken eski çözümü bulalım istedik.

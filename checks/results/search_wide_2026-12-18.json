@@ -1,0 +1,1302 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-18T15:47:39+00:00",
+ "code_commit": "8485f2de4771aac4fed6d01b14caba50c0629959",
+ "corpus": {
+  "topics": 120,
+  "source": "genis_demo.py (24 + demo_ek 16 + demo_kampus 80)"
+ },
+ "set": {
+  "file": "checks/data/search_cases_c_120.tsv",
+  "n": 22,
+  "answerable": 18,
+  "blind": false
+ },
+ "embedding": {
+  "model": "gemini-embedding-2",
+  "threshold": 0.6301640717987829,
+  "topic_vectors": 120,
+  "query_vectors": 22
+ },
+ "semantic_status": "LIVE",
+ "summary": {
+  "methods": {
+   "november": {
+    "n": 18,
+    "hit1": 1,
+    "hit1_rate": 0.056,
+    "hit1_ci95": [
+     0.01,
+     0.258
+    ],
+    "hit3": 3,
+    "hit3_rate": 0.167,
+    "hit3_ci95": [
+     0.058,
+     0.392
+    ],
+    "mrr": 0.188,
+    "not_found": 0,
+    "no_answer_queries": 4,
+    "no_answer_nonempty": 3,
+    "no_answer_nonempty_rate": 0.75,
+    "no_answer_nonempty_ci95": [
+     0.301,
+     0.954
+    ]
+   },
+   "word": {
+    "n": 18,
+    "hit1": 14,
+    "hit1_rate": 0.778,
+    "hit1_ci95": [
+     0.548,
+     0.91
+    ],
+    "hit3": 16,
+    "hit3_rate": 0.889,
+    "hit3_ci95": [
+     0.672,
+     0.969
+    ],
+    "mrr": 0.848,
+    "not_found": 0,
+    "no_answer_queries": 4,
+    "no_answer_nonempty": 3,
+    "no_answer_nonempty_rate": 0.75,
+    "no_answer_nonempty_ci95": [
+     0.301,
+     0.954
+    ]
+   },
+   "part": {
+    "n": 18,
+    "hit1": 15,
+    "hit1_rate": 0.833,
+    "hit1_ci95": [
+     0.608,
+     0.942
+    ],
+    "hit3": 18,
+    "hit3_rate": 1.0,
+    "hit3_ci95": [
+     0.824,
+     1.0
+    ],
+    "mrr": 0.917,
+    "not_found": 0,
+    "no_answer_queries": 4,
+    "no_answer_nonempty": 3,
+    "no_answer_nonempty_rate": 0.75,
+    "no_answer_nonempty_ci95": [
+     0.301,
+     0.954
+    ]
+   },
+   "semantic": {
+    "n": 18,
+    "hit1": 17,
+    "hit1_rate": 0.944,
+    "hit1_ci95": [
+     0.742,
+     0.99
+    ],
+    "hit3": 18,
+    "hit3_rate": 1.0,
+    "hit3_ci95": [
+     0.824,
+     1.0
+    ],
+    "mrr": 0.972,
+    "not_found": 0,
+    "no_answer_queries": 4,
+    "no_answer_nonempty": 3,
+    "no_answer_nonempty_rate": 0.75,
+    "no_answer_nonempty_ci95": [
+     0.301,
+     0.954
+    ]
+   }
+  },
+  "suggestion_box": {
+   "answerable": 18,
+   "target_suggested": 18,
+   "target_suggested_ci95": [
+    0.824,
+    1.0
+   ],
+   "no_answer_queries": 4,
+   "no_answer_with_suggestion": 1,
+   "no_answer_with_suggestion_ci95": [
+    0.046,
+    0.699
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": "Q01",
+   "query": "Eski istek yeni arama sonucunu değiştiriyor",
+   "relevant": [
+    44
+   ],
+   "suggest": [
+    44,
+    71,
+    79,
+    23
+   ],
+   "top5": {
+    "november": [
+     120,
+     119,
+     111,
+     99,
+     91
+    ],
+    "word": [
+     44,
+     71,
+     79,
+     27,
+     99
+    ],
+    "part": [
+     44,
+     71,
+     79,
+     27,
+     99
+    ],
+    "semantic": [
+     44,
+     71,
+     79,
+     23,
+     27
+    ]
+   },
+   "n_results": {
+    "november": 27,
+    "word": 27,
+    "part": 28,
+    "semantic": 47
+   },
+   "rank": {
+    "november": 17,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q02",
+   "query": "Yorum yazılmamış dersleri de listede tutmak",
+   "relevant": [
+    29,
+    58
+   ],
+   "suggest": [
+    58,
+    107,
+    8,
+    118
+   ],
+   "top5": {
+    "november": [
+     120,
+     119,
+     118,
+     117,
+     116
+    ],
+    "word": [
+     58,
+     85,
+     81,
+     80,
+     8
+    ],
+    "part": [
+     58,
+     8,
+     107,
+     87,
+     118
+    ],
+    "semantic": [
+     58,
+     107,
+     8,
+     118,
+     109
+    ]
+   },
+   "n_results": {
+    "november": 60,
+    "word": 60,
+    "part": 60,
+    "semantic": 71
+   },
+   "rank": {
+    "november": 34,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q03",
+   "query": "Etket adını değiştirdim ama aramada eskisi çıkıyor",
+   "relevant": [
+    71
+   ],
+   "suggest": [
+    71,
+    79,
+    88,
+    86
+   ],
+   "top5": {
+    "november": [
+     117,
+     103,
+     100,
+     91,
+     88
+    ],
+    "word": [
+     88,
+     86,
+     33,
+     4,
+     91
+    ],
+    "part": [
+     88,
+     71,
+     86,
+     79,
+     35
+    ],
+    "semantic": [
+     71,
+     79,
+     88,
+     86,
+     59
+    ]
+   },
+   "n_results": {
+    "november": 20,
+    "word": 20,
+    "part": 20,
+    "semantic": 33
+   },
+   "rank": {
+    "november": 8,
+    "word": 7,
+    "part": 2,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q04",
+   "query": "İki sütunlu indeks varken yalnızca ikinci kolondan aramak",
+   "relevant": [
+    31,
+    57
+   ],
+   "suggest": [
+    57,
+    31,
+    16,
+    67
+   ],
+   "top5": {
+    "november": [
+     115,
+     107,
+     106,
+     104,
+     103
+    ],
+    "word": [
+     57,
+     101,
+     31,
+     16,
+     68
+    ],
+    "part": [
+     57,
+     31,
+     16,
+     101,
+     82
+    ],
+    "semantic": [
+     57,
+     31,
+     16,
+     67,
+     1
+    ]
+   },
+   "n_results": {
+    "november": 39,
+    "word": 39,
+    "part": 39,
+    "semantic": 47
+   },
+   "rank": {
+    "november": 20,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q05",
+   "query": "USB'den güç geliyor ama bilgisayar kartı tanımıyor",
+   "relevant": [
+    91
+   ],
+   "suggest": [
+    91,
+    96,
+    89,
+    95
+   ],
+   "top5": {
+    "november": [
+     119,
+     117,
+     106,
+     103,
+     100
+    ],
+    "word": [
+     91,
+     96,
+     17,
+     37,
+     59
+    ],
+    "part": [
+     91,
+     17,
+     96,
+     37,
+     45
+    ],
+    "semantic": [
+     91,
+     96,
+     89,
+     95,
+     38
+    ]
+   },
+   "n_results": {
+    "november": 29,
+    "word": 29,
+    "part": 29,
+    "semantic": 32
+   },
+   "rank": {
+    "november": 8,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q06",
+   "query": "Butona bir kere basınca sayac iki artıyor",
+   "relevant": [
+    98
+   ],
+   "suggest": [
+    98,
+    62,
+    48,
+    2
+   ],
+   "top5": {
+    "november": [
+     120,
+     116,
+     115,
+     107,
+     106
+    ],
+    "word": [
+     98,
+     62,
+     48,
+     47,
+     2
+    ],
+    "part": [
+     98,
+     62,
+     48,
+     95,
+     2
+    ],
+    "semantic": [
+     98,
+     62,
+     48,
+     2,
+     92
+    ]
+   },
+   "n_results": {
+    "november": 59,
+    "word": 59,
+    "part": 59,
+    "semantic": 67
+   },
+   "rank": {
+    "november": 9,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q07",
+   "query": "Sensörü taktım I2C taramasında bütün adresler boş",
+   "relevant": [
+    100
+   ],
+   "suggest": [
+    100,
+    36,
+    90,
+    102
+   ],
+   "top5": {
+    "november": [
+     100,
+     90,
+     78,
+     76,
+     65
+    ],
+    "word": [
+     36,
+     100,
+     90,
+     76,
+     58
+    ],
+    "part": [
+     100,
+     36,
+     90,
+     78,
+     58
+    ],
+    "semantic": [
+     100,
+     36,
+     90,
+     102,
+     38
+    ]
+   },
+   "n_results": {
+    "november": 13,
+    "word": 13,
+    "part": 13,
+    "semantic": 28
+   },
+   "rank": {
+    "november": 1,
+    "word": 2,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q08",
+   "query": "Telefonda uzun URL yüzünden sayfayı yana kaydırabiliyorum",
+   "relevant": [
+    45
+   ],
+   "suggest": [
+    45,
+    114,
+    56
+   ],
+   "top5": {
+    "november": [
+     99,
+     92,
+     81,
+     50,
+     46
+    ],
+    "word": [
+     45,
+     92,
+     81,
+     50,
+     46
+    ],
+    "part": [
+     45,
+     92,
+     81,
+     50,
+     46
+    ],
+    "semantic": [
+     45,
+     114,
+     92,
+     81,
+     50
+    ]
+   },
+   "n_results": {
+    "november": 7,
+    "word": 7,
+    "part": 7,
+    "semantic": 9
+   },
+   "rank": {
+    "november": 6,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q09",
+   "query": "Model servisi kota sınırına ulaşınca yazdığım metin kayboluyor",
+   "relevant": [
+    76
+   ],
+   "suggest": [
+    76,
+    109,
+    84,
+    6
+   ],
+   "top5": {
+    "november": [
+     109,
+     84,
+     81,
+     76,
+     58
+    ],
+    "word": [
+     76,
+     13,
+     109,
+     58,
+     18
+    ],
+    "part": [
+     76,
+     109,
+     58,
+     6,
+     18
+    ],
+    "semantic": [
+     76,
+     109,
+     84,
+     6,
+     81
+    ]
+   },
+   "n_results": {
+    "november": 14,
+    "word": 14,
+    "part": 14,
+    "semantic": 21
+   },
+   "rank": {
+    "november": 4,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q10",
+   "query": "Başlığı değiştirdim ama anlamsal arama eski metni buluyor",
+   "relevant": [
+    79
+   ],
+   "suggest": [
+    71,
+    79,
+    44,
+    23
+   ],
+   "top5": {
+    "november": [
+     117,
+     103,
+     100,
+     91,
+     88
+    ],
+    "word": [
+     71,
+     79,
+     44,
+     45,
+     27
+    ],
+    "part": [
+     71,
+     79,
+     44,
+     5,
+     45
+    ],
+    "semantic": [
+     71,
+     79,
+     44,
+     23,
+     88
+    ]
+   },
+   "n_results": {
+    "november": 30,
+    "word": 30,
+    "part": 30,
+    "semantic": 37
+   },
+   "rank": {
+    "november": 8,
+    "word": 2,
+    "part": 2,
+    "semantic": 2
+   }
+  },
+  {
+   "id": "Q11",
+   "query": "Aynı yoruma iki kişi farklı moderasyon etiketi verdi",
+   "relevant": [
+    80
+   ],
+   "suggest": [
+    80,
+    75,
+    82,
+    59
+   ],
+   "top5": {
+    "november": [
+     118,
+     117,
+     115,
+     107,
+     106
+    ],
+    "word": [
+     80,
+     59,
+     62,
+     115,
+     82
+    ],
+    "part": [
+     80,
+     59,
+     82,
+     75,
+     83
+    ],
+    "semantic": [
+     80,
+     75,
+     82,
+     59,
+     115
+    ]
+   },
+   "n_results": {
+    "november": 49,
+    "word": 49,
+    "part": 49,
+    "semantic": 63
+   },
+   "rank": {
+    "november": 16,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q12",
+   "query": "Bir konunun sadece bir kabul edilmiş yanıtı olması için tablo tasarımı",
+   "relevant": [
+    69
+   ],
+   "suggest": [
+    69,
+    30,
+    62,
+    63
+   ],
+   "top5": {
+    "november": [
+     120,
+     116,
+     111,
+     108,
+     107
+    ],
+    "word": [
+     69,
+     63,
+     85,
+     16,
+     120
+    ],
+    "part": [
+     69,
+     30,
+     16,
+     18,
+     62
+    ],
+    "semantic": [
+     69,
+     30,
+     62,
+     63,
+     60
+    ]
+   },
+   "n_results": {
+    "november": 55,
+    "word": 55,
+    "part": 55,
+    "semantic": 58
+   },
+   "rank": {
+    "november": 22,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q13",
+   "query": "Sunum salonunda Wi-Fi yoksa demoyu nasıl gösteririz",
+   "relevant": [
+    87,
+    113
+   ],
+   "suggest": [
+    87,
+    113,
+    15,
+    114
+   ],
+   "top5": {
+    "november": [
+     116,
+     114,
+     113,
+     112,
+     111
+    ],
+    "word": [
+     113,
+     40,
+     87,
+     104,
+     9
+    ],
+    "part": [
+     113,
+     87,
+     40,
+     104,
+     15
+    ],
+    "semantic": [
+     87,
+     113,
+     15,
+     114,
+     116
+    ]
+   },
+   "n_results": {
+    "november": 36,
+    "word": 36,
+    "part": 36,
+    "semantic": 40
+   },
+   "rank": {
+    "november": 3,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q14",
+   "query": "İki kişi farklı final dosyasını düzenlemiş sürümleri nasıl birleştiririz",
+   "relevant": [
+    112,
+    115
+   ],
+   "suggest": [
+    115,
+    14,
+    112,
+    80
+   ],
+   "top5": {
+    "november": [
+     118,
+     117,
+     116,
+     115,
+     112
+    ],
+    "word": [
+     80,
+     111,
+     24,
+     106,
+     62
+    ],
+    "part": [
+     80,
+     115,
+     111,
+     14,
+     112
+    ],
+    "semantic": [
+     115,
+     14,
+     112,
+     80,
+     53
+    ]
+   },
+   "n_results": {
+    "november": 59,
+    "word": 59,
+    "part": 59,
+    "semantic": 61
+   },
+   "rank": {
+    "november": 4,
+    "word": 8,
+    "part": 2,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q15",
+   "query": "Rapordaki ekran resminin altına hangi açıklama yazılır",
+   "relevant": [
+    110
+   ],
+   "suggest": [
+    110,
+    39,
+    108,
+    114
+   ],
+   "top5": {
+    "november": [
+     114,
+     112,
+     110,
+     108,
+     87
+    ],
+    "word": [
+     110,
+     84,
+     41,
+     39,
+     108
+    ],
+    "part": [
+     110,
+     84,
+     39,
+     18,
+     87
+    ],
+    "semantic": [
+     110,
+     39,
+     108,
+     114,
+     80
+    ]
+   },
+   "n_results": {
+    "november": 20,
+    "word": 20,
+    "part": 20,
+    "semantic": 26
+   },
+   "rank": {
+    "november": 3,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q16",
+   "query": "İki tarayıcı aynı kaydı başka saatte gösteriyor UTC saklamak",
+   "relevant": [
+    52
+   ],
+   "suggest": [
+    52,
+    61,
+    102,
+    63
+   ],
+   "top5": {
+    "november": [
+     117,
+     115,
+     107,
+     106,
+     104
+    ],
+    "word": [
+     52,
+     61,
+     102,
+     96,
+     49
+    ],
+    "part": [
+     52,
+     61,
+     102,
+     91,
+     96
+    ],
+    "semantic": [
+     52,
+     61,
+     102,
+     63,
+     59
+    ]
+   },
+   "n_results": {
+    "november": 43,
+    "word": 43,
+    "part": 43,
+    "semantic": 44
+   },
+   "rank": {
+    "november": 28,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q17",
+   "query": "İki bağlantı SQLite verisine aynı anda yazınca kilitleniyor",
+   "relevant": [
+    7,
+    61
+   ],
+   "suggest": [
+    7,
+    61,
+    28,
+    20
+   ],
+   "top5": {
+    "november": [
+     117,
+     115,
+     113,
+     107,
+     106
+    ],
+    "word": [
+     61,
+     7,
+     115,
+     55,
+     28
+    ],
+    "part": [
+     61,
+     7,
+     28,
+     52,
+     20
+    ],
+    "semantic": [
+     7,
+     61,
+     28,
+     20,
+     52
+    ]
+   },
+   "n_results": {
+    "november": 52,
+    "word": 52,
+    "part": 52,
+    "semantic": 53
+   },
+   "rank": {
+    "november": 27,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q18",
+   "query": "Gerçek öğrenci yorumları uzaktaki moderasyon servisine gönderilmeli mi",
+   "relevant": [
+    85
+   ],
+   "suggest": [
+    85,
+    75,
+    82,
+    120
+   ],
+   "top5": {
+    "november": [
+     120,
+     100,
+     92,
+     85,
+     82
+    ],
+    "word": [
+     85,
+     75,
+     82,
+     54,
+     120
+    ],
+    "part": [
+     85,
+     75,
+     82,
+     33,
+     34
+    ],
+    "semantic": [
+     85,
+     75,
+     82,
+     120,
+     33
+    ]
+   },
+   "n_results": {
+    "november": 28,
+    "word": 28,
+    "part": 28,
+    "semantic": 34
+   },
+   "rank": {
+    "november": 4,
+    "word": 1,
+    "part": 1,
+    "semantic": 1
+   }
+  },
+  {
+   "id": "Q19",
+   "query": "KYK akşam yemek menüsünde bugün ne var",
+   "relevant": [],
+   "suggest": [],
+   "top5": {
+    "november": [
+     119,
+     117,
+     113,
+     112,
+     110
+    ],
+    "word": [
+     86,
+     26,
+     28,
+     29,
+     31
+    ],
+    "part": [
+     56,
+     119,
+     39,
+     88,
+     68
+    ],
+    "semantic": [
+     56,
+     119,
+     39,
+     88,
+     68
+    ]
+   },
+   "n_results": {
+    "november": 38,
+    "word": 38,
+    "part": 38,
+    "semantic": 38
+   },
+   "rank": {
+    "november": null,
+    "word": null,
+    "part": null,
+    "semantic": null
+   }
+  },
+  {
+   "id": "Q20",
+   "query": "Üniversite ring otobüsü son sefer saat kaçta",
+   "relevant": [],
+   "suggest": [],
+   "top5": {
+    "november": [
+     119,
+     115,
+     112,
+     109,
+     99
+    ],
+    "word": [
+     52,
+     50,
+     44,
+     53,
+     8
+    ],
+    "part": [
+     52,
+     50,
+     34,
+     58,
+     65
+    ],
+    "semantic": [
+     52,
+     50,
+     34,
+     58,
+     65
+    ]
+   },
+   "n_results": {
+    "november": 23,
+    "word": 23,
+    "part": 23,
+    "semantic": 23
+   },
+   "rank": {
+    "november": null,
+    "word": null,
+    "part": null,
+    "semantic": null
+   }
+  },
+  {
+   "id": "Q21",
+   "query": "Trigonometrik integralde değişken seçimi",
+   "relevant": [],
+   "suggest": [],
+   "top5": {
+    "november": [],
+    "word": [],
+    "part": [],
+    "semantic": []
+   },
+   "n_results": {
+    "november": 0,
+    "word": 0,
+    "part": 0,
+    "semantic": 0
+   },
+   "rank": {
+    "november": null,
+    "word": null,
+    "part": null,
+    "semantic": null
+   }
+  },
+  {
+   "id": "Q22",
+   "query": "Erlenmayer şişesinin hacmini mililitre ile ölçmek",
+   "relevant": [],
+   "suggest": [
+    39
+   ],
+   "top5": {
+    "november": [
+     101,
+     93,
+     73,
+     70,
+     60
+    ],
+    "word": [
+     73,
+     70,
+     93,
+     14,
+     10
+    ],
+    "part": [
+     73,
+     70,
+     12,
+     93,
+     10
+    ],
+    "semantic": [
+     73,
+     70,
+     12,
+     93,
+     10
+    ]
+   },
+   "n_results": {
+    "november": 18,
+    "word": 18,
+    "part": 18,
+    "semantic": 19
+   },
+   "rank": {
+    "november": null,
+    "word": null,
+    "part": null,
+    "semantic": null
+   }
+  }
+ ]
+}

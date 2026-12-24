@@ -64,7 +64,7 @@ class Client:
 
 
 @contextmanager
-def server(*, simulated_review=False):
+def server(*, simulated_review=False, wide_demo=False):
     with tempfile.TemporaryDirectory() as tmp:
         with socket.socket() as sock:
             sock.bind(("127.0.0.1", 0))
@@ -74,17 +74,25 @@ def server(*, simulated_review=False):
             PORT=str(port),
             FORUM_DB=str(Path(tmp) / "forum.db"),
             GEMINI_API_KEY="",
+            **({"WIDE_DEMO": "1"} if wide_demo else {}),
         )
         # İnceleme kararı yalnızca bu geçici test sürecinde taklit edilir.
         command = [sys.executable, "main.py"]
+        if wide_demo:  # 120 konuluk geniş demo (genis_demo.py), geçici veritabanıyla
+            command = [sys.executable, "-c", "import os; from genis_demo import main; main(os.environ['FORUM_DB'])"]
         if simulated_review:
             command = [
                 sys.executable,
                 "-c",
                 """
 from forum import gemini
-from main import main
-gemini.decide = lambda text: ("review", "Sınırda örnek", "gemini") if "İncelemeÖrneği" in text else None
+import os
+if os.environ.get("WIDE_DEMO"):
+    from genis_demo import main as _wide
+    main = lambda: _wide(os.environ["FORUM_DB"])
+else:
+    from main import main
+gemini.decide_ex = lambda text: dict(decision="review", reason="Sınırda örnek", cause=None, attempts=1, ms=1) if "İncelemeÖrneği" in text else dict(decision=None, reason=None, cause="no_key", attempts=0, ms=0)
 main()
 """,
             ]
@@ -114,9 +122,9 @@ main()
 
 def ranking(client):
     # Sabit sorgularda Kasım aynı önek adaylarını p.id DESC ile sıralıyordu.
-    rows = (ROOT / "checks/queries.tsv").read_text().splitlines()
+    rows = (ROOT / "checks/queries.tsv").read_text(encoding="utf-8").splitlines()
     assert len(rows) == 20
-    recorded = json.loads((ROOT / "evidence/ranking.json").read_text())["rows"]
+    recorded = json.loads((ROOT / "evidence/ranking.json").read_text(encoding="utf-8"))["rows"]
     assert len(recorded) == len(rows)
     old = word = new = 0
     for line, reference in zip(rows, recorded):

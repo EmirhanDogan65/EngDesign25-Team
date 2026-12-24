@@ -198,7 +198,7 @@ def rank(c, q, suggest=False):
 def _threshold():
     path = Path(__file__).resolve().parent.parent / "checks" / "semantic_threshold.json"
     try:
-        value = json.loads(path.read_text())
+        value = json.loads(path.read_text(encoding="utf-8"))
         if value.get("model") == gemini.EMBED_MODEL and value.get("dimensions") == 768:
             return float(value["threshold"])
     except (OSError, ValueError, TypeError, KeyError):
@@ -320,7 +320,7 @@ def _queries():
         return [
             (q, int(pid))
             for q, pid in (
-                line.split("\t", 1) for line in path.read_text().splitlines()
+                line.split("\t", 1) for line in path.read_text(encoding="utf-8").splitlines()
             )
         ]
     except (OSError, ValueError):

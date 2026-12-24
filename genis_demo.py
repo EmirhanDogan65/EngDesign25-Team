@@ -1,4 +1,4 @@
-"""Ayrı, tekrarlanabilir 40 soruluk forum demosu."""
+"""Ayrı, tekrarlanabilir 120 soruluk forum demosu."""
 
 import json
 import os
@@ -11,6 +11,8 @@ ROOT = Path(__file__).resolve().parent
 DB_FILE = ROOT / "forum.genis.db"
 DATA_FILE = ROOT / "demo_ek.json"
 MARKER = "genis_demo_v1"
+CAMPUS_DATA = ROOT / "demo_kampus.json"
+CAMPUS_MARKER = "genis_demo_v2"
 
 
 def _ago(minutes):
@@ -21,7 +23,9 @@ def _ago(minutes):
     )
 
 
-def _ensure_extras(db):
+def _ensure_extras(db, data_file=None, marker=MARKER):
+    if data_file is None:
+        data_file = DATA_FILE
     # Transaction includes the version marker: failures leave no partial seed.
     db.execute(
         "CREATE TABLE IF NOT EXISTS demo_seed_marker "
@@ -30,7 +34,7 @@ def _ensure_extras(db):
     db.execute("BEGIN")
     try:
         row = db.execute(
-            "SELECT version FROM demo_seed_marker WHERE name=?", (MARKER,)
+            "SELECT version FROM demo_seed_marker WHERE name=?", (marker,)
         ).fetchone()
         if row:
             db.commit()
@@ -95,7 +99,7 @@ def _ensure_extras(db):
                 )
 
         for number, item in enumerate(
-            json.loads(DATA_FILE.read_text(encoding="utf-8")), 1
+            json.loads(data_file.read_text(encoding="utf-8")), 1
         ):
             pid = db.execute(
                 "INSERT INTO posts(author_id,category_id,title,content,created_at) "
@@ -124,16 +128,16 @@ def _ensure_extras(db):
                         "Oy veren " + str(pid) + "-" + str(value) + "-" + str(n)
                     )
                     db.execute("INSERT INTO votes VALUES(?,?,?)", (pid, voter, value))
-        db.execute("INSERT INTO demo_seed_marker VALUES(?,1)", (MARKER,))
+        db.execute("INSERT INTO demo_seed_marker VALUES(?,1)", (marker,))
         db.commit()
     except BaseException:
         db.rollback()
         raise
 
 
-def main():
-    # A fixed path keeps this demo isolated from forum.db and any caller's DB setting.
-    os.environ["FORUM_DB"] = str(DB_FILE)
+def main(db_file=DB_FILE):
+    # The normal demo and temporary browser runs use distinct database files.
+    os.environ["FORUM_DB"] = str(db_file)
     import main as app
 
     app.load_env()  # PORT and other standard settings retain main.py behavior.
@@ -143,6 +147,7 @@ def main():
     connection = db.connect()
     try:
         _ensure_extras(connection)
+        _ensure_extras(connection, CAMPUS_DATA, CAMPUS_MARKER)
     finally:
         connection.close()
     app.main()  # Reuses the normal embedding setup and HTTP server.
